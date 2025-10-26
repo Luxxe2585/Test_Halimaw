@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://lcpvtf8m2l6j"]
+
+[ext_resource type="Texture2D" uid="uid://co3asm1h0mah8" path="res://assets/Storyboard/74.png" id="1_el2on"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_7qpms"]
+
+[resource]
+script = ExtResource("2_7qpms")
+image = ExtResource("1_el2on")
+text = "\"You arrogant fool! Who do you think you're ignoring? We're servants of Saragnayan sent to teach you mortals a lesson in respect!\" One of the two Manananggal's screeched."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

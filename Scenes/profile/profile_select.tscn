@@ -1,0 +1,168 @@
+[gd_scene load_steps=5 format=3 uid="uid://cqskcq8pg1i6u"]
+
+[ext_resource type="Script" uid="uid://ki2n085et727" path="res://Scenes/profile/profile_select.gd" id="1_pvn1k"]
+[ext_resource type="Texture2D" uid="uid://b78pxvxsu2o6w" path="res://assets/icons/trash.png" id="2_pbmh0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pbmh0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kbewp"]
+
+[node name="ProfileSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -63.5
+offset_top = -48.0
+offset_right = 63.5
+offset_bottom = 48.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pvn1k")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.545098, 0.176471, 0, 1)
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -38.0
+offset_top = -27.5
+offset_right = 38.0
+offset_bottom = 27.5
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+text = "Select a Profile"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Panel" type="Panel" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel"]
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 0
+theme_override_constants/separation = 0
+
+[node name="ProfileSlot1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_pbmh0")
+
+[node name="DeleteSlot1" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kbewp")
+icon = ExtResource("2_pbmh0")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Panel2" type="Panel" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel2"]
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 0
+theme_override_constants/separation = 0
+
+[node name="ProfileSlot2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel2/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kbewp")
+
+[node name="DeleteSlot2" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel2/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kbewp")
+icon = ExtResource("2_pbmh0")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="Panel3" type="Panel" parent="MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel3"]
+custom_minimum_size = Vector2(36, 10)
+layout_mode = 0
+theme_override_constants/separation = 0
+
+[node name="ProfileSlot3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel3/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 10)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kbewp")
+
+[node name="DeleteSlot3" type="Button" parent="MarginContainer/VBoxContainer/HBoxContainer/Panel3/HBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(6, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 4
+theme_override_styles/normal = SubResource("StyleBoxFlat_kbewp")
+icon = ExtResource("2_pbmh0")
+flat = true
+icon_alignment = 1
+expand_icon = true
+
+[node name="UsernameInput" type="LineEdit" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+placeholder_text = "Enter Username"
+
+[node name="ConfirmUsername" type="Button" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+visible = false
+custom_minimum_size = Vector2(30, 10)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Confirm"
+
+[node name="BackToMenu" type="Button" parent="MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Back"
+
+[node name="DeleteConfirmDialog" type="ConfirmationDialog" parent="."]
+unique_name_in_owner = true

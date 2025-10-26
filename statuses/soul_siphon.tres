@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SoulSiphonStatus" load_steps=3 format=3 uid="uid://1kaop4f2n080"]
+
+[ext_resource type="Texture2D" uid="uid://df5b8rhrhecop" path="res://assets/icons/Fire (Blue).png" id="1_yfn50"]
+[ext_resource type="Script" uid="uid://dqpviynajclwc" path="res://statuses/soul_siphon.gd" id="2_ll7iw"]
+
+[resource]
+script = ExtResource("2_ll7iw")
+id = "soul_siphon"
+type = 2
+stack_type = 0
+can_expire = false
+can_be_negative = false
+duration = 0
+stacks = 1
+icon = ExtResource("1_yfn50")
+tooltip = "Soul Siphon: When an Enemy dies, gain 1 Energy and draw 1 card. Does not stack."
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

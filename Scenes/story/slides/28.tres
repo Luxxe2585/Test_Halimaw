@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://07wpvubhdjkv"]
+
+[ext_resource type="Texture2D" uid="uid://cnw7x2kga0yd" path="res://assets/Storyboard/46.png" id="1_pfi0v"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_11w5d"]
+
+[resource]
+script = ExtResource("2_11w5d")
+image = ExtResource("1_pfi0v")
+text = "\"GO! Lay waste to the Bisaya! Let them know the cost of my anger and make sure they never forget this lesson!\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

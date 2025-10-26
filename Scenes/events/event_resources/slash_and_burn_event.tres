@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SlashAndBurnEvent" load_steps=4 format=3 uid="uid://b0jvftrv0velv"]
+
+[ext_resource type="Texture2D" uid="uid://beixblnollxpg" path="res://assets/Events/Slash and burn.png" id="1_ny4yp"]
+[ext_resource type="Script" uid="uid://d12842whdosts" path="res://Scenes/events/event_resources/slash_and_burn_event.gd" id="2_ejrl2"]
+[ext_resource type="Resource" uid="uid://c7860weuhlshr" path="res://Scenes/events/event_resources/slash_burn_quiz_event.tres" id="2_ny4yp"]
+
+[resource]
+script = ExtResource("2_ejrl2")
+event_picture = ExtResource("1_ny4yp")
+event_title = "Slash and Burn"
+event_text = "An elderly man is willing to hire you to help clear the land. But mess things up and the spirits might be displeased"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_ny4yp")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,38 @@
+[gd_scene load_steps=10 format=3 uid="uid://d165lilufayi1"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_j03yq"]
+[ext_resource type="Script" uid="uid://bbbgsig2x54ym" path="res://enemies/bunog/exposed_attack_action.gd" id="2_kv84e"]
+[ext_resource type="Script" uid="uid://b528pbiyljdaf" path="res://enemies/bunog/block_attack_action.gd" id="3_8kugv"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_tfndt"]
+[ext_resource type="AudioStream" uid="uid://eo3cy48fmhnr" path="res://assets/sfx/horse-neigh-390297.mp3" id="5_5ns0f"]
+[ext_resource type="AudioStream" uid="uid://dbm06eaw4folb" path="res://assets/sfx/glass-breaking.mp3" id="5_7i3lk"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="7_7i3lk"]
+
+[sub_resource type="Resource" id="Resource_qqty3"]
+script = ExtResource("4_tfndt")
+base_text = "%s"
+icon = ExtResource("7_7i3lk")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_3661b"]
+script = ExtResource("4_tfndt")
+base_text = "%s"
+icon = ExtResource("7_7i3lk")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BunogEnemyAI" type="Node"]
+script = ExtResource("1_j03yq")
+
+[node name="ExposedAttackAction" type="Node" parent="."]
+script = ExtResource("2_kv84e")
+intent = SubResource("Resource_qqty3")
+sound = ExtResource("5_5ns0f")
+type = 1
+chance_weight = 1.0
+
+[node name="BlockAttackAction" type="Node" parent="."]
+script = ExtResource("3_8kugv")
+intent = SubResource("Resource_3661b")
+sound = ExtResource("5_7i3lk")
+type = 1
+chance_weight = 1.0

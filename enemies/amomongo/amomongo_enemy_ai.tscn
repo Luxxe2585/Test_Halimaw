@@ -1,0 +1,82 @@
+[gd_scene load_steps=22 format=3 uid="uid://cc8g5v8gstlwv"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_dlcfw"]
+[ext_resource type="Script" uid="uid://c7owigr174et3" path="res://enemies/amomongo/attack_action.gd" id="2_7mpf0"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_5wi14"]
+[ext_resource type="Script" uid="uid://c8rvb76pn3gn" path="res://enemies/amomongo/debuff_action.gd" id="3_q4cdb"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_3n05f"]
+[ext_resource type="Texture2D" uid="uid://cntfs3d0qw6o8" path="res://assets/icons/Poisoned Flask2.png" id="4_6tse4"]
+[ext_resource type="Script" uid="uid://xoruosy6janq" path="res://enemies/amomongo/block_attack_action.gd" id="5_c1i5h"]
+[ext_resource type="AudioStream" uid="uid://b4ob6eraq5nqv" path="res://assets/sfx/big-punch-with-whoosh.mp3" id="5_ww5jd"]
+[ext_resource type="AudioStream" uid="uid://cueqehrmayx3v" path="res://assets/sfx/silverback-gorilla-roar.mp3" id="6_5wi14"]
+[ext_resource type="Texture2D" uid="uid://8l17iw012jgm" path="res://assets/icons/Sword and Shield.png" id="7_lxhet"]
+[ext_resource type="Script" uid="uid://bbe57ie4vxn5p" path="res://enemies/amomongo/enrage_action.gd" id="8_jo6a7"]
+[ext_resource type="AudioStream" uid="uid://i72ya601cyxq" path="res://assets/sfx/armor-impact-from-sword.mp3" id="8_lxhet"]
+[ext_resource type="Texture2D" uid="uid://cbymafx16t6pj" path="res://assets/icons/Fire.png" id="9_ajeiw"]
+[ext_resource type="AudioStream" uid="uid://dmm34djviyoty" path="res://assets/sfx/dinosaur-roar.mp3" id="10_c1i5h"]
+[ext_resource type="Script" uid="uid://dovvcxuycb6jr" path="res://enemies/amomongo/rage_attack_action.gd" id="12_t3cix"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="13_ljufy"]
+
+[sub_resource type="Resource" id="Resource_6tse4"]
+script = ExtResource("4_3n05f")
+base_text = "%s x 2"
+icon = ExtResource("3_5wi14")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_wgb28"]
+script = ExtResource("4_3n05f")
+base_text = "%s"
+icon = ExtResource("7_lxhet")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_jo6a7"]
+script = ExtResource("4_3n05f")
+base_text = ""
+icon = ExtResource("4_6tse4")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_t3cix"]
+script = ExtResource("4_3n05f")
+base_text = ""
+icon = ExtResource("9_ajeiw")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_ljufy"]
+script = ExtResource("4_3n05f")
+base_text = "%s x 4"
+icon = ExtResource("3_5wi14")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AmomongoEnemyAI" type="Node"]
+script = ExtResource("1_dlcfw")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_7mpf0")
+intent = SubResource("Resource_6tse4")
+sound = ExtResource("5_ww5jd")
+type = 1
+chance_weight = 2.5
+
+[node name="BlockAttackAction" type="Node" parent="."]
+script = ExtResource("5_c1i5h")
+intent = SubResource("Resource_wgb28")
+sound = ExtResource("8_lxhet")
+type = 1
+chance_weight = 1.5
+
+[node name="DebuffAction" type="Node" parent="."]
+script = ExtResource("3_q4cdb")
+intent = SubResource("Resource_jo6a7")
+sound = ExtResource("6_5wi14")
+type = 1
+chance_weight = 2.0
+
+[node name="EnrageAction" type="Node" parent="."]
+script = ExtResource("8_jo6a7")
+intent = SubResource("Resource_t3cix")
+sound = ExtResource("10_c1i5h")
+
+[node name="RageAttackAction" type="Node" parent="."]
+script = ExtResource("12_t3cix")
+intent = SubResource("Resource_ljufy")
+sound = ExtResource("13_ljufy")

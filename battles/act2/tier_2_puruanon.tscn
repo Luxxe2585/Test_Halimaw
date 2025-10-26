@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bmfrrjq67334r"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_vub4r"]
+[ext_resource type="Resource" uid="uid://cly5hgssk6bqn" path="res://enemies/puruanon/puruanon_enemy.tres" id="2_vub4r"]
+
+[node name="Tier2Puruanon" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_vub4r")]
+position = Vector2(198, 63)
+stats = ExtResource("2_vub4r")

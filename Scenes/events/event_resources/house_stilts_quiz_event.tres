@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://o44bal1rex87"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_1jp7k"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_34jrv"]
+
+[resource]
+script = ExtResource("2_34jrv")
+correct_answer = "Elevated above the ground"
+wrong_answer1 = "Carved into a mountain"
+wrong_answer2 = "Built within a cave"
+event_picture = ExtResource("1_1jp7k")
+event_title = "Test of Wisdom"
+event_text = "What special feature do the homes of Palawano and Suludnon typically have?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

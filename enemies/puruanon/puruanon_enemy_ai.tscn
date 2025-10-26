@@ -1,0 +1,55 @@
+[gd_scene load_steps=14 format=3 uid="uid://dagevq1yyud4t"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_8c26q"]
+[ext_resource type="Script" uid="uid://b6euomprarlyr" path="res://enemies/puruanon/attack_action.gd" id="2_kndqk"]
+[ext_resource type="Script" uid="uid://b8pdx2d5fr6f6" path="res://enemies/puruanon/poison_action.gd" id="3_7dilx"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_uxu8h"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="4_07ais"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_knfc6"]
+[ext_resource type="Script" uid="uid://bp2ythjxxs2ub" path="res://enemies/puruanon/attack_action_3.gd" id="4_yksoo"]
+[ext_resource type="AudioStream" uid="uid://uauy21cg76b0" path="res://assets/sfx/wet-squelchy-impact-352302.mp3" id="5_8oyvv"]
+[ext_resource type="AudioStream" uid="uid://lhlv86d22shv" path="res://assets/sfx/gas-flow-411772.mp3" id="6_4xr7v"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="10_sblyt"]
+
+[sub_resource type="Resource" id="Resource_4xr7v"]
+script = ExtResource("4_knfc6")
+base_text = "%s"
+icon = ExtResource("3_uxu8h")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_8oyvv"]
+script = ExtResource("4_knfc6")
+base_text = ""
+icon = ExtResource("4_07ais")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_sblyt"]
+script = ExtResource("4_knfc6")
+base_text = "%s"
+icon = ExtResource("3_uxu8h")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="PuruanonEnemyAI" type="Node"]
+script = ExtResource("1_8c26q")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_kndqk")
+damage = 16
+intent = SubResource("Resource_4xr7v")
+sound = ExtResource("5_8oyvv")
+type = 1
+chance_weight = 1.0
+
+[node name="PoisonAction" type="Node" parent="."]
+script = ExtResource("3_7dilx")
+intent = SubResource("Resource_8oyvv")
+sound = ExtResource("6_4xr7v")
+type = 1
+chance_weight = 1.0
+
+[node name="AttackAction3" type="Node" parent="."]
+script = ExtResource("4_yksoo")
+damage = 15
+poison_stacks = 1
+intent = SubResource("Resource_sblyt")
+sound = ExtResource("10_sblyt")

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b7xh51rkdccfy"]
+
+[ext_resource type="Texture2D" uid="uid://dasmcbxaqchsd" path="res://assets/relic_icons/Moon Eater_s Feather.png" id="1_niotp"]
+[ext_resource type="Script" uid="uid://b8g5tkwd2cnqs" path="res://relics/moon_feather.gd" id="2_pgwg4"]
+
+[resource]
+script = ExtResource("2_pgwg4")
+relic_name = "Bulbol ka Bakunawa"
+id = "moon_feather"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_niotp")
+tooltip = "Randomize the cost of your cards between 0 and 3. Draw 2 extra cards per turn."

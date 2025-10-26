@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://b6m2dlj2dysun"]
+
+[ext_resource type="PackedScene" uid="uid://c7irvdy6lydb0" path="res://enemies/baua/baua_enemy_ai.tscn" id="1_q6c4o"]
+[ext_resource type="Texture2D" uid="uid://n5wvm5hx8qr4" path="res://assets/Monsters/Mountain monsters/baua.png" id="2_q6c4o"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_iyylj"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_scial"]
+
+[resource]
+script = ExtResource("3_iyylj")
+ai = ExtResource("1_q6c4o")
+name = "Baua"
+spawn_statuses = Array[ExtResource("4_scial")]([])
+min_max_hp = 250
+max_max_hp = 290
+max_health = 290
+art = ExtResource("2_q6c4o")

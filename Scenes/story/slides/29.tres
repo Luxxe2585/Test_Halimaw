@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cg45mbwnkxn81"]
+
+[ext_resource type="Texture2D" uid="uid://dtpxyta3gvwcj" path="res://assets/Storyboard/48.png" id="1_u03nl"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_bxyxb"]
+
+[resource]
+script = ExtResource("2_bxyxb")
+image = ExtResource("1_u03nl")
+text = "Monster swarms darkened the skies and blanketed the ground, all rushing to do their lord's bidding in fear."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

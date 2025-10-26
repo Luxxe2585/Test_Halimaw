@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="WhispersOfEmpuqEvent" load_steps=4 format=3 uid="uid://b5b1swc2x14bn"]
+
+[ext_resource type="Texture2D" uid="uid://dx1m22jci764j" path="res://assets/Events/Whispers of empuq.png" id="1_vdd2m"]
+[ext_resource type="Resource" uid="uid://dfpyr5eaqqnb0" path="res://Scenes/events/event_resources/empuq_quiz_event.tres" id="2_pdsjg"]
+[ext_resource type="Script" uid="uid://bv3so0naay7lj" path="res://Scenes/events/event_resources/empuq_event.gd" id="3_unhuk"]
+
+[resource]
+script = ExtResource("3_unhuk")
+event_picture = ExtResource("1_vdd2m")
+event_title = "Whispers Of Empuq"
+event_text = "As you pass through the mountains, the air goes unnaturally still. The animals go quiet, and you feel the weight of an unknown presence. 
+The Palawano speak of Empuq - lord, owner, and creator of all things. Perhaps this is him making his presence known..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_pdsjg")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

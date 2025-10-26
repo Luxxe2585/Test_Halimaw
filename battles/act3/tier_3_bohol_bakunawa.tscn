@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://d001se0tn712u"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_sxiwe"]
+[ext_resource type="Resource" uid="uid://cmb1ybbmdtb3c" path="res://enemies/bohol_bakunawa/bakunawa_bohol_enemy.tres" id="2_sxiwe"]
+
+[node name="Tier3Bakunawa" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_sxiwe")]
+position = Vector2(205, 61)
+stats = ExtResource("2_sxiwe")

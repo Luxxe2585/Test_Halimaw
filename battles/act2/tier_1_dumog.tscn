@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://balxudap85lh0"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_ioaod"]
+[ext_resource type="Resource" uid="uid://dv56mkda14c0w" path="res://enemies/bunog/bunog_enemy.tres" id="2_ioaod"]
+
+[node name="Tier1Ansisit" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_ioaod")]
+position = Vector2(202, 65)
+stats = ExtResource("2_ioaod")

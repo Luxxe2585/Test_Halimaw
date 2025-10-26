@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://b1o3qh4mb13vh"]
+
+[ext_resource type="Texture2D" uid="uid://dqof6gyssg0iu" path="res://assets/Card Art Kudaman/Gigantify_.png" id="1_ph50t"]
+[ext_resource type="Script" uid="uid://bcypcprb85unl" path="res://characters/kudaman/cards/gigantify.gd" id="1_q43ui"]
+[ext_resource type="AudioStream" uid="uid://cm2y0tegbhcaq" path="res://assets/sfx/ufo-space-transition-fx-178650.mp3" id="3_t2syx"]
+
+[resource]
+script = ExtResource("1_q43ui")
+id = "gigantify"
+name = "Padaku"
+type = 2
+rarity = 2
+target = 0
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_ph50t")
+tooltip_text = "[center]Your next attack deal double damage.[/center]"
+sound = ExtResource("3_t2syx")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

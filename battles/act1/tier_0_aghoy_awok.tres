@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://dhkt70mdcl47v"]
+
+[ext_resource type="PackedScene" uid="uid://d228h26hqosy2" path="res://battles/act1/tier_0_awok_aghoy.tscn" id="1_h0tes"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_abxpm"]
+
+[resource]
+script = ExtResource("2_abxpm")
+battle_tier = 0
+weight = 1.0
+gold_reward_min = 11
+gold_reward_max = 15
+enemies = ExtResource("1_h0tes")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

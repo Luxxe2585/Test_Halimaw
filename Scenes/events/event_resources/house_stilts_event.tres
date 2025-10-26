@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="HouseOnStiltsEvent" load_steps=4 format=3 uid="uid://bdeef7uxswky2"]
+
+[ext_resource type="Texture2D" uid="uid://d3f6y3x3mvqnd" path="res://assets/Events/House on stilts.png" id="1_ju1at"]
+[ext_resource type="Resource" uid="uid://o44bal1rex87" path="res://Scenes/events/event_resources/house_stilts_quiz_event.tres" id="2_8q71h"]
+[ext_resource type="Script" uid="uid://bmt5vv3ku5071" path="res://Scenes/events/event_resources/house_stilts_event.gd" id="2_sencr"]
+
+[resource]
+script = ExtResource("2_sencr")
+event_picture = ExtResource("1_ju1at")
+event_title = "House on Stilts"
+event_text = "You’re offered rest inside a stilt house, built high above the ground to avoid floods and pests. A home typical for the Palawano and Suludnon people."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_8q71h")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

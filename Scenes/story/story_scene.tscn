@@ -1,0 +1,119 @@
+[gd_scene load_steps=54 format=3 uid="uid://dommejy3l3whb"]
+
+[ext_resource type="Script" uid="uid://srux7yo8pscx" path="res://Scenes/story/story_scene.gd" id="1_lql36"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_ffs0a"]
+[ext_resource type="Resource" uid="uid://64lyhc2n6sxu" path="res://Scenes/story/slides/1.tres" id="3_4e7fl"]
+[ext_resource type="Resource" uid="uid://c21q3ybor3xec" path="res://Scenes/story/slides/0.tres" id="3_820ul"]
+[ext_resource type="Resource" uid="uid://cjr0eg0avafd8" path="res://Scenes/story/slides/2.tres" id="4_pa758"]
+[ext_resource type="Resource" uid="uid://u1m0yxg513xr" path="res://Scenes/story/slides/3.tres" id="5_2xx8x"]
+[ext_resource type="Resource" uid="uid://42ukcxf4fhg6" path="res://Scenes/story/slides/4.tres" id="6_c2jyi"]
+[ext_resource type="Texture2D" uid="uid://blhe0bc0v7cvk" path="res://assets/Storyboard/4.png" id="7_ffs0a"]
+[ext_resource type="Resource" uid="uid://c3t7kdoth0l54" path="res://Scenes/story/slides/5.tres" id="8_1fpj2"]
+[ext_resource type="Resource" uid="uid://dd0sdjdhmrvn4" path="res://Scenes/story/slides/6.tres" id="9_dconn"]
+[ext_resource type="Resource" uid="uid://bom8tydyownng" path="res://Scenes/story/slides/7.tres" id="10_cqp7p"]
+[ext_resource type="Resource" uid="uid://bx7c3ge7yueua" path="res://Scenes/story/slides/8.tres" id="11_lsh24"]
+[ext_resource type="Resource" uid="uid://bhi2mgl8vle0m" path="res://Scenes/story/slides/9.tres" id="12_64hap"]
+[ext_resource type="Resource" uid="uid://jejftsua2il8" path="res://Scenes/story/slides/10.tres" id="13_bpess"]
+[ext_resource type="Resource" uid="uid://wrasexbunw7c" path="res://Scenes/story/slides/11.tres" id="14_4vhy1"]
+[ext_resource type="Resource" uid="uid://bt1wcpn6gnn6b" path="res://Scenes/story/slides/12.tres" id="15_cm3nh"]
+[ext_resource type="Resource" uid="uid://b34djcjy0bwu8" path="res://Scenes/story/slides/13.tres" id="16_mo6jt"]
+[ext_resource type="Resource" uid="uid://d13x6s66ue12" path="res://Scenes/story/slides/14.tres" id="17_eppqc"]
+[ext_resource type="Resource" uid="uid://c22s7c45hx03v" path="res://Scenes/story/slides/15.tres" id="18_ks8xw"]
+[ext_resource type="Resource" uid="uid://cgi5314odfl41" path="res://Scenes/story/slides/16.tres" id="19_rojfa"]
+[ext_resource type="Resource" uid="uid://di4byx6gmnmsn" path="res://Scenes/story/slides/17.tres" id="20_71xqf"]
+[ext_resource type="Resource" uid="uid://ys6p78qkdh65" path="res://Scenes/story/slides/18.tres" id="21_7v5nb"]
+[ext_resource type="Resource" uid="uid://pd11wlrhraf8" path="res://Scenes/story/slides/19.tres" id="22_kwrva"]
+[ext_resource type="Resource" uid="uid://r13xignmdgse" path="res://Scenes/story/slides/20.tres" id="23_gtsqu"]
+[ext_resource type="Resource" uid="uid://b2fifup852b47" path="res://Scenes/story/slides/21.tres" id="24_6op7y"]
+[ext_resource type="Resource" uid="uid://1dmddj0me8kq" path="res://Scenes/story/slides/22.tres" id="25_7fd1i"]
+[ext_resource type="Resource" uid="uid://cjidfkaippwyg" path="res://Scenes/story/slides/23.tres" id="26_86pqa"]
+[ext_resource type="Resource" uid="uid://blm7e5wfd7orf" path="res://Scenes/story/slides/24.tres" id="27_xvabv"]
+[ext_resource type="Resource" uid="uid://n78g63qli6a5" path="res://Scenes/story/slides/25.tres" id="28_xoxq2"]
+[ext_resource type="Resource" uid="uid://cdiu6h5awt3vt" path="res://Scenes/story/slides/26.tres" id="29_3tu3n"]
+[ext_resource type="Resource" uid="uid://3mxsp2djx42n" path="res://Scenes/story/slides/27.tres" id="30_2fcj7"]
+[ext_resource type="Resource" uid="uid://07wpvubhdjkv" path="res://Scenes/story/slides/28.tres" id="31_sn27n"]
+[ext_resource type="Resource" uid="uid://cg45mbwnkxn81" path="res://Scenes/story/slides/29.tres" id="32_hj6af"]
+[ext_resource type="Resource" uid="uid://c70g06hves8d4" path="res://Scenes/story/slides/30.tres" id="33_x6f7j"]
+[ext_resource type="Resource" uid="uid://bya6nmmbv418y" path="res://Scenes/story/slides/31.tres" id="34_6vvsx"]
+[ext_resource type="Resource" uid="uid://bgvqbco37v02v" path="res://Scenes/story/slides/32.tres" id="35_63njb"]
+[ext_resource type="Resource" uid="uid://clyj0s8od3pfg" path="res://Scenes/story/slides/33.tres" id="36_gd4qh"]
+[ext_resource type="Resource" uid="uid://u0lnio5ksgrp" path="res://Scenes/story/slides/34.tres" id="37_fdbhg"]
+[ext_resource type="Resource" uid="uid://d0cbg1enr0l65" path="res://Scenes/story/slides/35.tres" id="38_xskxe"]
+[ext_resource type="Resource" uid="uid://bbmm1f24epnq4" path="res://Scenes/story/slides/36.tres" id="39_0632m"]
+[ext_resource type="Resource" uid="uid://c22bcchfqhfup" path="res://Scenes/story/slides/37.tres" id="40_5kyhg"]
+[ext_resource type="Resource" uid="uid://b8d2wg2haoibe" path="res://Scenes/story/slides/38.tres" id="41_evc2d"]
+[ext_resource type="Resource" uid="uid://lcpvtf8m2l6j" path="res://Scenes/story/slides/39.tres" id="42_v3rw4"]
+[ext_resource type="Resource" uid="uid://cmuuwo6018ney" path="res://Scenes/story/slides/40.tres" id="43_m0ctp"]
+[ext_resource type="Resource" uid="uid://q3wbcgex4i5m" path="res://Scenes/story/slides/41.tres" id="44_mkjkr"]
+[ext_resource type="Resource" uid="uid://dhdywa37nypu2" path="res://Scenes/story/slides/42.tres" id="45_8uce1"]
+[ext_resource type="Resource" uid="uid://80spqdnr7a3p" path="res://Scenes/story/slides/43.tres" id="46_q1w7e"]
+[ext_resource type="Resource" uid="uid://cgcwmacemo7hn" path="res://Scenes/story/slides/44.tres" id="47_5xd41"]
+[ext_resource type="Resource" uid="uid://cndutbn4vfqc2" path="res://Scenes/story/slides/45.tres" id="48_a3on2"]
+[ext_resource type="Resource" uid="uid://cevmwbyruu7pj" path="res://Scenes/story/slides/46.tres" id="49_tg4jf"]
+[ext_resource type="Resource" uid="uid://c6tma0krnjyu6" path="res://Scenes/story/slides/47.tres" id="50_4t6xg"]
+[ext_resource type="Resource" uid="uid://boyxfwwag28kf" path="res://Scenes/story/slides/48.tres" id="51_x5rux"]
+[ext_resource type="Resource" uid="uid://cfyap50dws3j7" path="res://Scenes/story/slides/49.tres" id="52_sd3r3"]
+
+[node name="StoryScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_lql36")
+story_slides = Array[ExtResource("2_ffs0a")]([ExtResource("3_820ul"), ExtResource("3_4e7fl"), ExtResource("4_pa758"), ExtResource("5_2xx8x"), ExtResource("6_c2jyi"), ExtResource("8_1fpj2"), ExtResource("9_dconn"), ExtResource("10_cqp7p"), ExtResource("11_lsh24"), ExtResource("12_64hap"), ExtResource("13_bpess"), ExtResource("14_4vhy1"), ExtResource("15_cm3nh"), ExtResource("16_mo6jt"), ExtResource("17_eppqc"), ExtResource("18_ks8xw"), ExtResource("19_rojfa"), ExtResource("20_71xqf"), ExtResource("21_7v5nb"), ExtResource("22_kwrva"), ExtResource("23_gtsqu"), ExtResource("24_6op7y"), ExtResource("25_7fd1i"), ExtResource("26_86pqa"), ExtResource("27_xvabv"), ExtResource("28_xoxq2"), ExtResource("29_3tu3n"), ExtResource("30_2fcj7"), ExtResource("31_sn27n"), ExtResource("32_hj6af"), ExtResource("33_x6f7j"), ExtResource("34_6vvsx"), ExtResource("35_63njb"), ExtResource("36_gd4qh"), ExtResource("37_fdbhg"), ExtResource("38_xskxe"), ExtResource("39_0632m"), ExtResource("40_5kyhg"), ExtResource("41_evc2d"), ExtResource("42_v3rw4"), ExtResource("43_m0ctp"), ExtResource("44_mkjkr"), ExtResource("45_8uce1"), ExtResource("46_q1w7e"), ExtResource("47_5xd41"), ExtResource("48_a3on2"), ExtResource("49_tg4jf"), ExtResource("50_4t6xg"), ExtResource("51_x5rux"), ExtResource("52_sd3r3")])
+
+[node name="ColorRect" type="ColorRect" parent="."]
+custom_minimum_size = Vector2(234, 109)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+color = Color(0.147672, 0.147672, 0.147672, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+custom_minimum_size = Vector2(220, 90)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="StoryPicture" type="TextureRect" parent="HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(150, 120)
+layout_mode = 2
+texture = ExtResource("7_ffs0a")
+expand_mode = 4
+stretch_mode = 5
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="HBoxContainer"]
+custom_minimum_size = Vector2(70, 100)
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer/VBoxContainer2"]
+custom_minimum_size = Vector2(70, 145)
+layout_mode = 2
+theme_override_constants/margin_top = 20
+
+[node name="EventText" type="Label" parent="HBoxContainer/VBoxContainer2/MarginContainer"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(90, 0)
+layout_mode = 2
+size_flags_vertical = 0
+text = "\"It should be obvious. I've been hearing stories that the most beautiful woman in the world was here.\" he smirks. 
+
+\"And I have to say...\" Labaw Donggon's eyes roams all over Sinagmaling's body. \"The stories were not exaggerating.\""
+vertical_alignment = 1
+autowrap_mode = 3

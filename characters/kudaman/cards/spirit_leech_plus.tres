@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://c8sw36a676xfg"]
+
+[ext_resource type="Texture2D" uid="uid://cthllain3cvqy" path="res://assets/Card Art Kudaman/Spirit leech_.png" id="1_inpm0"]
+[ext_resource type="Script" uid="uid://dsjkjjd4wvj5l" path="res://characters/kudaman/cards/spirit_leech_plus.gd" id="2_inpm0"]
+[ext_resource type="AudioStream" uid="uid://cp3wgsv1wls61" path="res://assets/sfx/soul-steal.mp3" id="3_s6gvx"]
+
+[resource]
+script = ExtResource("2_inpm0")
+id = "spirit_leech_plus"
+name = "Suyup Ispirito+"
+type = 0
+rarity = 1
+target = 1
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_inpm0")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage. Gain 7 [color=\"ffa500\"]Regen[/color].[/center]"
+sound = ExtResource("3_s6gvx")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

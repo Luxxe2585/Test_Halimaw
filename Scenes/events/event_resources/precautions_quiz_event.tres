@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://bcrxn3c8m1ova"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_22rmj"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_tdbp3"]
+
+[resource]
+script = ExtResource("2_tdbp3")
+correct_answer = "To keep creatures like Awok away"
+wrong_answer1 = "To invite friendly spirits"
+wrong_answer2 = "To ensure good weather"
+event_picture = ExtResource("1_22rmj")
+event_title = "Test of Wisdom"
+event_text = "Why do visayans place wards like shells and bolos in their homes at night?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

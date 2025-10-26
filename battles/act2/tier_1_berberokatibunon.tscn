@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://ckiobh2tj8jqo"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_w0f00"]
+[ext_resource type="Resource" uid="uid://dmeurqtmsu52r" path="res://enemies/berberoka/berberoka_enemy.tres" id="2_w0f00"]
+[ext_resource type="Resource" uid="uid://ciireijc4ely3" path="res://enemies/tibunon/tibunon_enemy.tres" id="3_31u8d"]
+
+[node name="Tier1_BerberokaTibunon" type="Node2D"]
+
+[node name="Enemy3" parent="." instance=ExtResource("1_w0f00")]
+position = Vector2(227, 54)
+stats = ExtResource("3_31u8d")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_w0f00")]
+position = Vector2(180, 64)
+stats = ExtResource("2_w0f00")
+
+[node name="Enemy4" parent="." instance=ExtResource("1_w0f00")]
+position = Vector2(137, 52)
+stats = ExtResource("3_31u8d")

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://02wfqruik3aq"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_6jhn6"]
+[ext_resource type="Resource" uid="uid://c3afy227f3cdm" path="res://enemies/aswang/tiktik_enemy.tres" id="2_g4lru"]
+
+[node name="Tier3Tiktik2" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_6jhn6")]
+position = Vector2(228, 55)
+stats = ExtResource("2_g4lru")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_6jhn6")]
+position = Vector2(133, 51)
+stats = ExtResource("2_g4lru")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://2psg1wkqe26t"]
+
+[ext_resource type="PackedScene" uid="uid://b0aq018lwsgca" path="res://enemies/sea_bakunawa/sea_bakunawa_enemy_ai.tscn" id="1_uq65c"]
+[ext_resource type="Texture2D" uid="uid://bl03nr0xkesey" path="res://assets/Monsters/Mangrove monsters/bakunawa 2.png" id="2_yabrc"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_21ax0"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_v4l41"]
+
+[resource]
+script = ExtResource("3_21ax0")
+ai = ExtResource("1_uq65c")
+name = "Bakunawa"
+spawn_statuses = Array[ExtResource("4_v4l41")]([])
+min_max_hp = 278
+max_max_hp = 299
+max_health = 299
+art = ExtResource("2_yabrc")

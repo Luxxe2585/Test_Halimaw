@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://b35w042h568to"]
+
+[ext_resource type="Texture2D" uid="uid://dx5x30w4mqdj2" path="res://assets/Card Art Kudaman/One Two_.png" id="1_gg6vw"]
+[ext_resource type="Script" uid="uid://baeoc4m5mchid" path="res://characters/kudaman/cards/one_two_plus.gd" id="2_mak1r"]
+[ext_resource type="AudioStream" uid="uid://byk0c6b333ljr" path="res://assets/sfx/stomp.mp3" id="3_sbrk7"]
+
+[resource]
+script = ExtResource("2_mak1r")
+id = "one_two_plus"
+name = "Isa Duwa+"
+type = 0
+rarity = 0
+target = 1
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_gg6vw")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage twice.[/center]"
+sound = ExtResource("3_sbrk7")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

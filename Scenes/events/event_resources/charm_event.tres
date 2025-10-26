@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CharmEvent" load_steps=4 format=3 uid="uid://8tiwbg1hbtyy"]
+
+[ext_resource type="Texture2D" uid="uid://bddetjmq58k14" path="res://assets/Events/Charm.png" id="1_iulgl"]
+[ext_resource type="Resource" uid="uid://dlq5veb4vf225" path="res://Scenes/events/event_resources/charm_quiz_event.tres" id="2_7txht"]
+[ext_resource type="Script" uid="uid://chc8bx4i1jmm3" path="res://Scenes/events/event_resources/charm_event.gd" id="3_chy8c"]
+
+[resource]
+script = ExtResource("3_chy8c")
+event_picture = ExtResource("1_iulgl")
+event_title = "Charm"
+event_text = "As you load your fishing supplies on a boat, an old fisherman walks up to you. Seeing you work reminded him of when he was younger.
+Too old to continue working, he hands you a fishing charm they acquired a while back."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_7txht")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

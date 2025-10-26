@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="InterventionEvent" load_steps=4 format=3 uid="uid://dslvp6tukg3wo"]
+
+[ext_resource type="Texture2D" uid="uid://c4x0i10l54cmd" path="res://assets/Events/Intervention_ (2).png" id="1_ek4km"]
+[ext_resource type="Resource" uid="uid://d0frt1nmhwr4i" path="res://Scenes/events/event_resources/intervention_quiz_event.tres" id="2_428oy"]
+[ext_resource type="Script" uid="uid://b0uyo5880a1tf" path="res://Scenes/events/event_resources/intervention_event.gd" id="2_ek4km"]
+
+[resource]
+script = ExtResource("2_ek4km")
+event_picture = ExtResource("1_ek4km")
+event_title = "Intervention"
+event_text = "Hearing a strangled scream, you run towards its source. You arrive just in time to see a man drowning as water morphs and shifts unnaturally around him. At the corner of your eye is a kataw, clearly angered and offended."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_428oy")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

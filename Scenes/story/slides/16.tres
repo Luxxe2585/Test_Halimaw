@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cgi5314odfl41"]
+
+[ext_resource type="Texture2D" uid="uid://dxnqb6ful58mt" path="res://assets/Storyboard/23.png" id="1_ldv2g"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_qwtxa"]
+
+[resource]
+script = ExtResource("2_qwtxa")
+image = ExtResource("1_ldv2g")
+text = "\"It seems I'll have to remind the Bisaya people who Saragnayan is and why he should be feared...\" 
+
+He levels a glare toward the uppity mortal who bristles in anger. \"...starting with you.\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

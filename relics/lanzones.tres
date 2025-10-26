@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://umee7enldbbq"]
+
+[ext_resource type="Texture2D" uid="uid://b3hf7colsbsbc" path="res://assets/relic_icons/Lanzones.png" id="1_4s0d8"]
+[ext_resource type="Script" uid="uid://cnnvu50bq6c7r" path="res://relics/lanzones.gd" id="2_hajt2"]
+
+[resource]
+script = ExtResource("2_hajt2")
+relic_name = "Lanzones"
+id = "lanzones"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_4s0d8")
+tooltip = "Raise your Max HP by 7."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

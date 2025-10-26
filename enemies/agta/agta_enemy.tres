@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=6 format=3 uid="uid://c6rfviyggd15t"]
+
+[ext_resource type="PackedScene" uid="uid://b5jbvbc1de3en" path="res://enemies/agta/agta_enemy_ai.tscn" id="1_1yles"]
+[ext_resource type="Texture2D" uid="uid://fkyp81tss1nk" path="res://assets/Monsters/Forest Monsters/Agta.png" id="2_1yles"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_6qssm"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_une1v"]
+[ext_resource type="Resource" uid="uid://qtw37xqrykxk" path="res://statuses/rage.tres" id="5_dmlck"]
+
+[resource]
+script = ExtResource("3_6qssm")
+ai = ExtResource("1_1yles")
+name = "Agta"
+spawn_statuses = Array[ExtResource("4_une1v")]([ExtResource("5_dmlck")])
+min_max_hp = 59
+max_max_hp = 67
+max_health = 86
+art = ExtResource("2_1yles")

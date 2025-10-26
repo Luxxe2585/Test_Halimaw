@@ -1,0 +1,15 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://bkmq76jcysxaf"]
+
+[ext_resource type="Texture2D" uid="uid://brtbfvmn1exne" path="res://assets/relic_icons/Mameleu poison extract.png" id="1_al6fj"]
+[ext_resource type="Script" uid="uid://cdqd6b6cnjtq6" path="res://relics/mameleu_poison.gd" id="2_n51e4"]
+
+[resource]
+script = ExtResource("2_n51e4")
+relic_name = "Lason ka Mameleu"
+id = "mameleu_poison"
+type = 1
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_al6fj")
+tooltip = "Gain 1 extra energy at the start of each turn. You no longer see enemy intents. "

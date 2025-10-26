@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://khw0k8vpupfq"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_wryrp"]
+[ext_resource type="Resource" uid="uid://2psg1wkqe26t" path="res://enemies/sea_bakunawa/sea_bakunawa_enemy.tres" id="2_wryrp"]
+
+[node name="Tier3Mameleu" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_wryrp")]
+position = Vector2(229, 67)
+stats = ExtResource("2_wryrp")

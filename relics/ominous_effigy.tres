@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://bq8wy80i15ipt"]
+
+[ext_resource type="Script" uid="uid://cscbgxe0uigu8" path="res://relics/ominous_effigy.gd" id="1_ag7qj"]
+[ext_resource type="Texture2D" uid="uid://4kuanctc381x" path="res://assets/relic_icons/Ominous effigy.png" id="1_buf4e"]
+
+[resource]
+script = ExtResource("1_ag7qj")
+relic_name = "Makahaladlok nga Manog"
+id = "ominous_effigy"
+type = 1
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_buf4e")
+tooltip = "At the start of each combat, apply 1 Weak to ALL enemies."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

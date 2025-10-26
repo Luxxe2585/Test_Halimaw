@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://dd5msrufb0rxe"]
+
+[ext_resource type="Texture2D" uid="uid://4ydgmcwawjmd" path="res://assets/Card Art Kudaman/Blessing_.png" id="1_c25sh"]
+[ext_resource type="Script" uid="uid://dhp4csin4lpi2" path="res://characters/kudaman/cards/blessing.gd" id="1_fpoje"]
+[ext_resource type="AudioStream" uid="uid://cs4ev21t0uqj6" path="res://assets/sfx/healing-magic-5.mp3" id="3_w5y72"]
+[ext_resource type="Resource" uid="uid://bgj32y08n1rf1" path="res://characters/kudaman/cards/blessing_plus.tres" id="4_q2aim"]
+
+[resource]
+script = ExtResource("1_fpoje")
+id = "blessing"
+name = "Bendisyon"
+type = 1
+rarity = 1
+target = 0
+cost = 2
+exhausts = true
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_c25sh")
+tooltip_text = "[center] Double your [color=\"ffa500\"]Regen[/color]. [color=\"ffa500\"]Exhaust[/color].
+[color=\"ffa500\"]Exhaust[/color] - Remove from hand. This card cannot be used again this combat.[/center]"
+sound = ExtResource("3_w5y72")
+upgrade = ExtResource("4_q2aim")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

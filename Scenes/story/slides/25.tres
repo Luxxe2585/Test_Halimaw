@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://n78g63qli6a5"]
+
+[ext_resource type="Texture2D" uid="uid://bygkd1sojle70" path="res://assets/Storyboard/44.png" id="1_vk0io"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_ejfpl"]
+
+[resource]
+script = ExtResource("2_ejfpl")
+image = ExtResource("1_vk0io")
+text = "Saragnayan throws Labaw Donggon into his pig pen and locks the door, but not before placing a Kulam on him that turned him as feeble as an old man."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

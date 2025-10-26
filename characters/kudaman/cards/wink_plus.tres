@@ -1,0 +1,23 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://boesolk6h8qig"]
+
+[ext_resource type="Texture2D" uid="uid://1b4mspsxft2u" path="res://assets/Card Art Kudaman/Wink.png" id="1_b6kc0"]
+[ext_resource type="Script" uid="uid://blekrn54kwawm" path="res://characters/kudaman/cards/wink_plus.gd" id="2_om6rr"]
+[ext_resource type="AudioStream" uid="uid://djufe1oue44q0" path="res://assets/sfx/cartoon_wink_magic_sparkle.mp3" id="3_ktya5"]
+
+[resource]
+script = ExtResource("2_om6rr")
+id = "wink_plus"
+name = "Pisók+"
+type = 1
+rarity = 1
+target = 2
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_b6kc0")
+tooltip_text = "[center]Apply 2 [color=\"ffa500\"]Exposed[/color] to all enemies. Draw 1 card.
+[color=\"ffa500\"]Exposed[/color] - Receive 50% more damage.[/center]"
+sound = ExtResource("3_ktya5")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

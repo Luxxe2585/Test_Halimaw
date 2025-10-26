@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://c6vy02ajmsvsh"]
+
+[ext_resource type="PackedScene" uid="uid://b5jbvbc1de3en" path="res://enemies/agta/agta_enemy_ai.tscn" id="1_ji5hj"]
+[ext_resource type="Texture2D" uid="uid://hv2mochq3dqc" path="res://assets/Monsters/Forest Monsters/Abat.png" id="2_ji5hj"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_6qssm"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_une1v"]
+
+[resource]
+script = ExtResource("3_6qssm")
+ai = ExtResource("1_ji5hj")
+name = "Awok"
+spawn_statuses = Array[ExtResource("4_une1v")]([])
+min_max_hp = 15
+max_max_hp = 23
+max_health = 23
+art = ExtResource("2_ji5hj")

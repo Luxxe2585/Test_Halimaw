@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://cmb1ybbmdtb3c"]
+
+[ext_resource type="PackedScene" uid="uid://syjnmfhl70" path="res://enemies/bohol_bakunawa/bakunawa_bohol_enemy_ai.tscn" id="1_7ng0e"]
+[ext_resource type="Texture2D" uid="uid://cuojugi8qqlc" path="res://assets/Monsters/Mountain monsters/bakunawa bohol.png" id="2_7ng0e"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_b0mr8"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_oyl86"]
+
+[resource]
+script = ExtResource("3_b0mr8")
+ai = ExtResource("1_7ng0e")
+name = "Bakunawa (Bohol)"
+spawn_statuses = Array[ExtResource("4_oyl86")]([])
+min_max_hp = 278
+max_max_hp = 299
+max_health = 299
+art = ExtResource("2_7ng0e")

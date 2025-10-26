@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://c3afy227f3cdm"]
+
+[ext_resource type="PackedScene" uid="uid://or3dajyg2jbx" path="res://enemies/aswang/tiktik_enemy_ai.tscn" id="1_ep2m1"]
+[ext_resource type="Texture2D" uid="uid://dw8sbmqi08egb" path="res://assets/Monsters/Forest Monsters/Aswang (tiktik).png" id="2_ep2m1"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_bw0mc"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_w6mab"]
+
+[resource]
+script = ExtResource("3_bw0mc")
+ai = ExtResource("1_ep2m1")
+name = "Tiktik"
+spawn_statuses = Array[ExtResource("4_w6mab")]([])
+min_max_hp = 15
+max_max_hp = 23
+max_health = 23
+art = ExtResource("2_ep2m1")

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ConfusionStatus" load_steps=3 format=3 uid="uid://crcc4f0jniv66"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_5b8p1"]
+[ext_resource type="Script" uid="uid://cdnegkfvdkhum" path="res://statuses/confusion.gd" id="2_brjwn"]
+
+[resource]
+script = ExtResource("2_brjwn")
+id = "confusion"
+type = 2
+stack_type = 0
+can_expire = false
+can_be_negative = false
+duration = 0
+stacks = 0
+icon = ExtResource("1_5b8p1")
+tooltip = "Confusion: Card costs are randomized when drawn."
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

@@ -1,0 +1,23 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://crtvcryel70nb"]
+
+[ext_resource type="Texture2D" uid="uid://hr8uqpm6dtbf" path="res://assets/Card Art Kudaman/Charm1.png" id="1_1ia8o"]
+[ext_resource type="Script" uid="uid://dys8fhx7xh5xj" path="res://characters/kudaman/cards/charm_plus.gd" id="2_1ia8o"]
+[ext_resource type="AudioStream" uid="uid://c5gq3l5o2bh0e" path="res://assets/sfx/blow-kiss.mp3" id="3_2du01"]
+
+[resource]
+script = ExtResource("2_1ia8o")
+id = "charm"
+name = "Lumay+"
+type = 1
+rarity = 0
+target = 2
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_1ia8o")
+tooltip_text = "[center]Apply [color=\"ff0000\"]2[/color] [color=\"ffa500\"]Exposed[/color] to all enemies.
+[color=\"ffa500\"]Exposed[/color] - Receive 50% more damage[/center]"
+sound = ExtResource("3_2du01")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

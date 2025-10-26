@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://wrasexbunw7c"]
+
+[ext_resource type="Texture2D" uid="uid://bl2hig231qxpy" path="res://assets/Storyboard/15.png" id="1_8jel7"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_3cumh"]
+
+[resource]
+script = ExtResource("2_3cumh")
+image = ExtResource("1_8jel7")
+text = "\"... is how you throw a punch.\"
+
+Labaw Donggon is launched straight out of the castle's doors like common trash. The force of the blow is so strong that he is sent tumbling down the mountain."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

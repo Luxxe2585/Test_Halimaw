@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="AtiAtihanEvent" load_steps=4 format=3 uid="uid://chrr4vu602ehq"]
+
+[ext_resource type="Texture2D" uid="uid://d05gawbyra0h2" path="res://assets/Events/Ati-Atihan.png" id="1_coraf"]
+[ext_resource type="Resource" uid="uid://dbx8mxny14m21" path="res://Scenes/events/event_resources/atiatihan_quiz_event.tres" id="2_8q4l1"]
+[ext_resource type="Script" uid="uid://gufx38hbk7x4" path="res://Scenes/events/event_resources/atiatihan_event.gd" id="2_jqtby"]
+
+[resource]
+script = ExtResource("2_jqtby")
+event_picture = ExtResource("1_coraf")
+event_title = "Atiatihan"
+event_text = "You hear drums thunder as people dance in painted faces. It's the Ati-Atihan Festival, celebrated in memory of the Ati people who once welcomed the ten Bornean datus."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_8q4l1")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

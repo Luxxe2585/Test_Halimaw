@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://jejftsua2il8"]
+
+[ext_resource type="Texture2D" uid="uid://b0do7q6iq7bb2" path="res://assets/Storyboard/14.png" id="1_turgt"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_xftny"]
+
+[resource]
+script = ExtResource("2_xftny")
+image = ExtResource("1_turgt")
+text = "\"This...\" he starts, before suddenly launching a punch into Labaw Donggon's stomach faster than he could react."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DatuMarikudoEvent" load_steps=4 format=3 uid="uid://chujy5p7eyejp"]
+
+[ext_resource type="Texture2D" uid="uid://bk75qh4lexu80" path="res://assets/Events/Datu Marikudo.png" id="1_20tin"]
+[ext_resource type="Script" uid="uid://nv5u0501upuq" path="res://Scenes/events/event_resources/datu_marikudo_event.gd" id="2_4vcrm"]
+[ext_resource type="Resource" uid="uid://bgcvcfdlo177f" path="res://Scenes/events/event_resources/datu_marikudo_quiz_event.tres" id="2_wwsaj"]
+
+[resource]
+script = ExtResource("2_4vcrm")
+event_picture = ExtResource("1_20tin")
+event_title = "Datu Marikudo"
+event_text = "An elderly man tells you stories of Datu Marikudo, the Ati chieftain whose name echoes through generations. 
+When the ten datus arrived from Borneo, fleeing tyranny, it was Marikudo who agreed to barter the lowlands of Panay in an event now known as the Barter of Panay."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_wwsaj")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,39 @@
+[gd_scene load_steps=11 format=3 uid="uid://bfweueslrb55o"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_4mlv5"]
+[ext_resource type="Script" uid="uid://c2y7u1aawr47x" path="res://enemies/marcupo/attack_action.gd" id="2_pyoin"]
+[ext_resource type="Script" uid="uid://cr0sjle2x2w0" path="res://enemies/marcupo/attack_action_2.gd" id="3_3jd0b"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_qd2bs"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_yo8yc"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_e0xvm"]
+[ext_resource type="AudioStream" uid="uid://djddhs6vloa2v" path="res://assets/sfx/snake-hiss-sound-effect.mp3" id="5_r7mu3"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="8_r1v14"]
+
+[sub_resource type="Resource" id="Resource_r1v14"]
+script = ExtResource("4_e0xvm")
+base_text = "%s"
+icon = ExtResource("3_yo8yc")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_lwbao"]
+script = ExtResource("4_e0xvm")
+base_text = "%s"
+icon = ExtResource("3_qd2bs")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="MarcupoEnemyAI" type="Node"]
+script = ExtResource("1_4mlv5")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_pyoin")
+intent = SubResource("Resource_r1v14")
+sound = ExtResource("5_r7mu3")
+type = 1
+chance_weight = 3.0
+
+[node name="AttackAction2" type="Node" parent="."]
+script = ExtResource("3_3jd0b")
+intent = SubResource("Resource_lwbao")
+sound = ExtResource("8_r1v14")
+type = 1
+chance_weight = 2.0

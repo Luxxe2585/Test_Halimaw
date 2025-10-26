@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://60pkwvjwj5xc"]
+
+[ext_resource type="PackedScene" uid="uid://5nxnuuicuh5" path="res://battles/act3/tier_1_tagalabongmarcupo2.tscn" id="1_1gnuo"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_ctadh"]
+
+[resource]
+script = ExtResource("2_ctadh")
+battle_tier = 1
+weight = 1.0
+gold_reward_min = 10
+gold_reward_max = 17
+enemies = ExtResource("1_1gnuo")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

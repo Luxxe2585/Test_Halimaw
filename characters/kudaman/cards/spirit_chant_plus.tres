@@ -1,0 +1,23 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bhw07p34keuhs"]
+
+[ext_resource type="Texture2D" uid="uid://b6ksfqhdkfnd6" path="res://assets/Card Art Kudaman/Spirit Chant_.png" id="1_squrr"]
+[ext_resource type="Script" uid="uid://ds1tpd3somhlu" path="res://characters/kudaman/cards/spirit_chant.gd" id="2_2yw3f"]
+[ext_resource type="AudioStream" uid="uid://bjfa8ojb0o8qm" path="res://assets/sfx/healing-magic.mp3" id="3_drtfj"]
+
+[resource]
+script = ExtResource("2_2yw3f")
+id = "spirit_chant_plus"
+name = "Amba Ispirito+"
+type = 1
+rarity = 1
+target = 0
+cost = 0
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_squrr")
+tooltip_text = "[center]Gain [color=\"0044ff\"]%s[/color] Block. Heal [color=\"00ff00\"]5[/color] health.
+Gain 1 less energy next turn.[/center]"
+sound = ExtResource("3_drtfj")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

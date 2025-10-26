@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://drwonymj1qv0v"]
+
+[ext_resource type="PackedScene" uid="uid://0k64rls8enjl" path="res://enemies/busaw/busaw_enemy_ai.tscn" id="1_vcfyc"]
+[ext_resource type="Texture2D" uid="uid://d0woxudwulsqr" path="res://assets/Monsters/Mountain monsters/busaw.png" id="2_4dlsj"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_johi6"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_ntupq"]
+
+[resource]
+script = ExtResource("3_johi6")
+ai = ExtResource("1_vcfyc")
+name = "Busaw"
+spawn_statuses = Array[ExtResource("4_ntupq")]([])
+min_max_hp = 48
+max_max_hp = 72
+max_health = 72
+art = ExtResource("2_4dlsj")

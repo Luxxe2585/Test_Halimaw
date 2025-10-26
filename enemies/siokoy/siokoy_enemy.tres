@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://ckktj5byycrld"]
+
+[ext_resource type="PackedScene" uid="uid://bcs1ssbhbd4bm" path="res://enemies/santelmo/santelmo_enemy_ai.tscn" id="1_w5i7v"]
+[ext_resource type="Texture2D" uid="uid://byeq488sgben4" path="res://assets/Monsters/Mangrove monsters/siokoy.png" id="2_rkury"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_nfbni"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_517u0"]
+
+[resource]
+script = ExtResource("3_nfbni")
+ai = ExtResource("1_w5i7v")
+name = "Siokoy"
+spawn_statuses = Array[ExtResource("4_517u0")]([])
+min_max_hp = 39
+max_max_hp = 47
+max_health = 47
+art = ExtResource("2_rkury")

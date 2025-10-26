@@ -1,0 +1,54 @@
+[gd_scene load_steps=14 format=3 uid="uid://0k64rls8enjl"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_vnavt"]
+[ext_resource type="Script" uid="uid://spvxd7mcrnmn" path="res://enemies/busaw/bite_action.gd" id="2_3douc"]
+[ext_resource type="Script" uid="uid://dr23ajr5sevoq" path="res://enemies/busaw/heal_attack_action.gd" id="3_m7r1n"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_pfue8"]
+[ext_resource type="Script" uid="uid://ci2jqgi1ud4cy" path="res://enemies/busaw/weak_action.gd" id="4_6bx84"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_kikg6"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="5_amqbu"]
+[ext_resource type="AudioStream" uid="uid://cp3wgsv1wls61" path="res://assets/sfx/soul-steal.mp3" id="7_amqbu"]
+[ext_resource type="Texture2D" uid="uid://cntfs3d0qw6o8" path="res://assets/icons/Poisoned Flask2.png" id="9_wcdqh"]
+[ext_resource type="AudioStream" uid="uid://d1sswvqd6yv3s" path="res://assets/sfx/squelch-40286.mp3" id="10_i43v3"]
+
+[sub_resource type="Resource" id="Resource_wcdqh"]
+script = ExtResource("4_kikg6")
+base_text = "%s"
+icon = ExtResource("3_pfue8")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_pfue8"]
+script = ExtResource("4_kikg6")
+base_text = "%s"
+icon = ExtResource("3_pfue8")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_i43v3"]
+script = ExtResource("4_kikg6")
+base_text = ""
+icon = ExtResource("9_wcdqh")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BusawEnemyAI" type="Node"]
+script = ExtResource("1_vnavt")
+
+[node name="BiteAction" type="Node" parent="."]
+script = ExtResource("2_3douc")
+intent = SubResource("Resource_wcdqh")
+sound = ExtResource("5_amqbu")
+type = 1
+chance_weight = 2.0
+
+[node name="HealAttackAction" type="Node" parent="."]
+script = ExtResource("3_m7r1n")
+intent = SubResource("Resource_pfue8")
+sound = ExtResource("7_amqbu")
+type = 1
+chance_weight = 3.0
+
+[node name="WeakAction" type="Node" parent="."]
+script = ExtResource("4_6bx84")
+intent = SubResource("Resource_i43v3")
+sound = ExtResource("10_i43v3")
+type = 1
+chance_weight = 1.0

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MemoryKeeperEvent" load_steps=4 format=3 uid="uid://bf7mw1j5v71d0"]
+
+[ext_resource type="Texture2D" uid="uid://boamhs3trjrgx" path="res://assets/Events/Memory Keeper.png" id="1_1aodj"]
+[ext_resource type="Resource" uid="uid://cjb26cpdds4ju" path="res://Scenes/events/event_resources/memory_keeper_quiz_event.tres" id="2_56aad"]
+[ext_resource type="Script" uid="uid://c25i6vs28c7yg" path="res://Scenes/events/event_resources/memory_keeper_event.gd" id="2_l65oq"]
+
+[resource]
+script = ExtResource("2_l65oq")
+event_picture = ExtResource("1_1aodj")
+event_title = "Memory Keeper"
+event_text = "In a quiet hut, a maiden hidden from the world shares her stories and songs. Known as a Binukot, her purity and memory preserve the people’s heritage."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_56aad")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

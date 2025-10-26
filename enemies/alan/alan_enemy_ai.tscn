@@ -1,0 +1,51 @@
+[gd_scene load_steps=13 format=3 uid="uid://kak0ksnb6omt"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_6koiu"]
+[ext_resource type="Script" uid="uid://bmd3g4xfadu1c" path="res://enemies/alan/strength_drain_action.gd" id="2_wev38"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_ml3cp"]
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="3_ow7ot"]
+[ext_resource type="Script" uid="uid://ro6ggor0gbpl" path="res://enemies/alan/alan_two_attack_action.gd" id="3_s7cov"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_3iyy7"]
+[ext_resource type="AudioStream" uid="uid://de4x1mbwsx2ep" path="res://assets/sfx/monster-screech.mp3" id="5_t0i1a"]
+[ext_resource type="AudioStream" uid="uid://b2fa4eymdwtp2" path="res://assets/sfx/slash-21834.mp3" id="8_vv0kp"]
+[ext_resource type="Script" uid="uid://cqtmutt8nl6fs" path="res://enemies/alan/alan_attack_action.gd" id="9_t0i1a"]
+
+[sub_resource type="Resource" id="Resource_vv0kp"]
+script = ExtResource("4_3iyy7")
+base_text = ""
+icon = ExtResource("3_ow7ot")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_fxafa"]
+script = ExtResource("4_3iyy7")
+base_text = "%s x 3"
+icon = ExtResource("3_ml3cp")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_t0i1a"]
+script = ExtResource("4_3iyy7")
+base_text = "%s"
+icon = ExtResource("3_ml3cp")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AlanEnemyAI" type="Node"]
+script = ExtResource("1_6koiu")
+
+[node name="StrengthDrainAction" type="Node" parent="."]
+script = ExtResource("2_wev38")
+intent = SubResource("Resource_vv0kp")
+sound = ExtResource("5_t0i1a")
+
+[node name="AlanTwoAttackAction" type="Node" parent="."]
+script = ExtResource("3_s7cov")
+intent = SubResource("Resource_fxafa")
+sound = ExtResource("8_vv0kp")
+type = 1
+chance_weight = 1.0
+
+[node name="AlanAttackAction" type="Node" parent="."]
+script = ExtResource("9_t0i1a")
+intent = SubResource("Resource_t0i1a")
+sound = ExtResource("8_vv0kp")
+type = 1
+chance_weight = 1.0

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ForestVictoryEvent" load_steps=3 format=3 uid="uid://i18hye5tcm15"]
+
+[ext_resource type="Texture2D" uid="uid://clyskpiqj8is1" path="res://assets/Events/Victory (Forest).png" id="1_h4rlo"]
+[ext_resource type="Script" uid="uid://beq4kd02aprkc" path="res://Scenes/events/event_resources/forest_boss_event.gd" id="2_two2a"]
+
+[resource]
+script = ExtResource("2_two2a")
+event_picture = ExtResource("1_h4rlo")
+event_title = "Forest Victory"
+event_text = "Not soon after the powerful monster breathed its last did the tribes of the forest and the plains celebrate their newfound peace with a great feast."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

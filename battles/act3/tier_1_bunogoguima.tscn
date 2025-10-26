@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://b8jfvvde2hy1j"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_0kpmg"]
+[ext_resource type="Resource" uid="uid://dv56mkda14c0w" path="res://enemies/bunog/bunog_enemy.tres" id="2_w26ge"]
+[ext_resource type="Resource" uid="uid://brovxcfagrb38" path="res://enemies/oguima/oguima_enemy.tres" id="3_d5o2u"]
+
+[node name="Tier0_Santelmo3" type="Node2D"]
+
+[node name="Enemy3" parent="." instance=ExtResource("1_0kpmg")]
+position = Vector2(160, 66)
+stats = ExtResource("2_w26ge")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_0kpmg")]
+position = Vector2(217, 65)
+stats = ExtResource("3_d5o2u")

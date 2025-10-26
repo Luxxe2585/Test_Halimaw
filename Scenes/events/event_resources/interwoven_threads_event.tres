@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="InterwovenThreadsEvent" load_steps=4 format=3 uid="uid://cwilylaaiihqx"]
+
+[ext_resource type="Resource" uid="uid://df73swa7y3i6s" path="res://Scenes/events/event_resources/interwoven_threads_quiz_event.tres" id="1_gd0ru"]
+[ext_resource type="Texture2D" uid="uid://btqljrpg5fx20" path="res://assets/Events/Interwoven Threads.png" id="1_hmhr4"]
+[ext_resource type="Script" uid="uid://beja3w0ehmked" path="res://Scenes/events/event_resources/interwoven_threads_event.gd" id="2_hmhr4"]
+
+[resource]
+script = ExtResource("2_hmhr4")
+event_picture = ExtResource("1_hmhr4")
+event_title = "Interwoven Threads"
+event_text = "You come across women patiently working on cloth, each stitch containing patterns of nature, myth, and memory. 
+
+This is Panubok embroidery, stories written not with ink, but with thread."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("1_gd0ru")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://d0fa2fh8j5oka"]
+
+[ext_resource type="PackedScene" uid="uid://bcs1ssbhbd4bm" path="res://enemies/santelmo/santelmo_enemy_ai.tscn" id="1_ian0c"]
+[ext_resource type="Texture2D" uid="uid://bl5jdfeu0pv0m" path="res://assets/Monsters/Mountain monsters/santelmo.png" id="2_hehyb"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_xwiuh"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_ocr1g"]
+
+[resource]
+script = ExtResource("3_xwiuh")
+ai = ExtResource("1_ian0c")
+name = "Santelmo"
+spawn_statuses = Array[ExtResource("4_ocr1g")]([])
+min_max_hp = 29
+max_max_hp = 36
+max_health = 46
+art = ExtResource("2_hehyb")

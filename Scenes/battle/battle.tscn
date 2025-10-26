@@ -1,0 +1,219 @@
+[gd_scene load_steps=26 format=3 uid="uid://c8to7m7o1dosf"]
+
+[ext_resource type="Script" uid="uid://drbdqpx6v7t7t" path="res://Scenes/battle/battle.gd" id="1_x4urx"]
+[ext_resource type="Script" uid="uid://diy470trpknvg" path="res://Scenes/ui/hand.gd" id="2_68tn6"]
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="2_dyflm"]
+[ext_resource type="PackedScene" uid="uid://vld6gf48k5cy" path="res://Scenes/player/player.tscn" id="3_a516k"]
+[ext_resource type="AudioStream" uid="uid://olwxb688oc4l" path="res://assets/sfx/battle-fighting-warrior-drums-372078.mp3" id="3_lul2p"]
+[ext_resource type="PackedScene" uid="uid://v2movsqhifie" path="res://Scenes/card_target_selector/card_target_selector.tscn" id="3_qr86g"]
+[ext_resource type="Resource" uid="uid://cjfb6vtrdtpij" path="res://characters/kudaman/kudaman.tres" id="4_3xvnf"]
+[ext_resource type="Script" uid="uid://c2ivx80uxeqhi" path="res://enemy/enemy_handler.gd" id="4_6hd61"]
+[ext_resource type="Texture2D" uid="uid://dvg08wfowqttb" path="res://assets/backgrounds/Mountains.png" id="4_iqjay"]
+[ext_resource type="Resource" uid="uid://v8lhabft76dr" path="res://enemies/ztest/crab/crab_enemy.tres" id="5_vmbv6"]
+[ext_resource type="Script" uid="uid://ca3hhk56m7pke" path="res://Scenes/player/player_handler.gd" id="8_0i6y0"]
+[ext_resource type="Resource" uid="uid://jjhokoueolpa" path="res://enemies/ztest/bat/bat_enemy.tres" id="8_vs8rc"]
+[ext_resource type="Script" uid="uid://etlu10fdp2ok" path="res://Scenes/ui/battle_ui.gd" id="8_y8c34"]
+[ext_resource type="PackedScene" uid="uid://ft50giqole3t" path="res://Scenes/ui/mana_ui.tscn" id="11_1ylny"]
+[ext_resource type="PackedScene" uid="uid://8hk765syi1qn" path="res://Scenes/ui/tooltip.tscn" id="12_qvlce"]
+[ext_resource type="Theme" uid="uid://cs70soavk1tuw" path="res://main_theme.tres" id="13_edfsv"]
+[ext_resource type="Script" uid="uid://cvnef2lk77m27" path="res://Scenes/ui/red_flash.gd" id="15_3s4hg"]
+[ext_resource type="PackedScene" uid="uid://b8nwlxqcw2jel" path="res://Scenes/ui/card_pile_button.tscn" id="17_al37u"]
+[ext_resource type="PackedScene" uid="uid://bv0wmctm8sthw" path="res://Scenes/ui/battle_over_panel.tscn" id="17_krfx7"]
+[ext_resource type="Texture2D" uid="uid://dsoddc48euo7w" path="res://assets/icons/Cards (Moon).png" id="18_lul2p"]
+[ext_resource type="Texture2D" uid="uid://bhuxrqwy2s46w" path="res://assets/icons/Cards (Sun).png" id="19_vj5c1"]
+[ext_resource type="PackedScene" uid="uid://bnnfg3ece55j8" path="res://Scenes/ui/card_pile_view.tscn" id="21_4nobf"]
+[ext_resource type="PackedScene" uid="uid://b3r6cgoaaxhuc" path="res://Scenes/ui/status_view.tscn" id="22_iqjay"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_pr673"]
+load_path = "res://.godot/imported/Forest.png-b8d2934ed22bdbe42527b7182575299f.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lu5g3"]
+size = Vector2(256, 90)
+
+[node name="Battle" type="Node2D"]
+script = ExtResource("1_x4urx")
+char_stats = ExtResource("4_3xvnf")
+music = ExtResource("3_lul2p")
+background_art = SubResource("CompressedTexture2D_pr673")
+metadata/_edit_lock_ = true
+
+[node name="Background" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+modulate = Color(0.560955, 0.560955, 0.560955, 1)
+position = Vector2(0, -9.53674e-07)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4_iqjay")
+centered = false
+region_rect = Rect2(256, 0, 0, 0)
+
+[node name="CardDropArea" type="Area2D" parent="."]
+visible = false
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CardDropArea"]
+position = Vector2(128, 50)
+shape = SubResource("RectangleShape2D_lu5g3")
+debug_color = Color(0, 0.6, 0.701961, 0.117647)
+
+[node name="EnemyHandler" type="Node2D" parent="." groups=["enemy_handler"]]
+script = ExtResource("4_6hd61")
+
+[node name="BatEnemy" parent="EnemyHandler" instance=ExtResource("2_dyflm")]
+position = Vector2(138, 46)
+stats = ExtResource("8_vs8rc")
+
+[node name="CrabEnemy" parent="EnemyHandler" instance=ExtResource("2_dyflm")]
+position = Vector2(186, 65)
+stats = ExtResource("5_vmbv6")
+
+[node name="BatEnemy2" parent="EnemyHandler" instance=ExtResource("2_dyflm")]
+position = Vector2(228, 50)
+stats = ExtResource("8_vs8rc")
+
+[node name="Player" parent="." instance=ExtResource("3_a516k")]
+position = Vector2(49, 66)
+stats = ExtResource("4_3xvnf")
+
+[node name="CardTargetSelector" parent="." instance=ExtResource("3_qr86g")]
+
+[node name="PlayerHandler" type="Node" parent="." node_paths=PackedStringArray("player", "hand") groups=["player_handler"]]
+script = ExtResource("8_0i6y0")
+player = NodePath("../Player")
+hand = NodePath("../BattleUI/Hand")
+
+[node name="BattleUI" type="CanvasLayer" parent="." groups=["battle_ui", "ui_layer"]]
+script = ExtResource("8_y8c34")
+
+[node name="Hand" type="Control" parent="BattleUI" node_paths=PackedStringArray("player")]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -33.0
+offset_bottom = 12.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("2_68tn6")
+player = NodePath("../../Player")
+char_stats = ExtResource("4_3xvnf")
+
+[node name="ManaUI" parent="BattleUI" instance=ExtResource("11_1ylny")]
+offset_top = -44.0
+offset_bottom = -26.0
+char_stats = ExtResource("4_3xvnf")
+
+[node name="EndTurnButton" type="Button" parent="BattleUI"]
+unique_name_in_owner = true
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -30.0
+offset_top = -34.0
+offset_right = -5.0
+offset_bottom = -24.0
+grow_horizontal = 0
+grow_vertical = 0
+theme = ExtResource("13_edfsv")
+theme_override_font_sizes/font_size = 4
+text = "End Turn"
+
+[node name="DiscardPileButton" parent="BattleUI" node_paths=PackedStringArray("counter") instance=ExtResource("17_al37u")]
+unique_name_in_owner = true
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 6.0
+offset_top = -18.0
+offset_right = 22.0
+offset_bottom = -2.0
+grow_vertical = 0
+texture_normal = ExtResource("18_lul2p")
+counter = NodePath("Counter")
+
+[node name="Counter" type="Label" parent="BattleUI/DiscardPileButton"]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 12.0
+offset_right = 18.0
+offset_bottom = 18.0
+text = "9
+"
+horizontal_alignment = 1
+
+[node name="DrawPileButton" parent="BattleUI" node_paths=PackedStringArray("counter") instance=ExtResource("17_al37u")]
+unique_name_in_owner = true
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -22.0
+offset_top = -18.0
+offset_right = -6.0
+offset_bottom = -2.0
+grow_horizontal = 0
+grow_vertical = 0
+texture_normal = ExtResource("19_vj5c1")
+counter = NodePath("Counter")
+
+[node name="Counter" type="Label" parent="BattleUI/DrawPileButton"]
+layout_mode = 0
+offset_left = -2.0
+offset_top = 12.0
+offset_right = 8.0
+offset_bottom = 18.0
+text = "99
+"
+horizontal_alignment = 1
+
+[node name="RedFlash" type="CanvasLayer" parent="."]
+layer = 2
+script = ExtResource("15_3s4hg")
+
+[node name="ColorRect" type="ColorRect" parent="RedFlash"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0.443137, 0.443137, 0)
+metadata/_edit_lock_ = true
+
+[node name="Timer" type="Timer" parent="RedFlash"]
+wait_time = 0.1
+one_shot = true
+
+[node name="BattleOverLayer" type="CanvasLayer" parent="."]
+layer = 2
+
+[node name="BattleOverPanel" parent="BattleOverLayer" instance=ExtResource("17_krfx7")]
+visible = false
+
+[node name="CardPileViews" type="CanvasLayer" parent="."]
+layer = 4
+
+[node name="DrawPileView" parent="CardPileViews" instance=ExtResource("21_4nobf")]
+unique_name_in_owner = true
+visible = false
+
+[node name="DiscardPileView" parent="CardPileViews" instance=ExtResource("21_4nobf")]
+unique_name_in_owner = true
+visible = false
+
+[node name="StatusViewLayer" type="CanvasLayer" parent="."]
+layer = 4
+
+[node name="StatusView" parent="StatusViewLayer" instance=ExtResource("22_iqjay")]
+visible = false
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+layer = 4
+
+[node name="Tooltip" parent="CanvasLayer" instance=ExtResource("12_qvlce")]
+visible = false
+offset_top = 5.0
+offset_bottom = 41.0

@@ -1,0 +1,69 @@
+[gd_scene load_steps=18 format=3 uid="uid://b7u7ra6xxresh"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_yse38"]
+[ext_resource type="Script" uid="uid://c87ykd02q8xkx" path="res://enemies/awok/awok_attack_action.gd" id="2_twgbv"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_13vw3"]
+[ext_resource type="Script" uid="uid://d3tlln23qe8dw" path="res://enemies/awok/awok_block_action.gd" id="3_n842b"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_4ghpv"]
+[ext_resource type="Script" uid="uid://bvycdc0d0uri8" path="res://enemies/awok/awok_weak_action.gd" id="4_twgbv"]
+[ext_resource type="AudioStream" uid="uid://de2ryat1pxq6" path="res://global/art/enemy_attack.ogg" id="5_oaass"]
+[ext_resource type="Texture2D" uid="uid://smcgkwvn3yhe" path="res://assets/icons/Shield.png" id="7_gwaax"]
+[ext_resource type="AudioStream" uid="uid://k8m4o3hlwm7l" path="res://global/art/enemy_block.ogg" id="8_kud7i"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="10_teieh"]
+[ext_resource type="AudioStream" uid="uid://f8qf2ivajl43" path="res://assets/sfx/dark-magic-3.mp3" id="11_teieh"]
+[ext_resource type="Script" uid="uid://chrodjxbs407i" path="res://enemies/awok/awok_capitalize_action.gd" id="12_6s107"]
+[ext_resource type="AudioStream" uid="uid://de4x1mbwsx2ep" path="res://assets/sfx/monster-screech.mp3" id="13_2a62f"]
+
+[sub_resource type="Resource" id="Resource_y0vdr"]
+script = ExtResource("4_4ghpv")
+base_text = "%s x 2"
+icon = ExtResource("3_13vw3")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_teieh"]
+script = ExtResource("4_4ghpv")
+base_text = ""
+icon = ExtResource("7_gwaax")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_6s107"]
+script = ExtResource("4_4ghpv")
+base_text = "%s"
+icon = ExtResource("10_teieh")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_8wqgb"]
+script = ExtResource("4_4ghpv")
+base_text = "%s"
+icon = ExtResource("3_13vw3")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AwokEnemyAI" type="Node"]
+script = ExtResource("1_yse38")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_twgbv")
+damage = 6
+intent = SubResource("Resource_y0vdr")
+sound = ExtResource("5_oaass")
+type = 1
+chance_weight = 3.0
+
+[node name="BlockAction" type="Node" parent="."]
+script = ExtResource("3_n842b")
+intent = SubResource("Resource_teieh")
+sound = ExtResource("8_kud7i")
+type = 1
+chance_weight = 1.0
+
+[node name="AwokWeakAction" type="Node" parent="."]
+script = ExtResource("4_twgbv")
+intent = SubResource("Resource_6s107")
+sound = ExtResource("11_teieh")
+type = 1
+chance_weight = 2.0
+
+[node name="AwokCapitalize" type="Node" parent="."]
+script = ExtResource("12_6s107")
+intent = SubResource("Resource_8wqgb")
+sound = ExtResource("13_2a62f")

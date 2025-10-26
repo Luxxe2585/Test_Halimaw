@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cgcwmacemo7hn"]
+
+[ext_resource type="Texture2D" uid="uid://p2k8n2r8gwpr" path="res://assets/Storyboard/79.png" id="1_1bnty"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_yb6at"]
+
+[resource]
+script = ExtResource("2_yb6at")
+image = ExtResource("1_1bnty")
+text = "So strong was the impact that it pulverized both monsters turning them into little more than a rain  of viscera and blood that dropped to the ground below.
+
+\"How are you so strong!?\" Tuwan Putli exclaimed in shock."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

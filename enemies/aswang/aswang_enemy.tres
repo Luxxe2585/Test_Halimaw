@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://c3flgya6l38yn"]
+
+[ext_resource type="PackedScene" uid="uid://djb4vyptuq7ao" path="res://enemies/aswang/aswang_enemy_ai.tscn" id="1_e841y"]
+[ext_resource type="Texture2D" uid="uid://dic3m4v77sbi7" path="res://assets/Monsters/Forest Monsters/Aswang.png" id="2_e841y"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_c642v"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_k36hm"]
+
+[resource]
+script = ExtResource("3_c642v")
+ai = ExtResource("1_e841y")
+name = "Aswang"
+spawn_statuses = Array[ExtResource("4_k36hm")]([])
+min_max_hp = 110
+max_max_hp = 150
+max_health = 150
+art = ExtResource("2_e841y")

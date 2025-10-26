@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://cph0d73jc40w5"]
+
+[ext_resource type="PackedScene" uid="uid://u2oqgaxtijj4" path="res://battles/act1/tier_3_aswang.tscn" id="1_bhr3s"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_xchk8"]
+
+[resource]
+script = ExtResource("2_xchk8")
+battle_tier = 3
+weight = 1.0
+gold_reward_min = 105
+gold_reward_max = 125
+enemies = ExtResource("1_bhr3s")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

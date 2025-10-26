@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ToxicAuraStatus" load_steps=3 format=3 uid="uid://b2hp7uchh2yly"]
+
+[ext_resource type="Texture2D" uid="uid://bd1ce6y08k0q1" path="res://assets/icons/Poisoned Skull.png" id="1_f7rdx"]
+[ext_resource type="Script" uid="uid://r440vjpeopr5" path="res://statuses/toxic_aura.gd" id="1_ns6xo"]
+
+[resource]
+script = ExtResource("1_ns6xo")
+id = "toxic_aura"
+type = 1
+stack_type = 1
+can_expire = false
+can_be_negative = false
+duration = 0
+stacks = 1
+icon = ExtResource("1_f7rdx")
+tooltip = "Toxic Aura: at the end  of the turn, apply  %s Poison"
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

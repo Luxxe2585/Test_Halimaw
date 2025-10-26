@@ -1,0 +1,22 @@
+extends Card
+
+const WEAK_STATUS = preload("res://statuses/weak.tres")
+
+var weak_duration := 5
+
+
+func get_default_tooltip() -> String:
+	return tooltip_text
+
+
+func get_updated_tooltip(player_modifiers: ModifierHandler, enemy_modifiers: ModifierHandler) -> String:
+	return tooltip_text
+
+
+func apply_effects(targets: Array[Node], modifiers: ModifierHandler) -> void:
+	var status_effect := StatusEffect.new()
+	var weak := WEAK_STATUS.duplicate()
+	weak.duration = weak_duration
+	status_effect.status = weak
+	status_effect.execute(targets)
+	

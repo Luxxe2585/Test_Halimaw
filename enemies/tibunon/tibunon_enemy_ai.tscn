@@ -1,0 +1,39 @@
+[gd_scene load_steps=11 format=3 uid="uid://byow7brw5b0s5"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_oclio"]
+[ext_resource type="Script" uid="uid://qa372pdo6mdw" path="res://enemies/tibunon/attack_action.gd" id="2_xo0bx"]
+[ext_resource type="Script" uid="uid://b3omfqsb5tmeb" path="res://enemies/tibunon/weak_action.gd" id="3_0akd5"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_qwl80"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_gid77"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="5_3vnrf"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="7_w24pw"]
+[ext_resource type="AudioStream" uid="uid://0l80b158d0ex" path="res://assets/sfx/water-splash-199583.mp3" id="8_s036t"]
+
+[sub_resource type="Resource" id="Resource_jdlum"]
+script = ExtResource("4_gid77")
+base_text = "%s"
+icon = ExtResource("3_qwl80")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_o3est"]
+script = ExtResource("4_gid77")
+base_text = ""
+icon = ExtResource("7_w24pw")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="TibunonEnemyAI" type="Node"]
+script = ExtResource("1_oclio")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_xo0bx")
+intent = SubResource("Resource_jdlum")
+sound = ExtResource("5_3vnrf")
+type = 1
+chance_weight = 1.0
+
+[node name="WeakAction" type="Node" parent="."]
+script = ExtResource("3_0akd5")
+intent = SubResource("Resource_o3est")
+sound = ExtResource("8_s036t")
+type = 1
+chance_weight = 1.0

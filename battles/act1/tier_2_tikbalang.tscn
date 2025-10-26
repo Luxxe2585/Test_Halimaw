@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://2253jpiyk301"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_ppbm7"]
+[ext_resource type="Resource" uid="uid://bsuonmlstfo7f" path="res://enemies/tikbalang/tikbalang_enemy.tres" id="2_ppbm7"]
+[ext_resource type="Resource" uid="uid://cwf2h0v8vbvd4" path="res://enemies/aghoy/aghoy_enemy.tres" id="3_vmb2v"]
+
+[node name="Tier2Tikbalang" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_ppbm7")]
+position = Vector2(166, 65)
+stats = ExtResource("2_ppbm7")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_ppbm7")]
+position = Vector2(209, 65)
+stats = ExtResource("3_vmb2v")

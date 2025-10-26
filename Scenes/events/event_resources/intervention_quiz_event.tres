@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://d0frt1nmhwr4i"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_e0thr"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_gnonu"]
+
+[resource]
+script = ExtResource("2_gnonu")
+correct_answer = "Drown the offenders"
+wrong_answer1 = "Curse the offenders"
+wrong_answer2 = "Burn the offenders"
+event_picture = ExtResource("1_e0thr")
+event_title = "Test of Wisdom"
+event_text = "What might Kataw do when angered?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

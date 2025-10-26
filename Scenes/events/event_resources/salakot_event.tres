@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SalakotEvent" load_steps=4 format=3 uid="uid://woql0ud7nmc"]
+
+[ext_resource type="Script" uid="uid://c3vnnrdwovpmn" path="res://Scenes/events/event_resources/salakot_event.gd" id="1_o1ufw"]
+[ext_resource type="Texture2D" uid="uid://bcfj0whlc8mda" path="res://assets/Events/The salakot_.png" id="1_y56m8"]
+[ext_resource type="Resource" uid="uid://cecc0gnm8f3cf" path="res://Scenes/events/event_resources/salakot_quiz_event.tres" id="2_d0bie"]
+
+[resource]
+script = ExtResource("1_o1ufw")
+event_picture = ExtResource("1_y56m8")
+event_title = "Salakot"
+event_text = "You enter an exchange of goods. As you sift through the items, your eyes drift to a simple woven salakot. You think of another wide-brimmed hat, one made of gold. Elders speak of the exchange between Datu Puti and Datu Marikudo, trading goods for the lowlands of Panay."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_d0bie")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

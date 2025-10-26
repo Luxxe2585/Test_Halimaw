@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RumorsEvent" load_steps=4 format=3 uid="uid://dwpui2feoncxb"]
+
+[ext_resource type="Texture2D" uid="uid://u43t6pgktcfy" path="res://assets/Events/Boar tracks.png" id="1_rg2aw"]
+[ext_resource type="Resource" uid="uid://byor2308we8sr" path="res://Scenes/events/event_resources/boar_tracks_quiz_event.tres" id="2_f4mqn"]
+[ext_resource type="Script" uid="uid://cm7tygbp757au" path="res://Scenes/events/event_resources/boar_tracks_event.gd" id="3_d5xjn"]
+
+[resource]
+script = ExtResource("3_d5xjn")
+event_picture = ExtResource("1_rg2aw")
+event_title = "Boar Tracks"
+event_text = "You find boar tracks that seem fairly new. The trail is bloody, perhaps its wounded enough for an easy kill... "
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_f4mqn")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

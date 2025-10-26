@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TheHeronEvent" load_steps=4 format=3 uid="uid://1m4nqny3nxnd"]
+
+[ext_resource type="Texture2D" uid="uid://c3ox38d8iddqk" path="res://assets/Events/The heron.png" id="1_0oq5j"]
+[ext_resource type="Resource" uid="uid://dn3a1pwg504hy" path="res://Scenes/events/event_resources/heron_quiz_event.tres" id="2_v7mfq"]
+[ext_resource type="Script" uid="uid://dyxu7uwtpl4jx" path="res://Scenes/events/event_resources/heron_event.gd" id="3_25svp"]
+
+[resource]
+script = ExtResource("3_25svp")
+event_picture = ExtResource("1_0oq5j")
+event_title = "The Heron"
+event_text = "A large majestic pink bird lands silently nearby. There is something mythical and intelligent in its gaze. This is no ordinary bird..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_v7mfq")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

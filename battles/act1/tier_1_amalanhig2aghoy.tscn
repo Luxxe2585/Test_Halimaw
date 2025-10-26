@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cc5dca1mredm7"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_nkb0y"]
+[ext_resource type="Resource" uid="uid://815iaahqvep3" path="res://enemies/amalanhig/amamalanhig_enemy.tres" id="2_h2qbc"]
+[ext_resource type="Resource" uid="uid://cwf2h0v8vbvd4" path="res://enemies/aghoy/aghoy_enemy.tres" id="3_h2qbc"]
+
+[node name="Tier1_Amalanhig3" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_nkb0y")]
+position = Vector2(150, 65)
+stats = ExtResource("2_h2qbc")
+
+[node name="Enemy3" parent="." instance=ExtResource("1_nkb0y")]
+position = Vector2(185, 45)
+stats = ExtResource("2_h2qbc")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_nkb0y")]
+position = Vector2(219, 65)
+stats = ExtResource("3_h2qbc")

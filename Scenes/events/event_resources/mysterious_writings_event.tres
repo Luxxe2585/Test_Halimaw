@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="MysteriousWritingsEvent" load_steps=4 format=3 uid="uid://dubwflwoevlqu"]
+
+[ext_resource type="Texture2D" uid="uid://dxxwio8yw7b8e" path="res://assets/Events/Mysterious writing.png" id="1_28j64"]
+[ext_resource type="Script" uid="uid://c22q7f8200v13" path="res://Scenes/events/event_resources/mysterious_writings_event.gd" id="2_5jai0"]
+[ext_resource type="Resource" uid="uid://c7b0yx34crhhw" path="res://Scenes/events/event_resources/mysterious_writings_quiz_event.tres" id="2_r436a"]
+
+[resource]
+script = ExtResource("2_5jai0")
+event_picture = ExtResource("1_28j64")
+event_title = "Mysterious Writings"
+event_text = "You happen upon the remnants of what appears to be an abandoned camp. There is debris everywhere..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_r436a")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

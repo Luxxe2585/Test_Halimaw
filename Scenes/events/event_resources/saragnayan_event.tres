@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SaragnayanEvent" load_steps=3 format=3 uid="uid://bc43hwmwdntm5"]
+
+[ext_resource type="Texture2D" uid="uid://cvu06k44yqaw7" path="res://assets/Events/Victory (mountains).png" id="1_3xgej"]
+[ext_resource type="Script" uid="uid://bh6lm2gja1ajp" path="res://Scenes/events/event_resources/saragnayan_event.gd" id="3_5a8tw"]
+
+[resource]
+script = ExtResource("3_5a8tw")
+event_picture = ExtResource("1_3xgej")
+event_title = "Saragnayan"
+event_text = "The death of the great monster has freed the tribes of the mountain from its tyranny. In thanks, they let you know that there is a giant boar nearby that is said to be the source of the God of Monsters' invincibility."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

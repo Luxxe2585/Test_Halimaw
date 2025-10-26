@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://daa8g16qb5e5b"]
+
+[ext_resource type="Script" uid="uid://lpjtgosr1lr2" path="res://characters/kudaman/cards/pump_up.gd" id="1_lkb6h"]
+[ext_resource type="Texture2D" uid="uid://h5wmp6jiyemv" path="res://assets/Card Art Kudaman/Pump Up.png" id="1_xn0f2"]
+[ext_resource type="AudioStream" uid="uid://byhf578btm5q2" path="res://assets/sfx/male-exertion-grunts.mp3" id="3_l1dny"]
+[ext_resource type="Resource" uid="uid://baj64uq0p6d1g" path="res://characters/kudaman/cards/pump_up_plus.tres" id="4_ytu5h"]
+
+[resource]
+script = ExtResource("1_lkb6h")
+id = "pump_up"
+name = "Pabaskóg"
+type = 1
+rarity = 0
+target = 0
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_xn0f2")
+tooltip_text = "[center]Gain 1 [color=\"ffa500\"]Strength[/color] and Draw 1 card.
+[/center]"
+sound = ExtResource("3_l1dny")
+upgrade = ExtResource("4_ytu5h")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

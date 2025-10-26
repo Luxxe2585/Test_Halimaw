@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bd8v75b4rcuvb"]
+
+[ext_resource type="Texture2D" uid="uid://bdrq41cxwlp8c" path="res://assets/Card Art Kudaman/Resolve_.png" id="1_7sw7k"]
+[ext_resource type="Script" uid="uid://qo4pvhami0pj" path="res://characters/kudaman/cards/resolve_plus.gd" id="2_43qhc"]
+[ext_resource type="AudioStream" uid="uid://f8qf2ivajl43" path="res://assets/sfx/dark-magic-3.mp3" id="3_70tc6"]
+
+[resource]
+script = ExtResource("2_43qhc")
+id = "resolve_plus"
+name = "Sányog+"
+type = 1
+rarity = 0
+target = 0
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_7sw7k")
+tooltip_text = "[center]Gain 5 [color=\"ffa500\"]Strength[/color] and [color=\"ffa500\"]Discard[/color] 1 random card from hand.[/center]"
+sound = ExtResource("3_70tc6")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

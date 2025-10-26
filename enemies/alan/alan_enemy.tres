@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=6 format=3 uid="uid://lp7w406n5m3y"]
+
+[ext_resource type="PackedScene" uid="uid://kak0ksnb6omt" path="res://enemies/alan/alan_enemy_ai.tscn" id="1_4n7m3"]
+[ext_resource type="Texture2D" uid="uid://ccvpwqqfw6e66" path="res://assets/Monsters/Forest Monsters/Alan.png" id="2_nol2j"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_qvg6h"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_5adn8"]
+[ext_resource type="Resource" uid="uid://bjkg81beigyc0" path="res://statuses/damage_reduction.tres" id="5_q7u7g"]
+
+[resource]
+script = ExtResource("3_qvg6h")
+ai = ExtResource("1_4n7m3")
+name = "Agta"
+spawn_statuses = Array[ExtResource("4_5adn8")]([ExtResource("5_q7u7g")])
+min_max_hp = 58
+max_max_hp = 63
+max_health = 86
+art = ExtResource("2_nol2j")

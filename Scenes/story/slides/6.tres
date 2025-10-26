@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://dd0sdjdhmrvn4"]
+
+[ext_resource type="Texture2D" uid="uid://byewfry4caxgy" path="res://assets/Storyboard/9.png" id="1_nxyvn"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_74vpw"]
+
+[resource]
+script = ExtResource("2_74vpw")
+image = ExtResource("1_nxyvn")
+text = "\"It should be obvious. I've been hearing stories that the most beautiful woman in the world was here.\" he smirks. 
+
+\"And I have to say...\" Labaw Donggon's eyes roam all over Sinagmaling's body. \"The stories were not exaggerating.\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="PrecautionsEvent" load_steps=4 format=3 uid="uid://c5fq10abqt8ij"]
+
+[ext_resource type="Texture2D" uid="uid://pe5expdlm8vf" path="res://assets/Events/Precautions_.png" id="1_hgava"]
+[ext_resource type="Resource" uid="uid://bcrxn3c8m1ova" path="res://Scenes/events/event_resources/precautions_quiz_event.tres" id="2_e0cio"]
+[ext_resource type="Script" uid="uid://u03kgjmlhduf" path="res://Scenes/events/event_resources/precautions_event.gd" id="3_s1mr5"]
+
+[resource]
+script = ExtResource("3_s1mr5")
+event_picture = ExtResource("1_hgava")
+event_title = "Precautions"
+event_text = "Deciding to rest indoors for the night, locals advise you to place wards for safety. There are whispers of Awok recently. 
+
+Unfortunately, you don't have any of those items with you. Perhaps you can obtain some from others."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_e0cio")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

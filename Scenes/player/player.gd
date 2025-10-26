@@ -1,0 +1,107 @@
+class_name Player
+extends Node2D
+
+const WHITE_SPRITE_MATERIAL := preload("res://global/art/white_sprite_material.tres")
+
+@export var stats: CharacterStats : set = set_character_stats
+
+@onready var sprite_2d: Sprite2D = $Sprite2D
+@onready var stats_ui: StatsUI = $StatsUI
+@onready var status_handler: StatusHandler = $StatusHandler
+@onready var modifier_handler: ModifierHandler = $ModifierHandler
+
+
+func _ready() -> void:
+	status_handler.status_owner = self
+
+
+func set_character_stats(value: CharacterStats) -> void:
+	stats = value
+	
+	if not stats.stats_changed.is_connected(update_stats):
+		stats.stats_changed.connect(update_stats)
+	
+	update_player()
+
+
+func update_player() -> void:
+	if not stats is CharacterStats:
+		return
+	if not is_inside_tree():
+		await ready
+	
+	sprite_2d.texture = stats.art
+	update_stats()
+
+
+func update_stats() -> void:
+	stats_ui.update_stats(stats)
+
+
+func get_modified_block_gain(base_block: int) -> int:
+	return modifier_handler.get_modified_value(base_block, Modifier.Type.BLOCK_GAINED)
+
+
+func take_damage(damage: int, which_modifier: Modifier.Type) -> void:
+	if stats.health <= 0:
+		return
+	
+	sprite_2d.material = WHITE_SPRITE_MATERIAL
+	var modified_damage := modifier_handler.get_modified_value(damage, which_modifier)
+	
+	var intangible_status = status_handler._get_status("intangible")
+	if intangible_status and modified_damage > 1:
+		modified_damage = 1
+	
+	
+	var damage_reduction := 0
+	if status_handler:
+		for status_ui in status_handler.get_children():
+			var status = status_ui.status
+			if status.id == "damage_reduction":
+				damage_reduction += status.stacks
+	
+	
+	var intuition_status = status_handler._get_status("intuition") as IntuitionStatus
+	if intuition_status and intuition_status.should_block_damage(modified_damage, stats.block):
+		# Calculate how much damage would actually hit health
+		var health_damage = max(0, modified_damage - stats.block)
+		
+		if health_damage > 0:
+			# Block the health damage using Intuition
+			intuition_status.block_damage()
+			
+			# Only apply damage to block, not health
+			stats.block = max(0, stats.block - modified_damage)
+			
+			# Show visual effects
+			var tween := create_tween()
+			tween.tween_callback(Shaker.shake.bind(self, 16, 0.15))
+			tween.tween_interval(0.17)
+			
+			tween.finished.connect(
+				func():
+					sprite_2d.material = null
+			)
+			return
+	
+	
+	var tweeni := create_tween()
+	tweeni.tween_callback(Shaker.shake.bind(self, 16, 0.15))
+	tweeni.tween_callback(stats.take_damage.bind(modified_damage, damage_reduction))
+	tweeni.tween_interval(0.17)
+	
+	tweeni.finished.connect(
+		func():
+			sprite_2d.material = null
+			
+			if modified_damage > stats.block:
+				var plated = status_handler._get_status("plated_armor")
+				if plated:
+					plated.stacks = max(0, plated.stacks - 1)
+			
+			if stats.health <= 0:
+				Events.player_died.emit()
+				queue_free()
+	)
+	

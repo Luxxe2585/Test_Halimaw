@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dalp1akiqt1ds"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_pn4xq"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_x71jp"]
+
+[resource]
+script = ExtResource("2_x71jp")
+correct_answer = "Dark skin, curly hair, and short stature"
+wrong_answer1 = "Fair skin, long hair, and tall build"
+wrong_answer2 = "Tattoos covering their entire bodies"
+event_picture = ExtResource("1_pn4xq")
+event_title = "Test of Wisdom"
+event_text = "The Ati, one of the oldest indigenous groups in the Philippines, are distinct for their...?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

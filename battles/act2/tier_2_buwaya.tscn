@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://bbu2l5x2o8477"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_u434a"]
+[ext_resource type="Resource" uid="uid://dab4d30y5kads" path="res://enemies/buwaya/buwaya_enemy.tres" id="2_vr8a5"]
+
+[node name="Tier2Buwaya" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_u434a")]
+position = Vector2(203, 70)
+stats = ExtResource("2_vr8a5")

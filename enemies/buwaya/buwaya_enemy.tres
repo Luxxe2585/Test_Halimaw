@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dab4d30y5kads"]
+
+[ext_resource type="PackedScene" uid="uid://cx4is8yu36c4t" path="res://enemies/buwaya/buwaya_enemy_ai.tscn" id="1_6u0i1"]
+[ext_resource type="Texture2D" uid="uid://cmpgg5org4cfp" path="res://assets/Monsters/Mangrove monsters/buwaya.png" id="2_6u0i1"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_l0wa4"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_yvjc1"]
+
+[resource]
+script = ExtResource("3_l0wa4")
+ai = ExtResource("1_6u0i1")
+name = "Buwaya"
+spawn_statuses = Array[ExtResource("4_yvjc1")]([])
+min_max_hp = 154
+max_max_hp = 160
+max_health = 160
+art = ExtResource("2_6u0i1")

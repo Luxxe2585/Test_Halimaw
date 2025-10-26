@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CardPile" load_steps=7 format=3 uid="uid://6u7ueynrf34c"]
+
+[ext_resource type="Script" uid="uid://dtdtresv3yc0e" path="res://custom_resources/card.gd" id="1_6n1qk"]
+[ext_resource type="Resource" uid="uid://dps888r8j8jf3" path="res://characters/kudaman/cards/kudaman_crippling_blow.tres" id="2_xhfim"]
+[ext_resource type="Resource" uid="uid://clpptd7a8batm" path="res://characters/kudaman/cards/kudaman_strike.tres" id="3_8j1ro"]
+[ext_resource type="Resource" uid="uid://cshsert54jgx1" path="res://characters/kudaman/cards/kudaman_defend.tres" id="4_hoynw"]
+[ext_resource type="Resource" uid="uid://byjtuwiu87s12" path="res://characters/kudaman/cards/unfazed.tres" id="5_hx70b"]
+[ext_resource type="Script" uid="uid://c64c61pg3gu04" path="res://custom_resources/card_pile.gd" id="7_gihci"]
+
+[resource]
+script = ExtResource("7_gihci")
+cards = Array[ExtResource("1_6n1qk")]([ExtResource("2_xhfim"), ExtResource("3_8j1ro"), ExtResource("3_8j1ro"), ExtResource("3_8j1ro"), ExtResource("3_8j1ro"), ExtResource("3_8j1ro"), ExtResource("4_hoynw"), ExtResource("4_hoynw"), ExtResource("4_hoynw"), ExtResource("4_hoynw"), ExtResource("5_hx70b"), ExtResource("5_hx70b")])

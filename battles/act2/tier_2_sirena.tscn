@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://c0bnl4gl7mdjw"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_v7lws"]
+[ext_resource type="Resource" uid="uid://dgefhkhcy66nw" path="res://enemies/sirena/sirena_enemy.tres" id="2_7r5ns"]
+[ext_resource type="Resource" uid="uid://cd76radnco7dh" path="res://enemies/sirena/sirena_enemy2.tres" id="3_m42fr"]
+
+[node name="Tier2Sirena" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_v7lws")]
+position = Vector2(224, 54)
+stats = ExtResource("2_7r5ns")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_v7lws")]
+position = Vector2(178, 67)
+stats = ExtResource("3_m42fr")
+
+[node name="Enemy3" parent="." instance=ExtResource("1_v7lws")]
+position = Vector2(129, 58)
+stats = ExtResource("2_7r5ns")

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bacmwqw4iu1cp"]
+
+[ext_resource type="Texture2D" uid="uid://d1q6h0iwwymu1" path="res://assets/Card Art Kudaman/Iron Blooded.png" id="1_kfnvh"]
+[ext_resource type="Script" uid="uid://x2a27l5eedcq" path="res://characters/kudaman/cards/iron_blooded_plus.gd" id="2_to4xj"]
+[ext_resource type="AudioStream" uid="uid://i72ya601cyxq" path="res://assets/sfx/armor-impact-from-sword.mp3" id="3_nccqc"]
+
+[resource]
+script = ExtResource("2_to4xj")
+id = "iron_blooded_plus"
+name = "Bákud Dugo+"
+type = 0
+rarity = 1
+target = 0
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_kfnvh")
+tooltip_text = "[center]Gain Block equal to your [color=\"ffa500\"]Regen[/color]. Halve your [color=\"ffa500\"]Regen[/color] [/center]"
+sound = ExtResource("3_nccqc")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BalanceOfKuruduwaEvent" load_steps=4 format=3 uid="uid://ieff4eki1w0r"]
+
+[ext_resource type="Texture2D" uid="uid://cfcwpyoaxrbe8" path="res://assets/Events/Balance of Kuruduwa.png" id="1_74eie"]
+[ext_resource type="Resource" uid="uid://dbi0sq0fm253x" path="res://Scenes/events/event_resources/balance_kuruduwa_quiz_event.tres" id="2_3lutu"]
+[ext_resource type="Script" uid="uid://dvfcrk3qglfhc" path="res://Scenes/events/event_resources/balance_kuruduwa_event.gd" id="3_k675d"]
+
+[resource]
+script = ExtResource("3_k675d")
+event_picture = ExtResource("1_74eie")
+event_title = "Balance of Kuruduwa"
+event_text = "Your chest feels heavy, your vision unfocused. Something deep within is out of balance,  your kuruduwa, the life force that harmonizes with the body and sustains us. Only a beljan can see the exact impurities and restore what has been disturbed.
+"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_3lutu")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://dpds52nfe4pdx"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_xccus"]
+[ext_resource type="Resource" uid="uid://ckktj5byycrld" path="res://enemies/siokoy/siokoy_enemy.tres" id="2_wbloe"]
+[ext_resource type="Resource" uid="uid://ciireijc4ely3" path="res://enemies/tibunon/tibunon_enemy.tres" id="3_w7l77"]
+
+[node name="Tier0_SiokoyTibunon" type="Node2D"]
+
+[node name="Enemy3" parent="." instance=ExtResource("1_xccus")]
+position = Vector2(183, 59)
+stats = ExtResource("2_wbloe")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_xccus")]
+position = Vector2(217, 65)
+stats = ExtResource("3_w7l77")

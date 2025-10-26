@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dfpyr5eaqqnb0"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_3bxxo"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_xbddr"]
+
+[resource]
+script = ExtResource("2_xbddr")
+correct_answer = "The supreme creator"
+wrong_answer1 = "The water spirit"
+wrong_answer2 = "The forest demon"
+event_picture = ExtResource("1_3bxxo")
+event_title = "Test of Wisdom"
+event_text = "Who is Empuq to the Palawano?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

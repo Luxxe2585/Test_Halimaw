@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dvs771yfdsb3k"]
+
+[ext_resource type="Texture2D" uid="uid://ceb6yily7twgh" path="res://assets/relic_icons/Betel Nut.png" id="1_xddfq"]
+[ext_resource type="Script" uid="uid://b4suiwuexoncq" path="res://relics/betel_nut.gd" id="2_7lg76"]
+
+[resource]
+script = ExtResource("2_7lg76")
+heal_amount = 6
+relic_name = "Bunga"
+id = "betel_nut"
+type = 3
+character_type = 2
+starter_relic = true
+boss_relic = false
+icon = ExtResource("1_xddfq")
+tooltip = "At the end of combat, heal 6 hp."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

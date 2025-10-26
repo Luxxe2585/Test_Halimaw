@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BattleStatsPool" load_steps=16 format=3 uid="uid://cy687h6yiwo3d"]
+
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="1_i6e65"]
+[ext_resource type="Script" uid="uid://j2tnlp2pq8ol" path="res://custom_resources/battle_stats_pool.gd" id="2_55fgj"]
+[ext_resource type="Resource" uid="uid://bxpv0s8y5djg8" path="res://battles/act2/tier_0_amalanhig3.tres" id="3_4m4gp"]
+[ext_resource type="Resource" uid="uid://fsxky8go7m10" path="res://battles/act2/tier_0_awok2.tres" id="4_t808x"]
+[ext_resource type="Resource" uid="uid://bfrg16uo0kl6d" path="res://battles/act2/tier_0_fishsiokoy.tres" id="5_421jp"]
+[ext_resource type="Resource" uid="uid://cge8nnnlh10x5" path="res://battles/act2/tier_2_buwaya.tres" id="6_wlhbu"]
+[ext_resource type="Resource" uid="uid://wyjmdh8xn2tt" path="res://battles/act2/tier_2_puruanon.tres" id="7_ko03c"]
+[ext_resource type="Resource" uid="uid://bj2f6vvvvublg" path="res://battles/act2/tier_3_bakunawa_sea.tres" id="8_5f16j"]
+[ext_resource type="Resource" uid="uid://cqejj5j6p0m35" path="res://battles/act2/tier_3_kugtong.tres" id="9_116r0"]
+[ext_resource type="Resource" uid="uid://byrw81t13jnql" path="res://battles/act2/tier_3_mameleu.tres" id="10_jdrak"]
+[ext_resource type="Resource" uid="uid://cfveys7koxm6e" path="res://battles/act2/tier_1_dumaday-o.tres" id="11_ko03c"]
+[ext_resource type="Resource" uid="uid://cxuu53dvdest4" path="res://battles/act2/tier_1_dumog.tres" id="12_5f16j"]
+[ext_resource type="Resource" uid="uid://bd4htlg7pj7bn" path="res://battles/act2/tier_1_berberokaribunon.tres" id="13_116r0"]
+[ext_resource type="Resource" uid="uid://cruraja0js68s" path="res://battles/act2/tier_1_onglo.tres" id="14_jdrak"]
+[ext_resource type="Resource" uid="uid://dr0bge7d011ud" path="res://battles/act2/tier_2_sirena.tres" id="15_5f16j"]
+
+[resource]
+script = ExtResource("2_55fgj")
+pool = Array[ExtResource("1_i6e65")]([ExtResource("15_5f16j"), ExtResource("3_4m4gp"), ExtResource("4_t808x"), ExtResource("5_421jp"), ExtResource("6_wlhbu"), ExtResource("7_ko03c"), ExtResource("8_5f16j"), ExtResource("9_116r0"), ExtResource("10_jdrak"), ExtResource("11_ko03c"), ExtResource("12_5f16j"), ExtResource("13_116r0"), ExtResource("14_jdrak")])
+metadata/_custom_type_script = "uid://j2tnlp2pq8ol"

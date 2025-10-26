@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://cpj8mawswlvik"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_ffldm"]
+[ext_resource type="Resource" uid="uid://c6rfviyggd15t" path="res://enemies/agta/agta_enemy.tres" id="2_wfki7"]
+[ext_resource type="Resource" uid="uid://cwf2h0v8vbvd4" path="res://enemies/aghoy/aghoy_enemy.tres" id="3_wfki7"]
+
+[node name="Tier2Agta" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_ffldm")]
+position = Vector2(181, 65)
+stats = ExtResource("2_wfki7")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_ffldm")]
+position = Vector2(226, 48)
+stats = ExtResource("3_wfki7")
+
+[node name="Enemy3" parent="." instance=ExtResource("1_ffldm")]
+position = Vector2(134, 47)
+stats = ExtResource("3_wfki7")

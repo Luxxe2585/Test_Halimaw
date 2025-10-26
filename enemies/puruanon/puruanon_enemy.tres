@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://cly5hgssk6bqn"]
+
+[ext_resource type="PackedScene" uid="uid://dagevq1yyud4t" path="res://enemies/puruanon/puruanon_enemy_ai.tscn" id="1_t2ygm"]
+[ext_resource type="Texture2D" uid="uid://dh4vqok6bae1i" path="res://assets/Monsters/Mangrove monsters/puruanon2.png" id="2_2ttbq"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_miklw"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_d76e3"]
+
+[resource]
+script = ExtResource("3_miklw")
+ai = ExtResource("1_t2ygm")
+name = "Puruanon"
+spawn_statuses = Array[ExtResource("4_d76e3")]([])
+min_max_hp = 89
+max_max_hp = 114
+max_health = 39
+art = ExtResource("2_2ttbq")

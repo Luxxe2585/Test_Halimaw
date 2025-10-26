@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://b34djcjy0bwu8"]
+
+[ext_resource type="Texture2D" uid="uid://crdwvmlnk36ji" path="res://assets/Storyboard/22.png" id="1_i6mtb"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_bnivk"]
+
+[resource]
+script = ExtResource("2_bnivk")
+image = ExtResource("1_i6mtb")
+text = "\"What the...\" Labaw Donggon groans as he staggers upright. \"The stories never said anything about some blue man guarding the castle...\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

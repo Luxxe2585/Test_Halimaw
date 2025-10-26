@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://d0cbg1enr0l65"]
+
+[ext_resource type="Texture2D" uid="uid://l7jilep3372f" path="res://assets/Storyboard/68.png" id="1_tijac"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_hm2in"]
+
+[resource]
+script = ExtResource("2_hm2in")
+image = ExtResource("1_tijac")
+text = "Tuwan Putli blushed. \"Oh, you and your flattery... I--\" her reply stuttered in her breath"
+metadata/_custom_type_script = "uid://crgs0spbursl0"

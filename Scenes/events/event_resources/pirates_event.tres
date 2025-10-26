@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="PiratesEvent" load_steps=4 format=3 uid="uid://h44fvmh3y7wr"]
+
+[ext_resource type="Texture2D" uid="uid://dr848gjv5lmwa" path="res://assets/Events/Pirates.png" id="1_5ng4k"]
+[ext_resource type="Resource" uid="uid://cmib5l3cuwubc" path="res://Scenes/events/event_resources/pirates_quiz_event.tres" id="1_ptfag"]
+[ext_resource type="Script" uid="uid://cxr1s7uopjj2p" path="res://Scenes/events/event_resources/pirates_event.gd" id="2_5ng4k"]
+
+[resource]
+script = ExtResource("2_5ng4k")
+event_picture = ExtResource("1_5ng4k")
+event_title = "Pirates"
+event_text = "From afar, you spot raiders descending from their ships onto the shore. Ilanan, pirates from the confines of the world. 
+
+Whispers of their infamy drift with the wind, tales of plunder from beyond the Sulu sea."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("1_ptfag")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://doxrpal5wro00"]
+
+[ext_resource type="Script" uid="uid://405phiakb85m" path="res://characters/kudaman/cards/feather_cloak.gd" id="1_4gn8m"]
+[ext_resource type="Texture2D" uid="uid://b6j7myc7bnckb" path="res://assets/Card Art Kudaman/Feather Cloak_.png" id="1_pwcco"]
+[ext_resource type="AudioStream" uid="uid://dlutfpna68v18" path="res://assets/sfx/birds-flap.mp3" id="3_wr8if"]
+[ext_resource type="Resource" uid="uid://bxhrkdw868ltm" path="res://characters/kudaman/cards/feather_cloak_plus.tres" id="4_wr8if"]
+
+[resource]
+script = ExtResource("1_4gn8m")
+id = "feather_cloak"
+name = "Kapa Balahibo"
+type = 2
+rarity = 1
+target = 0
+cost = 3
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_pwcco")
+tooltip_text = "[center] At the start of your turn, gain 5 [color=\"ffa500\"]Regen[/color]. 
+[color=\"ffa500\"]Regen[/color] - heal at the end of turn equal to the number of stacks. Loses 1 stack per turn[/center]"
+sound = ExtResource("3_wr8if")
+upgrade = ExtResource("4_wr8if")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

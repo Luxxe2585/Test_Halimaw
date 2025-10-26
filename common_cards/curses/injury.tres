@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CurseCard" load_steps=3 format=3 uid="uid://d3b1xmokrsfs"]
+
+[ext_resource type="Script" uid="uid://eqed44ocyjqp" path="res://custom_resources/curse_card.gd" id="1_1x63j"]
+[ext_resource type="Texture2D" uid="uid://dk08g26p6vcke" path="res://assets/curses/Injury.png" id="1_8i88h"]
+
+[resource]
+script = ExtResource("1_1x63j")
+id = "injury"
+name = "Kulam: Pilás"
+type = 4
+rarity = 0
+target = 0
+cost = 0
+exhausts = false
+unplayable = true
+ethereal = false
+innate = false
+icon = ExtResource("1_8i88h")
+tooltip_text = "Unplayable."
+metadata/_custom_type_script = "uid://eqed44ocyjqp"

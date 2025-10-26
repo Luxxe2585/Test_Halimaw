@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dlvuxef6q0lo2"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_sqvcj"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_0fd50"]
+
+[resource]
+script = ExtResource("2_0fd50")
+correct_answer = "By using balangays to cross the sea"
+wrong_answer1 = "By hiking through the mountains"
+wrong_answer2 = "By escaping through a cave passage"
+event_picture = ExtResource("1_sqvcj")
+event_title = "Test of Wisdom"
+event_text = "How did the ten datus escape Borneo?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

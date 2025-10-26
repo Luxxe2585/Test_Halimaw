@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://bgcvcfdlo177f"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_5bldp"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_irw2s"]
+
+[resource]
+script = ExtResource("2_irw2s")
+correct_answer = "The Ati tribe"
+wrong_answer1 = "The Magahat tribe"
+wrong_answer2 = "The tribe that fled Borneo"
+event_picture = ExtResource("1_5bldp")
+event_title = "Test of Wisdom"
+event_text = "What tribe did Datu Marikudo belong to?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1hbo013qkmis"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_88oon"]
+[ext_resource type="Resource" uid="uid://1ufhvplqa8ha" path="res://enemies/mameleu/mameleu_enemy.tres" id="2_6cvx3"]
+
+[node name="Tier3Mameleu" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_88oon")]
+position = Vector2(197, 66)
+stats = ExtResource("2_6cvx3")

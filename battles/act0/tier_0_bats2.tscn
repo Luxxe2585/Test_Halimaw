@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://juabcadwueol"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_qv72m"]
+[ext_resource type="Resource" uid="uid://c6rfviyggd15t" path="res://enemies/agta/agta_enemy.tres" id="2_ubpmk"]
+[ext_resource type="Resource" uid="uid://c6vy02ajmsvsh" path="res://enemies/awok/awok_enemy.tres" id="3_ubpmk"]
+
+[node name="Tier0AgtaAwok" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_qv72m")]
+position = Vector2(228, 50)
+stats = ExtResource("2_ubpmk")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_qv72m")]
+position = Vector2(175, 50)
+stats = ExtResource("3_ubpmk")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dpo850rempq4f"]
+
+[ext_resource type="PackedScene" uid="uid://dim3lobievjbe" path="res://enemies/kugtong/kugtong_enemy_ai.tscn" id="1_c1jfp"]
+[ext_resource type="Texture2D" uid="uid://w32k5lniko1f" path="res://assets/Monsters/Mangrove monsters/kugtong.png" id="2_c1jfp"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_ibajx"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_t5dws"]
+
+[resource]
+script = ExtResource("3_ibajx")
+ai = ExtResource("1_c1jfp")
+name = "Kugtong"
+spawn_statuses = Array[ExtResource("4_t5dws")]([])
+min_max_hp = 214
+max_max_hp = 240
+max_health = 240
+art = ExtResource("2_c1jfp")

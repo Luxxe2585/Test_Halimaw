@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BalanceEvent" load_steps=4 format=3 uid="uid://db46qlgeqab8t"]
+
+[ext_resource type="Texture2D" uid="uid://dwhm6yfxu6xgj" path="res://assets/Events/Balance_.png" id="1_ygnk3"]
+[ext_resource type="Resource" uid="uid://cgqf6pqsfut3m" path="res://Scenes/events/event_resources/balance_quiz_event.tres" id="2_lqinq"]
+[ext_resource type="Script" uid="uid://dgn3aovfd8f07" path="res://Scenes/events/event_resources/balance_event.gd" id="3_x27n8"]
+
+[resource]
+script = ExtResource("3_x27n8")
+event_picture = ExtResource("1_ygnk3")
+event_title = "The Balance"
+event_text = "It is that time of the year. All around you are mature crops, healthy and plentiful."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_lqinq")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,37 @@
+[gd_scene load_steps=11 format=3 uid="uid://qyk6t8yo68u4"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_ooqx5"]
+[ext_resource type="Script" uid="uid://b5a1xl2o2s8s8" path="res://enemies/sirena/weak_attack.gd" id="2_2rk5m"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_3lou8"]
+[ext_resource type="Script" uid="uid://cqo831t8dwjup" path="res://enemies/sirena/singing_action.gd" id="3_e84ux"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_xu84f"]
+[ext_resource type="AudioStream" uid="uid://dnq0fbqa26tkb" path="res://assets/sfx/sword-slash-and-swing-185432.mp3" id="5_ppter"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="7_ppter"]
+[ext_resource type="AudioStream" uid="uid://dv1iuw681a2dm" path="res://assets/sfx/gospel-choir-heavenly-transit.mp3" id="8_p6qkw"]
+
+[sub_resource type="Resource" id="Resource_p6qkw"]
+script = ExtResource("4_xu84f")
+base_text = "%s"
+icon = ExtResource("3_3lou8")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_skh8r"]
+script = ExtResource("4_xu84f")
+base_text = ""
+icon = ExtResource("7_ppter")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="SirenaEnemyAI" type="Node"]
+script = ExtResource("1_ooqx5")
+
+[node name="WeakAttack" type="Node" parent="."]
+script = ExtResource("2_2rk5m")
+intent = SubResource("Resource_p6qkw")
+sound = ExtResource("5_ppter")
+
+[node name="SingingAction" type="Node" parent="."]
+script = ExtResource("3_e84ux")
+intent = SubResource("Resource_skh8r")
+sound = ExtResource("8_p6qkw")
+type = 1
+chance_weight = 1.0

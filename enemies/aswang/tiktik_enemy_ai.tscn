@@ -1,0 +1,52 @@
+[gd_scene load_steps=13 format=3 uid="uid://or3dajyg2jbx"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_ij485"]
+[ext_resource type="Script" uid="uid://bepmri0mhqcd1" path="res://enemies/aswang/tiktik_attack_action.gd" id="2_dcn8i"]
+[ext_resource type="Script" uid="uid://cbd3hpjeqng1x" path="res://enemies/aswang/exposed_action.gd" id="3_1noet"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_2ovs5"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="4_r6tvb"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_wvxdj"]
+[ext_resource type="AudioStream" uid="uid://dqt024jc4dx43" path="res://assets/sfx/an_ominous-crow-call-255173.mp3" id="6_i1xa1"]
+[ext_resource type="Script" uid="uid://brh2e6hegf578" path="res://enemies/aswang/explosive_weak_action.gd" id="8_i1xa1"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="10_ggt1b"]
+
+[sub_resource type="Resource" id="Resource_yhola"]
+script = ExtResource("4_wvxdj")
+base_text = "%s"
+icon = ExtResource("3_2ovs5")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_05c4v"]
+script = ExtResource("4_wvxdj")
+base_text = ""
+icon = ExtResource("4_r6tvb")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_tvpim"]
+script = ExtResource("4_wvxdj")
+base_text = "%s"
+icon = ExtResource("10_ggt1b")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="TiktikEnemyAI" type="Node"]
+script = ExtResource("1_ij485")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_dcn8i")
+damage = 6
+intent = SubResource("Resource_yhola")
+sound = ExtResource("6_i1xa1")
+type = 1
+chance_weight = 2.0
+
+[node name="ExposedAction" type="Node" parent="."]
+script = ExtResource("3_1noet")
+intent = SubResource("Resource_05c4v")
+sound = ExtResource("6_i1xa1")
+type = 1
+chance_weight = 3.0
+
+[node name="ExplosiveWeakAction" type="Node" parent="."]
+script = ExtResource("8_i1xa1")
+intent = SubResource("Resource_tvpim")
+sound = ExtResource("6_i1xa1")

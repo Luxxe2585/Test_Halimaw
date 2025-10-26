@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cdiu6h5awt3vt"]
+
+[ext_resource type="Texture2D" uid="uid://cnw7x2kga0yd" path="res://assets/Storyboard/46.png" id="1_ck2yh"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_5ivr5"]
+
+[resource]
+script = ExtResource("2_5ivr5")
+image = ExtResource("1_ck2yh")
+text = "With the pest dealt with Saragnayan went to address the swarms of monsters that had gathered to watch their lord do battle.
+
+He roared in rage at their incompetence. They were supposed to guard his lands but let an umjumped demigod march straight into his castle."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

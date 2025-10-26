@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://u1m0yxg513xr"]
+
+[ext_resource type="Texture2D" uid="uid://q7n0paqs0nqr" path="res://assets/Storyboard/6.png" id="1_ygovu"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_783qw"]
+
+[resource]
+script = ExtResource("2_783qw")
+image = ExtResource("1_ygovu")
+text = "In came an arrogant and brash man.
+
+\"My name is Labaw Donggon, son of the Goddess Alunsina, and I have come to get my fourth wife!\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

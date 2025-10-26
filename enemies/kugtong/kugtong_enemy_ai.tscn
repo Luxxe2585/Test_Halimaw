@@ -1,0 +1,38 @@
+[gd_scene load_steps=10 format=3 uid="uid://dim3lobievjbe"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_ta8j1"]
+[ext_resource type="Script" uid="uid://wv7770prqewi" path="res://enemies/kugtong/thrash_action.gd" id="2_yqkh0"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_ihlyc"]
+[ext_resource type="Script" uid="uid://dl0jffdy73imn" path="res://enemies/kugtong/slam_action.gd" id="3_tqr2h"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_b7y4m"]
+[ext_resource type="AudioStream" uid="uid://uauy21cg76b0" path="res://assets/sfx/wet-squelchy-impact-352302.mp3" id="5_rnley"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="7_y06sv"]
+
+[sub_resource type="Resource" id="Resource_lr887"]
+script = ExtResource("4_b7y4m")
+base_text = "%s x 2"
+icon = ExtResource("3_ihlyc")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_ohisl"]
+script = ExtResource("4_b7y4m")
+base_text = "%s"
+icon = ExtResource("3_ihlyc")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="KugtongEnemyAI" type="Node"]
+script = ExtResource("1_ta8j1")
+
+[node name="ThrashAction" type="Node" parent="."]
+script = ExtResource("2_yqkh0")
+intent = SubResource("Resource_lr887")
+sound = ExtResource("5_rnley")
+type = 1
+chance_weight = 1.0
+
+[node name="SlamAction" type="Node" parent="."]
+script = ExtResource("3_tqr2h")
+intent = SubResource("Resource_ohisl")
+sound = ExtResource("7_y06sv")
+type = 1
+chance_weight = 1.0

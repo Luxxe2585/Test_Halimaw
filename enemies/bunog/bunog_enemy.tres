@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=6 format=3 uid="uid://dv56mkda14c0w"]
+
+[ext_resource type="PackedScene" uid="uid://d165lilufayi1" path="res://enemies/bunog/bunog_enemy_ai.tscn" id="1_qndtp"]
+[ext_resource type="Texture2D" uid="uid://erp7ta4yd3fy" path="res://assets/Monsters/Mangrove monsters/bunog2.png" id="2_y2re5"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_cjsjs"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_w61ha"]
+[ext_resource type="Resource" uid="uid://b1d1d4p7km73k" path="res://statuses/armor.tres" id="5_y2re5"]
+
+[resource]
+script = ExtResource("3_cjsjs")
+ai = ExtResource("1_qndtp")
+name = "Bunog"
+spawn_statuses = Array[ExtResource("4_w61ha")]([ExtResource("5_y2re5")])
+min_max_hp = 58
+max_max_hp = 66
+max_health = 66
+art = ExtResource("2_y2re5")

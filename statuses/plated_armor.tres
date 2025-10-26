@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="PlatedArmorStatus" load_steps=3 format=3 uid="uid://p8ilsm0j7lpg"]
+
+[ext_resource type="Texture2D" uid="uid://dl3a87y1bxtt8" path="res://global/art/tile_0096.png" id="1_mwrff"]
+[ext_resource type="Script" uid="uid://b6nsoy64xr0sm" path="res://statuses/plated_armor.gd" id="2_fmuha"]
+
+[resource]
+script = ExtResource("2_fmuha")
+id = "plated_armor"
+type = 1
+stack_type = 1
+can_expire = false
+can_be_negative = false
+duration = 0
+stacks = 1
+icon = ExtResource("1_mwrff")
+tooltip = "At the end of your turn, gain %s Block. Lose 1 whenever you take unblocked damage."
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

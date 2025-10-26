@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://sltmd4sv28hm"]
+
+[ext_resource type="Texture2D" uid="uid://b38nlnxhqf0ng" path="res://assets/Card Art Kudaman/Lover_s Kiss.png" id="1_0amf7"]
+[ext_resource type="Script" uid="uid://din4bqrmekbv3" path="res://characters/kudaman/cards/lovers_kiss.gd" id="2_wh3bh"]
+[ext_resource type="AudioStream" uid="uid://7e0fpyglp5ys" path="res://assets/sfx/long-kiss.mp3" id="3_wh3bh"]
+[ext_resource type="Resource" uid="uid://dpt2vypwcsbv0" path="res://characters/kudaman/cards/lovers_kiss_plus.tres" id="4_erqkb"]
+
+[resource]
+script = ExtResource("2_wh3bh")
+id = "lovers_kiss"
+name = "Haluk"
+type = 2
+rarity = 1
+target = 0
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_0amf7")
+tooltip_text = "[center]Gain 4 [color=\"ffa500\"]Regen[/color] and 1 [color=\"ffa500\"]Strength[/color].
+[color=\"ffa500\"]Regen[/color] - heal at the end of turn equal to the number of stacks. Loses 1 stack per turn[/center]"
+sound = ExtResource("3_wh3bh")
+upgrade = ExtResource("4_erqkb")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://bsuonmlstfo7f"]
+
+[ext_resource type="PackedScene" uid="uid://bslthmjvfti25" path="res://enemies/tikbalang/tikbalang_enemy_ai.tscn" id="1_42gk0"]
+[ext_resource type="Texture2D" uid="uid://bjrfn2oif2mja" path="res://assets/Monsters/Forest Monsters/Tikbalang.png" id="2_yp6qa"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_sphdr"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_ljdww"]
+
+[resource]
+script = ExtResource("3_sphdr")
+ai = ExtResource("1_42gk0")
+name = "Tikbalang"
+spawn_statuses = Array[ExtResource("4_ljdww")]([])
+min_max_hp = 62
+max_max_hp = 73
+max_health = 73
+art = ExtResource("2_yp6qa")

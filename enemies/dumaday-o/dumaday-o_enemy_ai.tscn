@@ -1,0 +1,39 @@
+[gd_scene load_steps=11 format=3 uid="uid://dn5ybv56xkf0p"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_w32dk"]
+[ext_resource type="Script" uid="uid://cbcwlc2xg5lxs" path="res://enemies/dumaday-o/bite_action.gd" id="2_m80cq"]
+[ext_resource type="Texture2D" uid="uid://bcrb0h0rnubgu" path="res://assets/icons/Flaming Sword.png" id="3_8utel"]
+[ext_resource type="Script" uid="uid://dvnrlolnukh7v" path="res://enemies/dumaday-o/blight_action.gd" id="3_kn6e3"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="4_0akil"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_488pd"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="5_qw8kd"]
+[ext_resource type="AudioStream" uid="uid://f8qf2ivajl43" path="res://assets/sfx/dark-magic-3.mp3" id="6_xqirn"]
+
+[sub_resource type="Resource" id="Resource_7d4hf"]
+script = ExtResource("4_488pd")
+base_text = "%s"
+icon = ExtResource("3_8utel")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_8utel"]
+script = ExtResource("4_488pd")
+base_text = ""
+icon = ExtResource("4_0akil")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="DumadayoEnemyAI" type="Node"]
+script = ExtResource("1_w32dk")
+
+[node name="BiteAction" type="Node" parent="."]
+script = ExtResource("2_m80cq")
+intent = SubResource("Resource_7d4hf")
+sound = ExtResource("5_qw8kd")
+type = 1
+chance_weight = 1.0
+
+[node name="BlightAction" type="Node" parent="."]
+script = ExtResource("3_kn6e3")
+intent = SubResource("Resource_8utel")
+sound = ExtResource("6_xqirn")
+type = 1
+chance_weight = 1.0

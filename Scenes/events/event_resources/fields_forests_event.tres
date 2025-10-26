@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FieldsAndForestsEvent" load_steps=4 format=3 uid="uid://bxa8smq3ju111"]
+
+[ext_resource type="Texture2D" uid="uid://dpek544miavbc" path="res://assets/Events/Fields and Forests.png" id="1_ag1p8"]
+[ext_resource type="Resource" uid="uid://dalp1akiqt1ds" path="res://Scenes/events/event_resources/fields_forests_quiz_event.tres" id="2_ckovk"]
+[ext_resource type="Script" uid="uid://hnlp317oy1rh" path="res://Scenes/events/event_resources/fields_forests_event.gd" id="3_tr68q"]
+
+[resource]
+script = ExtResource("3_tr68q")
+event_picture = ExtResource("1_ag1p8")
+event_title = "Fields and Forests"
+event_text = "On the road, you meet a small group of Ati, their dark skin, curly hair, and short stature setting them apart. 
+Hunting and foraging to sustain their simple way of life, they watch you curiously, cautious but inviting..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_ckovk")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

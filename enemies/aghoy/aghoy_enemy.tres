@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://cwf2h0v8vbvd4"]
+
+[ext_resource type="PackedScene" uid="uid://cak0l6vunnsvu" path="res://enemies/aghoy/aghoy_enemy_ai.tscn" id="1_wtmee"]
+[ext_resource type="Texture2D" uid="uid://hvx2sod5c1wd" path="res://assets/Monsters/Forest Monsters/Aghoy_.png" id="2_064kb"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_w8w4y"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_cb581"]
+
+[resource]
+script = ExtResource("3_w8w4y")
+ai = ExtResource("1_wtmee")
+name = "Aghoy"
+spawn_statuses = Array[ExtResource("4_cb581")]([])
+min_max_hp = 16
+max_max_hp = 21
+max_health = 21
+art = ExtResource("2_064kb")

@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ShamanEvent" load_steps=4 format=3 uid="uid://be0soa10tmdvf"]
+
+[ext_resource type="Texture2D" uid="uid://dosejawfnfh3o" path="res://assets/Events/Shaman.png" id="1_kwnfj"]
+[ext_resource type="Script" uid="uid://0c2f5pcefu7l" path="res://Scenes/events/event_resources/shaman_event.gd" id="1_mwex0"]
+[ext_resource type="Resource" uid="uid://dgmwxe0he4an5" path="res://Scenes/events/event_resources/shaman_quiz_event.tres" id="2_kwnfj"]
+
+[resource]
+script = ExtResource("1_mwex0")
+event_picture = ExtResource("1_kwnfj")
+event_title = "The Shaman"
+event_text = "You stumble upon a Beljan, a shaman from Palawan, deep in their trance. They open one eye and beckon you forward."
+button1_text = "Ask for Cleansing: Pay 50 gold, Remove a card"
+button1_enabled = true
+button2_text = "Ask for Intercession: Pay 50 Gold, Upgrade a card"
+button2_enabled = true
+button3_text = "Ask for Healing: Heal 20 HP"
+button3_enabled = true
+quiz_event = ExtResource("2_kwnfj")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

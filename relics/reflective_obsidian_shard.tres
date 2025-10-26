@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dpyegyj4j5ig6"]
+
+[ext_resource type="Script" uid="uid://xpb06q4toorb" path="res://relics/reflective_obsidian_shard.gd" id="1_ftilc"]
+[ext_resource type="Texture2D" uid="uid://b53iql3uds6wp" path="res://assets/relic_icons/Obsidian shard.png" id="1_poqgb"]
+
+[resource]
+script = ExtResource("1_ftilc")
+relic_name = "Itom nga Bildo"
+id = "reflective_obsidian_shard"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_poqgb")
+tooltip = "Upon pickup, obtain an additional copy of a card in your deck."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

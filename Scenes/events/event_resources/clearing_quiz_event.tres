@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dt7nc4nawwufc"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_dmg55"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_oujoo"]
+
+[resource]
+script = ExtResource("2_oujoo")
+correct_answer = "Appease the spirits"
+wrong_answer1 = "Cleanse your body"
+wrong_answer2 = "Burn the trees"
+event_picture = ExtResource("1_dmg55")
+event_title = "Test of Wisdom"
+event_text = "What must you do before clearing the land for planting?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

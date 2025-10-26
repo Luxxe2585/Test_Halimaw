@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://di4byx6gmnmsn"]
+
+[ext_resource type="Texture2D" uid="uid://bq5u54bmartm7" path="res://assets/Storyboard/28.png" id="1_p7m8j"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_huu8m"]
+
+[resource]
+script = ExtResource("2_huu8m")
+image = ExtResource("1_p7m8j")
+text = "They fought..."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b2xhyis20y1c4"]
+
+[ext_resource type="Texture2D" uid="uid://c105c52ftj57k" path="res://assets/icons/Banana.png" id="1_p7kws"]
+[ext_resource type="Script" uid="uid://bhfoivjcoeand" path="res://relics/yellow_banana.gd" id="2_5twil"]
+
+[resource]
+script = ExtResource("2_5twil")
+relic_name = "Saging"
+id = "banana"
+type = 0
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_p7kws")
+tooltip = "Raise your Max HP by 7."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

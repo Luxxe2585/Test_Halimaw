@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://d2ur8kjc4h276"]
+
+[ext_resource type="Texture2D" uid="uid://bu4x8vg07cuop" path="res://assets/Card Art Kudaman/All Might 1.png" id="1_admcr"]
+[ext_resource type="Script" uid="uid://dmkjjq6bd23t6" path="res://characters/kudaman/cards/all_might.gd" id="2_80ahw"]
+[ext_resource type="AudioStream" uid="uid://c4il8kswn6lt7" path="res://assets/sfx/riser-hit.mp3" id="3_t6ait"]
+[ext_resource type="Resource" uid="uid://c652rloik5hp5" path="res://characters/kudaman/cards/all_might_plus.tres" id="4_n6v1b"]
+
+[resource]
+script = ExtResource("2_80ahw")
+id = "all_might"
+name = "Bug-os Sumbag"
+type = 0
+rarity = 2
+target = 1
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_admcr")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage. [color=\"ffa500\"]Strength[/color] applies to this three times.[/center]"
+sound = ExtResource("3_t6ait")
+upgrade = ExtResource("4_n6v1b")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

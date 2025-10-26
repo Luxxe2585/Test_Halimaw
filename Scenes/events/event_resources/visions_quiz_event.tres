@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dkysshuqrh6hu"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_4ggmi"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_o2oc1"]
+
+[resource]
+script = ExtResource("2_o2oc1")
+correct_answer = "A prophetic dream"
+wrong_answer1 = "A sudden eclipse"
+wrong_answer2 = "A terrible storm"
+event_picture = ExtResource("1_4ggmi")
+event_title = "Test of Wisdom"
+event_text = "What unusual signs sometimes warn people of danger?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dqdovua8b5fr"]
+
+[ext_resource type="PackedScene" uid="uid://0ucnh8qgcolw" path="res://enemies/ansisit/ansisit_enemy_ai.tscn" id="1_siij6"]
+[ext_resource type="Texture2D" uid="uid://b0sxxwiic1fu0" path="res://assets/Monsters/Forest Monsters/ansisit_.png" id="2_kls2s"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_fu78i"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_v3qlc"]
+
+[resource]
+script = ExtResource("3_fu78i")
+ai = ExtResource("1_siij6")
+name = "Ansisit"
+spawn_statuses = Array[ExtResource("4_v3qlc")]([])
+min_max_hp = 39
+max_max_hp = 43
+max_health = 43
+art = ExtResource("2_kls2s")

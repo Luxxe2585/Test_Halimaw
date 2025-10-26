@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="VisionsEvent" load_steps=4 format=3 uid="uid://do4wcm7suckqn"]
+
+[ext_resource type="Texture2D" uid="uid://8papysjslxp2" path="res://assets/Events/Visions (2).png" id="1_rdtx4"]
+[ext_resource type="Resource" uid="uid://dkysshuqrh6hu" path="res://Scenes/events/event_resources/visions_quiz_event.tres" id="2_u5wkp"]
+[ext_resource type="Script" uid="uid://caop5u36juftn" path="res://Scenes/events/event_resources/visions_event.gd" id="3_quowa"]
+
+[resource]
+script = ExtResource("3_quowa")
+event_picture = ExtResource("1_rdtx4")
+event_title = "Visions"
+event_text = "Somethings shifts... the world turns on its axis. You fall into a deep trance as foreign thoughts enter your mind. 
+You awaken with a pounding heart. Danger..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_u5wkp")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://ewloydk3kt3l"]
+
+[ext_resource type="PackedScene" uid="uid://tm3uc8g2x3ty" path="res://enemies/onglo/onglo_enemy_ai.tscn" id="1_7gl8r"]
+[ext_resource type="Texture2D" uid="uid://dism8mtd3rixg" path="res://assets/Monsters/Mangrove monsters/onglo.png" id="2_jxntk"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_ts7pb"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_kjtfp"]
+
+[resource]
+script = ExtResource("3_ts7pb")
+ai = ExtResource("1_7gl8r")
+name = "Onglo"
+spawn_statuses = Array[ExtResource("4_kjtfp")]([])
+min_max_hp = 56
+max_max_hp = 63
+max_health = 63
+art = ExtResource("2_jxntk")

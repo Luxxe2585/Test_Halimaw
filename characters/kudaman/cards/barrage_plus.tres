@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://blgayvryyrlar"]
+
+[ext_resource type="Texture2D" uid="uid://b022bf01e7cd2" path="res://assets/Card Art Kudaman/Barrage.png" id="1_cks46"]
+[ext_resource type="Script" uid="uid://bdnqnpm3w55jl" path="res://characters/kudaman/cards/barrage_plus.gd" id="2_cks46"]
+[ext_resource type="AudioStream" uid="uid://byk0c6b333ljr" path="res://assets/sfx/stomp.mp3" id="3_ffpnq"]
+
+[resource]
+script = ExtResource("2_cks46")
+id = "barrage_plus"
+name = "Buhos Sumbag+"
+type = 0
+rarity = 0
+target = 1
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_cks46")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage six times.[/center]"
+sound = ExtResource("3_ffpnq")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://lc61j5t1gix5"]
+
+[ext_resource type="Texture2D" uid="uid://dk6fv8dwslb0d" path="res://assets/Card Art Kudaman/Shrink1.png" id="1_67b52"]
+[ext_resource type="Script" uid="uid://c1gb3ojjgtpxf" path="res://characters/kudaman/cards/shrink.gd" id="2_25mvh"]
+[ext_resource type="AudioStream" uid="uid://dil2eunan3syn" path="res://assets/sfx/ufo-flies-away-101315.mp3" id="3_6plr1"]
+[ext_resource type="Resource" uid="uid://bhk6rywxmaka1" path="res://characters/kudaman/cards/shrink_plus.tres" id="4_16n07"]
+
+[resource]
+script = ExtResource("2_25mvh")
+id = "shrink"
+name = "Pagamay"
+type = 1
+rarity = 0
+target = 1
+cost = 1
+exhausts = true
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_67b52")
+tooltip_text = "[center]Apply 3 [color=\"ffa500\"]Weak[/color]. [color=\"ffa500\"]Exhaust[/color].
+[color=\"ffa500\"]Weak[/color] - Deal 25% less damage.
+[color=\"ffa500\"]Exhaust[/color] - Remove from hand. This card cannot be used again this combat.[/center]"
+sound = ExtResource("3_6plr1")
+upgrade = ExtResource("4_16n07")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

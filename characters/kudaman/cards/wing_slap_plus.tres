@@ -1,0 +1,23 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bgpwynuifke2x"]
+
+[ext_resource type="Texture2D" uid="uid://cc0vwpqda0s11" path="res://assets/Card Art Kudaman/Wing Slap_.png" id="1_wj5aa"]
+[ext_resource type="Script" uid="uid://dvcywaj6a2553" path="res://characters/kudaman/cards/wing_slap_plus.gd" id="2_wj5aa"]
+[ext_resource type="AudioStream" uid="uid://ddphwpbyvwh2k" path="res://assets/sfx/wing-flap.mp3" id="3_60t3a"]
+
+[resource]
+script = ExtResource("2_wj5aa")
+id = "wing_slap_plus"
+name = "Sampal Pakpak+"
+type = 0
+rarity = 0
+target = 1
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_wj5aa")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage and apply 2 [color=\"ffa500\"]Weak[/color].
+[color=\"ffa500\"]Weak[/color] - Deal 25%% less damage[/center]"
+sound = ExtResource("3_60t3a")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

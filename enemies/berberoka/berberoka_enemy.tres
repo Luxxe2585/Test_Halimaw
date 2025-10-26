@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dmeurqtmsu52r"]
+
+[ext_resource type="PackedScene" uid="uid://d3ji6k215q2x7" path="res://enemies/berberoka/berberoka_enemy_ai.tscn" id="1_wd0x8"]
+[ext_resource type="Texture2D" uid="uid://doeslkbfxwrr6" path="res://assets/Monsters/Mangrove monsters/berberoka.png" id="2_0eljp"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_ugaxa"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_llp7k"]
+
+[resource]
+script = ExtResource("3_ugaxa")
+ai = ExtResource("1_wd0x8")
+name = "Berberoka"
+spawn_statuses = Array[ExtResource("4_llp7k")]([])
+min_max_hp = 43
+max_max_hp = 51
+max_health = 51
+art = ExtResource("2_0eljp")

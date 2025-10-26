@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TheHuntEvent" load_steps=4 format=3 uid="uid://xiudpsb5xx54"]
+
+[ext_resource type="Texture2D" uid="uid://d0kcv60erh4et" path="res://assets/Events/Hunt.png" id="1_4cev6"]
+[ext_resource type="Resource" uid="uid://d6kyx0ntwub" path="res://Scenes/events/event_resources/hunt_quiz_event.tres" id="1_rq3dj"]
+[ext_resource type="Script" uid="uid://v3wbjmdtiwxk" path="res://Scenes/events/event_resources/hunt_event.gd" id="2_4cev6"]
+
+[resource]
+script = ExtResource("2_4cev6")
+event_picture = ExtResource("1_4cev6")
+event_title = "The Hunt"
+event_text = "A dog approaches and sniffs at your feet. Soon, you find Palawano hunters searching for food. After asking to join them, they hand you a spear with some strange coating at the tip. Must be poison..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("1_rq3dj")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

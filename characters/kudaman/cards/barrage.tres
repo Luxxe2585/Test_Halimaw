@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://035pd72aqrda"]
+
+[ext_resource type="Script" uid="uid://b50lt11ueielv" path="res://characters/kudaman/cards/barrage.gd" id="1_giq3q"]
+[ext_resource type="Texture2D" uid="uid://b022bf01e7cd2" path="res://assets/Card Art Kudaman/Barrage.png" id="1_ycav0"]
+[ext_resource type="AudioStream" uid="uid://byk0c6b333ljr" path="res://assets/sfx/stomp.mp3" id="3_1t6fs"]
+[ext_resource type="Resource" uid="uid://blgayvryyrlar" path="res://characters/kudaman/cards/barrage_plus.tres" id="4_1t6fs"]
+
+[resource]
+script = ExtResource("1_giq3q")
+id = "barrage"
+name = "Buhos Sumbag"
+type = 0
+rarity = 0
+target = 1
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_ycav0")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage four times.[/center]"
+sound = ExtResource("3_1t6fs")
+upgrade = ExtResource("4_1t6fs")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

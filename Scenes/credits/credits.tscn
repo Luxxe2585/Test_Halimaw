@@ -1,0 +1,404 @@
+[gd_scene load_steps=3 format=3 uid="uid://flen5ahpa1oe"]
+
+[ext_resource type="Script" uid="uid://bp20xtte4nhjv" path="res://Scenes/credits/credits.gd" id="1_qdm41"]
+[ext_resource type="AudioStream" uid="uid://qed24lppsgcw" path="res://assets/sfx/credits-66992.mp3" id="2_ea86n"]
+
+[node name="Credits" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_qdm41")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 0.733333)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="."]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 1.0
+offset_right = 206.0
+offset_bottom = 750.0
+horizontal_scroll_mode = 0
+vertical_scroll_mode = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer"]
+layout_mode = 2
+theme_override_constants/separation = 5
+
+[node name="RelicName" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "CREDITS"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Project Lead"
+horizontal_alignment = 1
+
+[node name="RelicTooltip" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Kent L. Casandra"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label20" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label7" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Programmer"
+horizontal_alignment = 1
+
+[node name="RelicTooltip6" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Kent L. Casandra"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label21" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Card Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip2" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Paul Danielle D. Bermejo"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label22" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label8" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Relic Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip7" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Paul Danielle D. Bermejo"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label23" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Event Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip3" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Jemimah Rose R. Ferraris"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label24" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label9" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Quiz Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip8" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Jemimah Rose R. Ferraris"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label25" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Monster Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip4" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Ma. Karylle Y. Felipe"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label26" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "UI / UX Design"
+horizontal_alignment = 1
+
+[node name="RelicTooltip5" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Kent L. Casandra"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label27" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label11" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Art Director"
+horizontal_alignment = 1
+
+[node name="RelicTooltip10" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Kim L. Casandra"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label28" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label10" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Technical Adviser"
+horizontal_alignment = 1
+
+[node name="RelicTooltip9" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Steven B. Felizardo"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label12" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label18" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label19" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label17" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "Special Thanks to"
+horizontal_alignment = 1
+
+[node name="Label29" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "our Professors:"
+horizontal_alignment = 1
+
+[node name="RelicTooltip13" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Ma. Christina A. Quijano"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="RelicTooltip14" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Rodolfo C. Eregia, Jr."
+fit_content = true
+horizontal_alignment = 1
+
+[node name="RelicTooltip17" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Ma. Sheila C. Sapul, Ph. D."
+fit_content = true
+horizontal_alignment = 1
+
+[node name="RelicTooltip16" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Rose Leah Joy A. Ojacastro"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="RelicTooltip18" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "Rea P. Balontong"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label15" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label30" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "YT Tutorials:"
+horizontal_alignment = 1
+
+[node name="RelicTooltip15" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "GodotGameLab"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label13" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="Label14" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+text = "SFX and Music Sourced from:"
+horizontal_alignment = 1
+
+[node name="RelicTooltip11" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+text = "pixabay.com"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="Label16" type="Label" parent="ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.443241, 0.101567, 1)
+theme_override_font_sizes/font_size = 7
+horizontal_alignment = 1
+
+[node name="RelicTooltip12" type="RichTextLabel" parent="ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(150, 0)
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/line_separation = 2
+theme_override_font_sizes/normal_font_size = 8
+text = "THANKS FOR PLAYING!"
+fit_content = true
+horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_ea86n")
+volume_db = -5.067
+autoplay = true
+bus = &"Music"
+parameters/looping = true

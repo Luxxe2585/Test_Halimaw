@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://dvqeng7e5uqpv"]
+
+[ext_resource type="Texture2D" uid="uid://d3pv5yb7qlyye" path="res://assets/Card Art Kudaman/Intuition_.png" id="1_rgd2a"]
+[ext_resource type="Script" uid="uid://cee63q2vwyptk" path="res://characters/kudaman/cards/kudaman_intuition_plus.gd" id="2_rgd2a"]
+[ext_resource type="AudioStream" uid="uid://bxxfdjn4ynl0t" path="res://assets/sfx/cinematic-whoosh-light-airy-wisp.mp3" id="3_d35tx"]
+
+[resource]
+script = ExtResource("2_rgd2a")
+id = "kudaman_intuition_plus"
+name = "Sapantaha+"
+type = 2
+rarity = 1
+target = 0
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_rgd2a")
+tooltip_text = "[center]Prevent the next two times you would lose health.[/center]"
+sound = ExtResource("3_d35tx")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

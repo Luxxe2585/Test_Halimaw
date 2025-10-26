@@ -1,0 +1,23 @@
+[gd_scene load_steps=7 format=3 uid="uid://bcs1ssbhbd4bm"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_gbdf2"]
+[ext_resource type="Script" uid="uid://d1fss7tm0xtmr" path="res://enemies/santelmo/attack_action.gd" id="2_caotb"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_fee3f"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_urr54"]
+[ext_resource type="AudioStream" uid="uid://ugpu5adegt3u" path="res://assets/sfx/fireball-whoosh-1-179125.mp3" id="5_jhq6k"]
+
+[sub_resource type="Resource" id="Resource_mw4d2"]
+script = ExtResource("4_urr54")
+base_text = "%s"
+icon = ExtResource("3_fee3f")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="SantelmoEnemyAI" type="Node"]
+script = ExtResource("1_gbdf2")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_caotb")
+intent = SubResource("Resource_mw4d2")
+sound = ExtResource("5_jhq6k")
+type = 1
+chance_weight = 1.0

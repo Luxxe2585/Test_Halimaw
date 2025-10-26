@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="CharacterStats" load_steps=7 format=3 uid="uid://cjfb6vtrdtpij"]
+
+[ext_resource type="Texture2D" uid="uid://ctqhi5f8ouqci" path="res://assets/Kuda.png" id="1_hpows"]
+[ext_resource type="Resource" uid="uid://2evlkv6jthcs" path="res://characters/kudaman/warrior_draftable_cards.tres" id="2_etq0l"]
+[ext_resource type="Texture2D" uid="uid://c7mh2o1muhqdo" path="res://assets/Kudaman illustration .png" id="3_i77k5"]
+[ext_resource type="Script" uid="uid://cfsaiwghvda2o" path="res://custom_resources/character_stats.gd" id="4_nr6gg"]
+[ext_resource type="Resource" uid="uid://6u7ueynrf34c" path="res://characters/kudaman/warrior_starting_deck.tres" id="5_x5kk4"]
+[ext_resource type="Resource" uid="uid://dvs771yfdsb3k" path="res://relics/betel_nut.tres" id="6_mgv1v"]
+
+[resource]
+script = ExtResource("4_nr6gg")
+character_name = "Kudaman"
+description = "A powerful and charming hero in search of another wife.
+Unstoppable with his fists and skills as a shaman.
+Betel nut: Heal 6 hp at the end of combat."
+portrait = ExtResource("3_i77k5")
+starting_deck = ExtResource("5_x5kk4")
+draftable_cards = ExtResource("2_etq0l")
+cards_per_turn = 5
+max_mana = 3
+starting_relic = ExtResource("6_mgv1v")
+max_health = 90
+art = ExtResource("1_hpows")

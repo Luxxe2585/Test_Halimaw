@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://c02d221k0blvh"]
+
+[ext_resource type="PackedScene" uid="uid://dg7kok2ay5nfo" path="res://battles/act3/tier_1_marcupo3.tscn" id="1_ynuep"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_iffhl"]
+
+[resource]
+script = ExtResource("2_iffhl")
+battle_tier = 1
+weight = 1.0
+gold_reward_min = 10
+gold_reward_max = 17
+enemies = ExtResource("1_ynuep")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

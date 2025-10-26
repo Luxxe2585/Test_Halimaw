@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://blm7e5wfd7orf"]
+
+[ext_resource type="Texture2D" uid="uid://bryjr3d1m1e3o" path="res://assets/Storyboard/41.png" id="1_eh5bd"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_5rubg"]
+
+[resource]
+script = ExtResource("2_5rubg")
+image = ExtResource("1_eh5bd")
+text = "Labaw Donggon struggled for a week before losing consciousness and being dragged ashore."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

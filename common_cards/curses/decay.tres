@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="DecayCurse" load_steps=3 format=3 uid="uid://4y41gftbemwn"]
+
+[ext_resource type="Texture2D" uid="uid://cx1e1flwk43k5" path="res://assets/curses/Decay.png" id="1_kx8tv"]
+[ext_resource type="Script" uid="uid://sqv61sswf43o" path="res://common_cards/curses/decay.gd" id="1_lrpc6"]
+
+[resource]
+script = ExtResource("1_lrpc6")
+id = "decay"
+name = "Kulam: Agutíng"
+type = 4
+rarity = 0
+target = 0
+cost = 0
+exhausts = false
+unplayable = true
+ethereal = false
+innate = false
+icon = ExtResource("1_kx8tv")
+tooltip_text = "Unplayable. At the end of your turn, take 2 damage."
+metadata/_custom_type_script = "uid://eqed44ocyjqp"

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://dxb80qr5u2hh6"]
+
+[ext_resource type="Script" uid="uid://ppgaqknm82ad" path="res://characters/kudaman/cards/dazzling_smile.gd" id="1_oik0h"]
+[ext_resource type="Texture2D" uid="uid://cq6b0x4pcpvyr" path="res://assets/Card Art Kudaman/Dazzling Smile_.png" id="1_uci2i"]
+[ext_resource type="AudioStream" uid="uid://djufe1oue44q0" path="res://assets/sfx/cartoon_wink_magic_sparkle.mp3" id="3_q7h0x"]
+[ext_resource type="Resource" uid="uid://cw761nvf3sx6m" path="res://characters/kudaman/cards/dazzling_smile_plus.tres" id="4_q7h0x"]
+
+[resource]
+script = ExtResource("1_oik0h")
+id = "dazzling_smile"
+name = "Silaw Yuhum"
+type = 1
+rarity = 1
+target = 2
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_uci2i")
+tooltip_text = "[center]Apply 1 [color=\"ffa500\"]Weak[/color] to all enemies.
+[color=\"ffa500\"]Weak[/color] - Deal 25% less damage[/center]"
+sound = ExtResource("3_q7h0x")
+upgrade = ExtResource("4_q7h0x")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

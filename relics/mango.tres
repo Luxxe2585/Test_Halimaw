@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dgtitfsyn335s"]
+
+[ext_resource type="Script" uid="uid://djs7me6nocfm3" path="res://relics/mango.gd" id="1_g8a08"]
+[ext_resource type="Texture2D" uid="uid://5s7pu3nvvhrx" path="res://assets/icons/Mango.png" id="1_l4u48"]
+
+[resource]
+script = ExtResource("1_g8a08")
+relic_name = "Pajo"
+id = "mango"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_l4u48")
+tooltip = "Raise your Max HP by 10."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

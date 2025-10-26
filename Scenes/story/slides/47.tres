@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://c6tma0krnjyu6"]
+
+[ext_resource type="Texture2D" uid="uid://dj7f5e872ir88" path="res://assets/Storyboard/81.png" id="1_jbkgu"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_fvt2d"]
+
+[resource]
+script = ExtResource("2_fvt2d")
+image = ExtResource("1_jbkgu")
+text = "\"Something that those two said worries me.\" Tuwan Putli murmured. \"Saragnayan is the God of Monsters. if they were sent on his orders that must mean ALL the monsters were sent.\" Tuwan Putli shudders.
+
+Kudaman nods. \"That God never moves lightly. We're in for some bad times if he's not calmed down soon.\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

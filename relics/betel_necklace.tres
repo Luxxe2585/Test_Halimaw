@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://d3xax8uoygeei"]
+
+[ext_resource type="Texture2D" uid="uid://ckp5f0tabuj0" path="res://assets/icons/Betel Nut Necklace_.png" id="1_2i6ho"]
+[ext_resource type="Script" uid="uid://dxv6gpj8smwdg" path="res://relics/betel_necklace.gd" id="2_8q4a4"]
+
+[resource]
+script = ExtResource("2_8q4a4")
+relic_name = "Kulintas nga Bunga"
+id = "betel_nut_necklace"
+type = 1
+character_type = 2
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_2i6ho")
+tooltip = "At the start  of combat, gain 6 Regen."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

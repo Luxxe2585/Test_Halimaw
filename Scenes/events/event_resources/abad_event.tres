@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="AbadEvent" load_steps=4 format=3 uid="uid://b6i1nisj0yrrc"]
+
+[ext_resource type="Texture2D" uid="uid://bth6856bwvxy0" path="res://assets/Events/Abad.png" id="1_yq288"]
+[ext_resource type="Resource" uid="uid://bvt6qp0y7s7pr" path="res://Scenes/events/event_resources/abad_quiz_event.tres" id="2_m88ai"]
+[ext_resource type="Script" uid="uid://ec8qs54kxro7" path="res://Scenes/events/event_resources/abad_event.gd" id="2_u3q8n"]
+
+[resource]
+script = ExtResource("2_u3q8n")
+event_picture = ExtResource("1_yq288")
+event_title = "Abad"
+event_text = "A peaceful spirit draped in ribbons hovers over the soil before you. You've heard their ribbon has defensive properties. It doesn't seem aggressive... just watching. You hope it wouldn't mind you cutting a piece.
+"
+button1_text = "Take a ribbon"
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_m88ai")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

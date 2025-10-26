@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CreationTaleEvent" load_steps=4 format=3 uid="uid://br2x5k0l4x6x8"]
+
+[ext_resource type="Texture2D" uid="uid://bo3amiabho4f" path="res://assets/Events/Creation Tale.png" id="1_5lswm"]
+[ext_resource type="Script" uid="uid://c0qyl1p0inp6g" path="res://Scenes/events/event_resources/creation_tales_event.gd" id="1_immvy"]
+[ext_resource type="Resource" uid="uid://jpy4l6kguury" path="res://Scenes/events/event_resources/creation_tales_quiz_event.tres" id="2_wm5n2"]
+
+[resource]
+script = ExtResource("1_immvy")
+event_picture = ExtResource("1_5lswm")
+event_title = "Creation Tale"
+event_text = "By the firelight, you overhear a tale of the Suludnon creation myth: from the sky and linaw, two beings, Laki and Bayi, emerged, giving rise to transformation and life."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_wm5n2")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://wq4mbdcho2sq"]
+
+[ext_resource type="Texture2D" uid="uid://cu4ojhfrcejfg" path="res://assets/relic_icons/Rusted Tenegre_.png" id="1_l6oxh"]
+[ext_resource type="Script" uid="uid://b2rqq2wgyw4cq" path="res://relics/rusted_tenegre.gd" id="1_o1mq0"]
+
+[resource]
+script = ExtResource("1_o1mq0")
+relic_name = "Makalawang nga Tenegre"
+id = "rusted_tenegre"
+type = 0
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_l6oxh")
+tooltip = "Whenever you break an enemy's Block, apply 2 Vulnerable."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

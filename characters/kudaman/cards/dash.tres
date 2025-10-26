@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://c0q4t7yf6qg2t"]
+
+[ext_resource type="Texture2D" uid="uid://b73on5wpt8qmq" path="res://assets/Card Art Kudaman/Dash.png" id="1_l431v"]
+[ext_resource type="Script" uid="uid://dd3np0ch7d160" path="res://characters/kudaman/cards/dash.gd" id="2_jip56"]
+[ext_resource type="AudioStream" uid="uid://buieox21td6s8" path="res://assets/sfx/wind-magic.mp3" id="3_jip56"]
+[ext_resource type="Resource" uid="uid://ba7hj4tp4wb07" path="res://characters/kudaman/cards/dash_plus.tres" id="4_wh65y"]
+
+[resource]
+script = ExtResource("2_jip56")
+id = "dash"
+name = "Dalagan"
+type = 1
+rarity = 0
+target = 0
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_l431v")
+tooltip_text = "[center]Gain [color=\"0044ff\"]%s[/color] block. Draw 2 cards.[/center]"
+sound = ExtResource("3_jip56")
+upgrade = ExtResource("4_wh65y")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://dwphv4rmuw53y"]
+
+[ext_resource type="Texture2D" uid="uid://e83oaw3cmolr" path="res://assets/Card Art Kudaman/Blood Offering_.png" id="1_k4ls4"]
+[ext_resource type="Script" uid="uid://btcogxclr0fmy" path="res://characters/kudaman/cards/blood_offering.gd" id="1_spxvx"]
+[ext_resource type="AudioStream" uid="uid://bywytgkqkdxif" path="res://assets/sfx/axe-hit-flesh.mp3" id="3_mnpn8"]
+[ext_resource type="Resource" uid="uid://cfl2p7x014pag" path="res://characters/kudaman/cards/blood_offering_plus.tres" id="4_mnpn8"]
+
+[resource]
+script = ExtResource("1_spxvx")
+id = "offering"
+name = "Hálad"
+type = 1
+rarity = 2
+target = 0
+cost = 0
+exhausts = true
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_k4ls4")
+tooltip_text = "[center]Lose 6 health. Apply 2 [color=\"ffa500\"]Exposed[/color] to self. Gain 2 Energy. Draw 2 cards. [color=\"ffa500\"]Exhaust[/color].
+[color=\"ffa500\"]Exposed[/color] - Receive 50% more damage.
+[color=\"ffa500\"]Exhaust[/color] - Remove a card from hand. This card cannot be used again this combat.[/center]"
+sound = ExtResource("3_mnpn8")
+upgrade = ExtResource("4_mnpn8")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

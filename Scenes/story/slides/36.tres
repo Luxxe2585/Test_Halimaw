@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://bbmm1f24epnq4"]
+
+[ext_resource type="Texture2D" uid="uid://bvd1sh44oxue6" path="res://assets/Storyboard/69.png" id="1_s32d8"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_nm7vj"]
+
+[resource]
+script = ExtResource("2_nm7vj")
+image = ExtResource("1_s32d8")
+text = "\"What is it my love?\" Kudaman asked as his wife hid herself closer to his chest for protection.
+
+He looked at where she was pointing to see--"
+metadata/_custom_type_script = "uid://crgs0spbursl0"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RegenStatus" load_steps=3 format=3 uid="uid://dhf4n7ab0stta"]
+
+[ext_resource type="Texture2D" uid="uid://boklhiqs1414d" path="res://global/art/tile_0115.png" id="1_tyyng"]
+[ext_resource type="Script" uid="uid://i3sfr7ulj3hl" path="res://statuses/regen.gd" id="2_q6mjk"]
+
+[resource]
+script = ExtResource("2_q6mjk")
+id = "static_regen"
+type = 0
+stack_type = 2
+can_expire = false
+can_be_negative = false
+duration = 2
+stacks = 0
+icon = ExtResource("1_tyyng")
+tooltip = "Heal %s health at the start of your turn."
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://d3ibjsvqr710g"]
+
+[ext_resource type="Script" uid="uid://b8haioitw6i5c" path="res://relics/pearl_necklace.gd" id="1_4ib4e"]
+[ext_resource type="Texture2D" uid="uid://d061inqmlyoqa" path="res://assets/relic_icons/Pearl necklace_.png" id="1_jvjmn"]
+
+[resource]
+script = ExtResource("1_4ib4e")
+relic_name = "Kulintas nga Perlas"
+id = "pearl_necklace"
+type = 1
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_jvjmn")
+tooltip = "At the start of each combat, gain 4 Plated Armor."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

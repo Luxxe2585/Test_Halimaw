@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cfyvgus2s38if"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_f7ys7"]
+[ext_resource type="Resource" uid="uid://lp7w406n5m3y" path="res://enemies/alan/alan_enemy.tres" id="2_n47ug"]
+
+[node name="Tier2Alan" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_f7ys7")]
+position = Vector2(197, 46)
+stats = ExtResource("2_n47ug")

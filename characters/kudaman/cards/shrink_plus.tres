@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bhk6rywxmaka1"]
+
+[ext_resource type="Texture2D" uid="uid://dk6fv8dwslb0d" path="res://assets/Card Art Kudaman/Shrink1.png" id="1_xvxoa"]
+[ext_resource type="Script" uid="uid://btys6gse0yvob" path="res://characters/kudaman/cards/shrink_plus.gd" id="2_7341k"]
+[ext_resource type="AudioStream" uid="uid://dil2eunan3syn" path="res://assets/sfx/ufo-flies-away-101315.mp3" id="3_6xlq3"]
+
+[resource]
+script = ExtResource("2_7341k")
+id = "shrink_plus"
+name = "Pagamay+"
+type = 1
+rarity = 0
+target = 1
+cost = 1
+exhausts = true
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_xvxoa")
+tooltip_text = "[center]Apply 5 [color=\"ffa500\"]Weak[/color]. [color=\"ffa500\"]Exhaust[/color].
+[color=\"ffa500\"]Weak[/color] - Deal 25% less damage.
+[color=\"ffa500\"]Exhaust[/color] - Remove from hand. This card cannot be used again this combat.[/center]"
+sound = ExtResource("3_6xlq3")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

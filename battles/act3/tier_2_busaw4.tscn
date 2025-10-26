@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3 uid="uid://dmvx3npfpyjvd"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_p5y0x"]
+[ext_resource type="Resource" uid="uid://drwonymj1qv0v" path="res://enemies/busaw/busaw_enemy.tres" id="2_fbakk"]
+
+[node name="Tier1_Amalanhig3" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_p5y0x")]
+position = Vector2(157, 58)
+stats = ExtResource("2_fbakk")
+
+[node name="Enemy4" parent="." instance=ExtResource("1_p5y0x")]
+position = Vector2(125, 66)
+stats = ExtResource("2_fbakk")
+
+[node name="Enemy3" parent="." instance=ExtResource("1_p5y0x")]
+position = Vector2(192, 65)
+stats = ExtResource("2_fbakk")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_p5y0x")]
+position = Vector2(227, 58)
+stats = ExtResource("2_fbakk")

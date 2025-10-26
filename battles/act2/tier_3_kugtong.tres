@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://cqejj5j6p0m35"]
+
+[ext_resource type="PackedScene" uid="uid://bm087isipa2oh" path="res://battles/act2/tier_3_kugtong.tscn" id="1_yq88w"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_u2mnd"]
+
+[resource]
+script = ExtResource("2_u2mnd")
+battle_tier = 3
+weight = 1.0
+gold_reward_min = 105
+gold_reward_max = 125
+enemies = ExtResource("1_yq88w")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

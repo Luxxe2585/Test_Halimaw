@@ -1,0 +1,55 @@
+[gd_scene load_steps=16 format=3 uid="uid://djb4vyptuq7ao"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_yy08v"]
+[ext_resource type="Script" uid="uid://bl1yp5k5c5ubt" path="res://enemies/aswang/aswang_attack_action.gd" id="2_dfm8l"]
+[ext_resource type="Texture2D" uid="uid://bcrb0h0rnubgu" path="res://assets/icons/Flaming Sword.png" id="3_g6jvt"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_ec04k"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="5_at8qg"]
+[ext_resource type="Script" uid="uid://ctcih10k6jkur" path="res://enemies/aswang/block_action.gd" id="6_at8qg"]
+[ext_resource type="Texture2D" uid="uid://cjd1mralnj2g0" path="res://assets/icons/Flaming Shield.png" id="7_bbyll"]
+[ext_resource type="AudioStream" uid="uid://k8m4o3hlwm7l" path="res://global/art/enemy_block.ogg" id="8_17m8d"]
+[ext_resource type="Script" uid="uid://bu5p1pxvned2p" path="res://enemies/aswang/summon_tiktik_action.gd" id="9_ejsu0"]
+[ext_resource type="Resource" uid="uid://dxw5v834ktqbw" path="res://battles/act1/tier_3_tiktik2.tres" id="10_bbyll"]
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="11_qnbhd"]
+[ext_resource type="AudioStream" uid="uid://bxxfdjn4ynl0t" path="res://assets/sfx/cinematic-whoosh-light-airy-wisp.mp3" id="12_6xo1s"]
+
+[sub_resource type="Resource" id="Resource_m4fdk"]
+script = ExtResource("4_ec04k")
+base_text = "%s"
+icon = ExtResource("3_g6jvt")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_bvunx"]
+script = ExtResource("4_ec04k")
+base_text = ""
+icon = ExtResource("7_bbyll")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_i30oq"]
+script = ExtResource("4_ec04k")
+base_text = ""
+icon = ExtResource("11_qnbhd")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AswangEnemyAI" type="Node"]
+script = ExtResource("1_yy08v")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_dfm8l")
+intent = SubResource("Resource_m4fdk")
+sound = ExtResource("5_at8qg")
+type = 1
+chance_weight = 2.0
+
+[node name="BlockAction" type="Node" parent="."]
+script = ExtResource("6_at8qg")
+intent = SubResource("Resource_bvunx")
+sound = ExtResource("8_17m8d")
+type = 1
+chance_weight = 1.0
+
+[node name="SummonTiktikAction" type="Node" parent="."]
+script = ExtResource("9_ejsu0")
+battle_stats = ExtResource("10_bbyll")
+intent = SubResource("Resource_i30oq")
+sound = ExtResource("12_6xo1s")

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://dj0vlynju08nc"]
+
+[ext_resource type="Texture2D" uid="uid://b27in4nw1rwdc" path="res://assets/relic_icons/Mysterious locket_.png" id="1_027si"]
+[ext_resource type="Script" uid="uid://cx7tvfwu30mbx" path="res://relics/mysterious_locket.gd" id="2_bcbxp"]
+
+[resource]
+script = ExtResource("2_bcbxp")
+relic_name = "Misteryoso nga Medalyon"
+id = "mysterious_locket"
+type = 1
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_027si")
+tooltip = "At the start of combat, gain 1 mana."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

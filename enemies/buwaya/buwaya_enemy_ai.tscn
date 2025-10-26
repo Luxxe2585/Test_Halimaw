@@ -1,0 +1,35 @@
+[gd_scene load_steps=10 format=3 uid="uid://cx4is8yu36c4t"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_wb7km"]
+[ext_resource type="Script" uid="uid://dsottr6im7sqv" path="res://enemies/buwaya/pred_roll_action.gd" id="2_8vj3h"]
+[ext_resource type="Script" uid="uid://dqtyeiigit3rt" path="res://enemies/buwaya/sleep_action.gd" id="3_eg574"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_t1val"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_lcv4k"]
+[ext_resource type="AudioStream" uid="uid://v7hawcng7pta" path="res://assets/sfx/buaya-220038.mp3" id="5_3u2e2"]
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="7_33shl"]
+
+[sub_resource type="Resource" id="Resource_hie0v"]
+script = ExtResource("4_lcv4k")
+base_text = "%s"
+icon = ExtResource("3_t1val")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_mttjq"]
+script = ExtResource("4_lcv4k")
+base_text = ""
+icon = ExtResource("7_33shl")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BuwayaEnemyAI" type="Node"]
+script = ExtResource("1_wb7km")
+
+[node name="PredRollAction" type="Node" parent="."]
+script = ExtResource("2_8vj3h")
+intent = SubResource("Resource_hie0v")
+sound = ExtResource("5_3u2e2")
+type = 1
+chance_weight = 1.0
+
+[node name="SleepAction" type="Node" parent="."]
+script = ExtResource("3_eg574")
+intent = SubResource("Resource_mttjq")

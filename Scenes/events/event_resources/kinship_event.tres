@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="KinshipEvent" load_steps=4 format=3 uid="uid://dco10vg2evdq2"]
+
+[ext_resource type="Texture2D" uid="uid://dbtjdwvpq6m8a" path="res://assets/Events/Kinship.png" id="1_q8bhf"]
+[ext_resource type="Resource" uid="uid://ckq6pxbo61l8m" path="res://Scenes/events/event_resources/kinship_quiz_event.tres" id="2_5osus"]
+[ext_resource type="Script" uid="uid://bsexdu2b55b8h" path="res://Scenes/events/event_resources/kinship_event.gd" id="3_c7erk"]
+
+[resource]
+script = ExtResource("3_c7erk")
+event_picture = ExtResource("1_q8bhf")
+event_title = "Kinship"
+event_text = "The Suludnon say that community is built on kinship and cooperation. You find yourself invited to help with their hil-o and dagsaw practices."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_5osus")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

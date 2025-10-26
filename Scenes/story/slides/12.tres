@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://bt1wcpn6gnn6b"]
+
+[ext_resource type="Texture2D" uid="uid://b77ly3fshx6xp" path="res://assets/Storyboard/21.png" id="1_fsly2"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_l6sd0"]
+
+[resource]
+script = ExtResource("2_l6sd0")
+image = ExtResource("1_fsly2")
+text = "He lands with a crash on the beach below."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

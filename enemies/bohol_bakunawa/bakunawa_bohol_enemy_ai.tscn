@@ -1,0 +1,66 @@
+[gd_scene load_steps=18 format=3 uid="uid://syjnmfhl70"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_m6aso"]
+[ext_resource type="Script" uid="uid://chb1k5hkyif1h" path="res://enemies/bohol_bakunawa/umbral_aura_action.gd" id="2_w7xgq"]
+[ext_resource type="Texture2D" uid="uid://cjd1mralnj2g0" path="res://assets/icons/Flaming Shield.png" id="3_jnkli"]
+[ext_resource type="Script" uid="uid://bjklebd7arxwb" path="res://enemies/bohol_bakunawa/spirit_bind_action.gd" id="3_pok7a"]
+[ext_resource type="Script" uid="uid://b30y1nwn2s6ve" path="res://enemies/bohol_bakunawa/bite_action.gd" id="4_2ctxv"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_ebiwc"]
+[ext_resource type="Script" uid="uid://cwihcrspyttor" path="res://enemies/bohol_bakunawa/moon_eeater_action.gd" id="5_2ctxv"]
+[ext_resource type="AudioStream" uid="uid://b3p58em7017mk" path="res://assets/sfx/ominous-47658.mp3" id="5_vqeas"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="7_ebiwc"]
+[ext_resource type="AudioStream" uid="uid://io7021y66p3i" path="res://assets/sfx/spit-36265.mp3" id="8_vqeas"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="10_kd6o1"]
+[ext_resource type="Texture2D" uid="uid://cod6j6vs75y87" path="res://assets/icons/Poisoned Shield2.png" id="12_cilkn"]
+[ext_resource type="AudioStream" uid="uid://dfj7ckhfyr4cg" path="res://assets/sfx/heavy_swallowwav-14682.mp3" id="13_whm0s"]
+
+[sub_resource type="Resource" id="Resource_xg1q0"]
+script = ExtResource("4_ebiwc")
+base_text = ""
+icon = ExtResource("3_jnkli")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_vqeas"]
+script = ExtResource("4_ebiwc")
+base_text = "%s"
+icon = ExtResource("7_ebiwc")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_orsjy"]
+script = ExtResource("4_ebiwc")
+base_text = "%s"
+icon = ExtResource("7_ebiwc")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_mnwnc"]
+script = ExtResource("4_ebiwc")
+base_text = ""
+icon = ExtResource("12_cilkn")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BakunawaEnemyAI" type="Node"]
+script = ExtResource("1_m6aso")
+
+[node name="UmbralAuraAction" type="Node" parent="."]
+script = ExtResource("2_w7xgq")
+intent = SubResource("Resource_xg1q0")
+sound = ExtResource("5_vqeas")
+
+[node name="SpiritBindAction" type="Node" parent="."]
+script = ExtResource("3_pok7a")
+intent = SubResource("Resource_vqeas")
+sound = ExtResource("8_vqeas")
+type = 1
+chance_weight = 1.0
+
+[node name="BiteAction" type="Node" parent="."]
+script = ExtResource("4_2ctxv")
+intent = SubResource("Resource_orsjy")
+sound = ExtResource("10_kd6o1")
+type = 1
+chance_weight = 1.0
+
+[node name="MoonEeaterAction" type="Node" parent="."]
+script = ExtResource("5_2ctxv")
+intent = SubResource("Resource_mnwnc")
+sound = ExtResource("13_whm0s")

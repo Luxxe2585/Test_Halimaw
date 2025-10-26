@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://hokwn2e1omq7"]
+
+[ext_resource type="PackedScene" uid="uid://dl433dx3ds35d" path="res://battles/act1/tier_1_ansisit_ughoy.tscn" id="1_bkbpa"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_na07k"]
+
+[resource]
+script = ExtResource("2_na07k")
+battle_tier = 1
+weight = 1.0
+gold_reward_min = 12
+gold_reward_max = 19
+enemies = ExtResource("1_bkbpa")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

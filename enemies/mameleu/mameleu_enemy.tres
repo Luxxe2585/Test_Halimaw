@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://1ufhvplqa8ha"]
+
+[ext_resource type="PackedScene" uid="uid://chdmrt5imjfvi" path="res://enemies/mameleu/mameleu_enemy_ai.tscn" id="1_1gd0w"]
+[ext_resource type="Texture2D" uid="uid://dhuvtjotgm2ws" path="res://assets/Monsters/Mangrove monsters/Mameleu.png" id="2_1gd0w"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_tbq7l"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_m7qda"]
+
+[resource]
+script = ExtResource("3_tbq7l")
+ai = ExtResource("1_1gd0w")
+name = "Mameleu"
+spawn_statuses = Array[ExtResource("4_m7qda")]([])
+min_max_hp = 95
+max_max_hp = 115
+max_health = 115
+art = ExtResource("2_1gd0w")

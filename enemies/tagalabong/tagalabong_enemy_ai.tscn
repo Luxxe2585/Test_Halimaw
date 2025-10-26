@@ -1,0 +1,39 @@
+[gd_scene load_steps=11 format=3 uid="uid://c1i0amupy7khg"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_bgy5o"]
+[ext_resource type="Script" uid="uid://bd3nquejssbyk" path="res://enemies/tagalabong/attack_action.gd" id="2_jnt3r"]
+[ext_resource type="Script" uid="uid://phlrpvydke5q" path="res://enemies/tagalabong/block_action.gd" id="2_t5tsd"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_hn3rp"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_b5m0c"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="5_uv2wh"]
+[ext_resource type="Texture2D" uid="uid://smcgkwvn3yhe" path="res://assets/icons/Shield.png" id="7_g1c62"]
+[ext_resource type="AudioStream" uid="uid://df64e7qat73gs" path="res://global/art/block.ogg" id="8_pf4wq"]
+
+[sub_resource type="Resource" id="Resource_hc73u"]
+script = ExtResource("4_b5m0c")
+base_text = "%s"
+icon = ExtResource("3_hn3rp")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_5j1fk"]
+script = ExtResource("4_b5m0c")
+base_text = ""
+icon = ExtResource("7_g1c62")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="TagalabongEnemyAI" type="Node"]
+script = ExtResource("1_bgy5o")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_jnt3r")
+intent = SubResource("Resource_hc73u")
+sound = ExtResource("5_uv2wh")
+type = 1
+chance_weight = 1.0
+
+[node name="BlockAction" type="Node" parent="."]
+script = ExtResource("2_t5tsd")
+intent = SubResource("Resource_5j1fk")
+sound = ExtResource("8_pf4wq")
+type = 1
+chance_weight = 1.0

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dgefhkhcy66nw"]
+
+[ext_resource type="PackedScene" uid="uid://hyimyk23ty0j" path="res://enemies/sirena/sirena_enemy_ai.tscn" id="1_6yyoq"]
+[ext_resource type="Texture2D" uid="uid://6dc03try6hjj" path="res://assets/Monsters/Mangrove monsters/Sirena2.png" id="2_jr6ha"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_wc8ny"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_dujns"]
+
+[resource]
+script = ExtResource("3_wc8ny")
+ai = ExtResource("1_6yyoq")
+name = "Sirena"
+spawn_statuses = Array[ExtResource("4_dujns")]([])
+min_max_hp = 54
+max_max_hp = 65
+max_health = 65
+art = ExtResource("2_jr6ha")

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="FadingTongueEvent" load_steps=4 format=3 uid="uid://d2m7uj86e88k1"]
+
+[ext_resource type="Texture2D" uid="uid://b3p0hjus7sk46" path="res://assets/Events/Fading Tongue.png" id="1_37x6a"]
+[ext_resource type="Resource" uid="uid://d3kth1r37vaq8" path="res://Scenes/events/event_resources/fading_tongue_quiz_event.tres" id="2_d6uwi"]
+[ext_resource type="Script" uid="uid://dxue46jynbhaj" path="res://Scenes/events/event_resources/fading_tongue_event.gd" id="3_1g6xj"]
+
+[resource]
+script = ExtResource("3_1g6xj")
+event_picture = ExtResource("1_37x6a")
+event_title = "Fading Tongue"
+event_text = "In a mountain village, children speak Cebuano and Hiligaynon, while their elders whisper Magahat words, a tongue slowly fading. 
+How tragic, to lose something so integral to their identity..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_d6uwi")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,38 @@
+[gd_scene load_steps=10 format=3 uid="uid://tm3uc8g2x3ty"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_hrjg7"]
+[ext_resource type="Script" uid="uid://j1vvbi7bf2cg" path="res://enemies/onglo/attack_action.gd" id="2_attl8"]
+[ext_resource type="Script" uid="uid://owtk7l40yndf" path="res://enemies/onglo/attack_action_3.gd" id="3_31yle"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_p3e4r"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_qpnrg"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="5_djfnp"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="7_svlcl"]
+
+[sub_resource type="Resource" id="Resource_e0ljr"]
+script = ExtResource("4_qpnrg")
+base_text = "%s"
+icon = ExtResource("7_svlcl")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_vah5e"]
+script = ExtResource("4_qpnrg")
+base_text = "%s"
+icon = ExtResource("3_p3e4r")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="OngloEnemyAI" type="Node"]
+script = ExtResource("1_hrjg7")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_attl8")
+intent = SubResource("Resource_e0ljr")
+sound = ExtResource("5_djfnp")
+type = 1
+chance_weight = 2.0
+
+[node name="AttackAction3" type="Node" parent="."]
+script = ExtResource("3_31yle")
+intent = SubResource("Resource_vah5e")
+sound = ExtResource("5_djfnp")
+type = 1
+chance_weight = 1.0

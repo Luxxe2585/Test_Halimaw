@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://bya6nmmbv418y"]
+
+[ext_resource type="Texture2D" uid="uid://ft6my8bp5t6s" path="res://assets/Storyboard/51.png" id="1_rb203"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_aiu51"]
+
+[resource]
+script = ExtResource("2_aiu51")
+image = ExtResource("1_rb203")
+text = "No matter how fortified their village."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

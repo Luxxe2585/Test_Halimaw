@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://cj8b34h4ff8lr"]
+
+[ext_resource type="PackedScene" uid="uid://cpbnlyy0w2oy6" path="res://battles/act3/tier_2_managwalo.tscn" id="1_cracw"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_f23h3"]
+
+[resource]
+script = ExtResource("2_f23h3")
+battle_tier = 2
+weight = 1.0
+gold_reward_min = 30
+gold_reward_max = 40
+enemies = ExtResource("1_cracw")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

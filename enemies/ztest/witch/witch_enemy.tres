@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://k3u6nxble6hy"]
+
+[ext_resource type="PackedScene" uid="uid://12uilatvingd" path="res://enemies/ztest/witch/witch_enemy_ai.tscn" id="1_x5m4x"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="1_xv4np"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="3_uaiee"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_y5vj3"]
+load_path = "res://.godot/imported/Agta.png-b516cc5a80eb5c88f5d08f3d3da6b9c8.ctex"
+
+[resource]
+script = ExtResource("1_xv4np")
+ai = ExtResource("1_x5m4x")
+name = "Witvfch"
+spawn_statuses = Array[ExtResource("3_uaiee")]([])
+min_max_hp = 60
+max_max_hp = 67
+max_health = 65
+art = SubResource("CompressedTexture2D_y5vj3")
+metadata/_custom_type_script = "uid://duh6bub572k0a"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cevmwbyruu7pj"]
+
+[ext_resource type="Texture2D" uid="uid://b5lk4ukdnh6g6" path="res://assets/Storyboard/80.png" id="1_x30n1"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_6y84b"]
+
+[resource]
+script = ExtResource("2_6y84b")
+image = ExtResource("1_x30n1")
+text = "\"I was born with it,\" he remarked cockily. \"Just like my dashing good looks!\"
+
+Tuwan Putli tutted and gave gim a playful slap before she fussed over him and noticed that his wounds had all but sealed over."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

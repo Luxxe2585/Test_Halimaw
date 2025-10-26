@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://cpbnlyy0w2oy6"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_ay7sn"]
+[ext_resource type="Resource" uid="uid://ce5rhagnj1q5y" path="res://enemies/managwalo/managmalo_enemy.tres" id="2_ay7sn"]
+
+[node name="Tier2Managwalo" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_ay7sn")]
+position = Vector2(200, 69)
+stats = ExtResource("2_ay7sn")

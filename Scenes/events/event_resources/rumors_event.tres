@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="RumorsEvent" load_steps=4 format=3 uid="uid://cm1am4hmxmc8a"]
+
+[ext_resource type="Texture2D" uid="uid://hyq2g88xe8un" path="res://assets/Events/Rumors.png" id="1_vkq86"]
+[ext_resource type="Resource" uid="uid://cf7ijynawlpk8" path="res://Scenes/events/event_resources/rumors_quiz_event.tres" id="2_n0g2k"]
+[ext_resource type="Script" uid="uid://dho63fcb0fiq8" path="res://Scenes/events/event_resources/rumors_event.gd" id="3_k3id0"]
+
+[resource]
+script = ExtResource("3_k3id0")
+event_picture = ExtResource("1_vkq86")
+event_title = "Rumors"
+event_text = "Rumor has it that treasure can be found deep within the forest. 
+But you were warned not to enter the Palawano forests. Lenggam, reside there..."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_n0g2k")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

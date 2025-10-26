@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://c70g06hves8d4"]
+
+[ext_resource type="Texture2D" uid="uid://c0mwjkpaq6yxu" path="res://assets/Storyboard/49.png" id="1_2i1gt"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_mlf6m"]
+
+[resource]
+script = ExtResource("2_mlf6m")
+image = ExtResource("1_2i1gt")
+text = "No tribe was safe."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

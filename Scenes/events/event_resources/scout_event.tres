@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="TheScoutEvent" load_steps=4 format=3 uid="uid://dov2c7mlavxdt"]
+
+[ext_resource type="Texture2D" uid="uid://b8rl4sokaw706" path="res://assets/Events/The Scout.png" id="1_8g2u1"]
+[ext_resource type="Resource" uid="uid://bvurxfgayfubf" path="res://Scenes/events/event_resources/scout_quiz_event.tres" id="2_irjhk"]
+[ext_resource type="Script" uid="uid://bg6oby1cs5sjx" path="res://Scenes/events/event_resources/scout_event.gd" id="3_6xjnk"]
+
+[resource]
+script = ExtResource("3_6xjnk")
+event_picture = ExtResource("1_8g2u1")
+event_title = "The Scout"
+event_text = "Suddenly, people are leaving their houses. You hear it... a loud tiktik sound. Immediately, people bolt from the area and into the darkness before that sound gets any quieter."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_irjhk")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

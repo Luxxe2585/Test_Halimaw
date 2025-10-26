@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://4od2kaqxir5q"]
+
+[ext_resource type="PackedScene" uid="uid://bfweueslrb55o" path="res://enemies/marcupo/marcupo_enemy_ai.tscn" id="1_gvjag"]
+[ext_resource type="Texture2D" uid="uid://bgpusbqt0gc7d" path="res://assets/Monsters/Mountain monsters/marcupo2.png" id="2_fcem6"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_oiqqq"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_7cu76"]
+
+[resource]
+script = ExtResource("3_oiqqq")
+ai = ExtResource("1_gvjag")
+name = "Marcupo"
+spawn_statuses = Array[ExtResource("4_7cu76")]([])
+min_max_hp = 25
+max_max_hp = 39
+max_health = 39
+art = ExtResource("2_fcem6")

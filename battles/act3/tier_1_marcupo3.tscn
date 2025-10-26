@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dg7kok2ay5nfo"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_xv55k"]
+[ext_resource type="Resource" uid="uid://4od2kaqxir5q" path="res://enemies/marcupo/marcupo_enemy.tres" id="2_xv55k"]
+
+[node name="Tier0_Amalanhig3" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_xv55k")]
+position = Vector2(148, 58)
+stats = ExtResource("2_xv55k")
+
+[node name="Enemy3" parent="." instance=ExtResource("1_xv55k")]
+position = Vector2(183, 67)
+stats = ExtResource("2_xv55k")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_xv55k")]
+position = Vector2(217, 59)
+stats = ExtResource("2_xv55k")

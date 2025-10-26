@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://dl433dx3ds35d"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_axaqr"]
+[ext_resource type="Resource" uid="uid://dqdovua8b5fr" path="res://enemies/ansisit/ansisit_enemy.tres" id="2_can11"]
+[ext_resource type="Resource" uid="uid://cwf2h0v8vbvd4" path="res://enemies/aghoy/aghoy_enemy.tres" id="3_can11"]
+
+[node name="Tier1AnsisitUghoy" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_axaqr")]
+position = Vector2(157, 56)
+stats = ExtResource("2_can11")
+
+[node name="Enemy2" parent="." instance=ExtResource("1_axaqr")]
+position = Vector2(210, 72)
+stats = ExtResource("3_can11")

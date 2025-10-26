@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://clyj0s8od3pfg"]
+
+[ext_resource type="Texture2D" uid="uid://bcl7s7rgg0y81" path="res://assets/Storyboard/52.png" id="1_8kk2d"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_pqtef"]
+
+[resource]
+script = ExtResource("2_pqtef")
+image = ExtResource("1_8kk2d")
+text = "Chaos reigned as the people fought to survive, struggling for their lives against the endless legions of darkness."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

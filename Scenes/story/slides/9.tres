@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://bhi2mgl8vle0m"]
+
+[ext_resource type="Texture2D" uid="uid://cawmlrgja3c5d" path="res://assets/Storyboard/13.png" id="1_turgt"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_xftny"]
+
+[resource]
+script = ExtResource("2_xftny")
+image = ExtResource("1_turgt")
+text = "Saragnayan is uphased by the sudden attack. He looks unharmed and unimpressed.
+
+\"I expected better from someone with god's blood flowing in their veins.\"
+
+Saragnayan shakes his head. \"That is not how you throw a punch...\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

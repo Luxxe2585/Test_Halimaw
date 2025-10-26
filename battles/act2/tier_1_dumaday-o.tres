@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://cfveys7koxm6e"]
+
+[ext_resource type="PackedScene" uid="uid://b86x835j0n3ov" path="res://battles/act2/tier_1_dumaday-o.tscn" id="1_w85oj"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_cv2nv"]
+
+[resource]
+script = ExtResource("2_cv2nv")
+battle_tier = 1
+weight = 1.0
+gold_reward_min = 10
+gold_reward_max = 17
+enemies = ExtResource("1_w85oj")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

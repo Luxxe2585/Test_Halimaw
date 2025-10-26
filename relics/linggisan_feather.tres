@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="LinggisanFeatherRelic" load_steps=3 format=3 uid="uid://ccgibch6isqxi"]
+
+[ext_resource type="Texture2D" uid="uid://dasmcbxaqchsd" path="res://assets/relic_icons/Moon Eater_s Feather.png" id="1_ea0eu"]
+[ext_resource type="Script" uid="uid://dn5fsleci4nw6" path="res://relics/linggisanFeather.gd" id="1_sq8us"]
+
+[resource]
+script = ExtResource("1_sq8us")
+relic_name = "Bulbol ka Linggisan"
+id = "linggisan_feather"
+type = 0
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_ea0eu")
+tooltip = "At the start of each turn, 30% chance to gain Intangible status for 1 turn."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

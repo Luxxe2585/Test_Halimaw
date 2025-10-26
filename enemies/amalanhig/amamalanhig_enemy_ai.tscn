@@ -1,0 +1,54 @@
+[gd_scene load_steps=13 format=3 uid="uid://pt5pc1gbopub"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_xowj2"]
+[ext_resource type="Script" uid="uid://mrwi6f0opw0k" path="res://enemies/amalanhig/bite_action.gd" id="2_2oatn"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_lswr2"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="5_gnvf3"]
+[ext_resource type="Script" uid="uid://dbijr6i0edtle" path="res://enemies/amalanhig/grab_action.gd" id="6_05mgk"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="7_mhr6t"]
+[ext_resource type="AudioStream" uid="uid://cwhysg218x57q" path="res://assets/sfx/bone-break-8-218516.mp3" id="7_oykvs"]
+[ext_resource type="Script" uid="uid://cgkl8dwyb2r2f" path="res://enemies/amalanhig/claw_action.gd" id="8_djrm5"]
+[ext_resource type="AudioStream" uid="uid://dixklg6g4jnsq" path="res://global/art/slash.ogg" id="9_djrm5"]
+
+[sub_resource type="Resource" id="Resource_oykvs"]
+script = ExtResource("4_lswr2")
+base_text = "%s"
+icon = ExtResource("7_mhr6t")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_ldvc5"]
+script = ExtResource("4_lswr2")
+base_text = "%s"
+icon = ExtResource("7_mhr6t")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_dd408"]
+script = ExtResource("4_lswr2")
+base_text = "%s"
+icon = ExtResource("7_mhr6t")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AmalanhigEnemyAI" type="Node"]
+script = ExtResource("1_xowj2")
+
+[node name="BiteAction" type="Node" parent="."]
+script = ExtResource("2_2oatn")
+intent = SubResource("Resource_oykvs")
+sound = ExtResource("5_gnvf3")
+type = 1
+chance_weight = 2.0
+
+[node name="GrabAction" type="Node" parent="."]
+script = ExtResource("6_05mgk")
+damage = 5
+intent = SubResource("Resource_ldvc5")
+sound = ExtResource("7_oykvs")
+type = 1
+chance_weight = 1.0
+
+[node name="ClawAction" type="Node" parent="."]
+script = ExtResource("8_djrm5")
+intent = SubResource("Resource_dd408")
+sound = ExtResource("9_djrm5")
+type = 1
+chance_weight = 2.0

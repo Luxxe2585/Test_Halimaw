@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://bq65bq6wl3gaq"]
+
+[ext_resource type="PackedScene" uid="uid://csekldt7hlwgo" path="res://enemies/ongloc/ongloc_enemy_ai.tscn" id="1_8kc76"]
+[ext_resource type="Texture2D" uid="uid://jokoybwypcn4" path="res://assets/Monsters/Mountain monsters/ongloc.png" id="2_2shnx"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_xgiml"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_wflpm"]
+
+[resource]
+script = ExtResource("3_xgiml")
+ai = ExtResource("1_8kc76")
+name = "Ongloc"
+spawn_statuses = Array[ExtResource("4_wflpm")]([])
+min_max_hp = 99
+max_max_hp = 120
+max_health = 120
+art = ExtResource("2_2shnx")

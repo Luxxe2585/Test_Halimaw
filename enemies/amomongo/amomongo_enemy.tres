@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=6 format=3 uid="uid://btjn5wxlqrxjr"]
+
+[ext_resource type="PackedScene" uid="uid://cc8g5v8gstlwv" path="res://enemies/amomongo/amomongo_enemy_ai.tscn" id="1_s5upa"]
+[ext_resource type="Texture2D" uid="uid://bu8tk54ljjm16" path="res://assets/Monsters/Forest Monsters/Amomongo.png" id="2_2qxi8"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_d6vy5"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_0y5o8"]
+[ext_resource type="Resource" uid="uid://q32tq5qass13" path="res://statuses/true_strength_form.tres" id="5_s5upa"]
+
+[resource]
+script = ExtResource("3_d6vy5")
+ai = ExtResource("1_s5upa")
+name = "Amomongo"
+spawn_statuses = Array[ExtResource("4_0y5o8")]([ExtResource("5_s5upa")])
+min_max_hp = 175
+max_max_hp = 190
+max_health = 190
+art = ExtResource("2_2qxi8")

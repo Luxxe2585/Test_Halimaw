@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://byu0e8ejqwqh3"]
+
+[ext_resource type="Script" uid="uid://b3uoqyhi3cv2n" path="res://relics/green_coconut.gd" id="1_bsyqa"]
+[ext_resource type="Texture2D" uid="uid://dclt8tloxb8n0" path="res://assets/relic_icons/Coconut_.png" id="1_kgven"]
+
+[resource]
+script = ExtResource("1_bsyqa")
+relic_name = "Lubi"
+id = "green_coconut"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_kgven")
+tooltip = "Upon pickup, raise your Max HP by 14."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

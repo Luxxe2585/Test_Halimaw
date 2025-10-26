@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TheCollectionEvent" load_steps=4 format=3 uid="uid://d22u64hc73g7q"]
+
+[ext_resource type="Texture2D" uid="uid://ctk6qtwkfkenf" path="res://assets/Events/The collection_.png" id="1_yih2d"]
+[ext_resource type="Resource" uid="uid://dgc4yvel1xb4t" path="res://Scenes/events/event_resources/collection_quiz_event.tres" id="2_i61x2"]
+[ext_resource type="Script" uid="uid://b38bbm5s7y1tr" path="res://Scenes/events/event_resources/collection_event.gd" id="3_fsbvs"]
+
+[resource]
+script = ExtResource("3_fsbvs")
+event_picture = ExtResource("1_yih2d")
+event_title = "Collection"
+event_text = "Passing through the dense foliage, something causes you to trip. You spot what seems to be a jar hidden behind the plants. 
+On second thought, you know this jar... Isn't this the jar the Alan use to store items from their victims?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_i61x2")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

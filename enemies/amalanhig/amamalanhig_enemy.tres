@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://815iaahqvep3"]
+
+[ext_resource type="PackedScene" uid="uid://pt5pc1gbopub" path="res://enemies/amalanhig/amamalanhig_enemy_ai.tscn" id="1_y7osf"]
+[ext_resource type="Texture2D" uid="uid://74vxc5w8wfmq" path="res://assets/Monsters/Forest Monsters/Alamanhig_.png" id="2_jvbl7"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_051vq"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_gn20y"]
+
+[resource]
+script = ExtResource("3_051vq")
+ai = ExtResource("1_y7osf")
+name = "Amalanhig"
+spawn_statuses = Array[ExtResource("4_gn20y")]([])
+min_max_hp = 22
+max_max_hp = 29
+max_health = 29
+art = ExtResource("2_jvbl7")

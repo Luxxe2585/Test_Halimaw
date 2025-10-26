@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="GreatCleansingEvent" load_steps=4 format=3 uid="uid://0jtv4xofl1vc"]
+
+[ext_resource type="Texture2D" uid="uid://c7cpvckfp2clg" path="res://assets/Events/The great cleansing_.png" id="1_p343d"]
+[ext_resource type="Resource" uid="uid://dsflx6vvjoy8j" path="res://Scenes/events/event_resources/great_cleansing_quiz_event.tres" id="2_e14ls"]
+[ext_resource type="Script" uid="uid://cy5anrnyly22t" path="res://Scenes/events/event_resources/great_cleansing_event.gd" id="3_nbcd5"]
+
+[resource]
+script = ExtResource("3_nbcd5")
+event_picture = ExtResource("1_p343d")
+event_title = "Great Cleansing"
+event_text = "Every seven years, the Palawano hold a ritual to cleanse the world and restore balance. You arrive just as it begins."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_e14ls")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

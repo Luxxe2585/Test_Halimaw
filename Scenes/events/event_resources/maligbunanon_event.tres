@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MaglimbunganonEvent" load_steps=4 format=3 uid="uid://dn4ao4obcdnu5"]
+
+[ext_resource type="Script" uid="uid://ddhvykp0rnwek" path="res://Scenes/events/event_resources/maligbunanon_event.gd" id="1_545y4"]
+[ext_resource type="Texture2D" uid="uid://bdfyexr4rny1e" path="res://assets/Events/Malimbunganon_.png" id="1_sitkn"]
+[ext_resource type="Resource" uid="uid://dlbybr673375m" path="res://Scenes/events/event_resources/maligbunanon_quiz_event.tres" id="2_njehr"]
+
+[resource]
+script = ExtResource("1_545y4")
+event_picture = ExtResource("1_sitkn")
+event_title = "Maglimbunganon"
+event_text = "You wander into a forest said to be the home of the Maglimbunganon, nature spirits that inhabit the trees, caves, and rivers. 
+
+You've heard of them, and remember something about them related to salt... The details escape you, however."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_njehr")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

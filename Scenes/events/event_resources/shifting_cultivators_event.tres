@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="ShiftingCultivatorsEvent" load_steps=4 format=3 uid="uid://tw1yed2yy60r"]
+
+[ext_resource type="Texture2D" uid="uid://bkq02jda40qpj" path="res://assets/Events/Shifting Cultivators_.png" id="1_qywen"]
+[ext_resource type="Resource" uid="uid://chrvekbltq7mp" path="res://Scenes/events/event_resources/shifting_cultivators_quiz_event.tres" id="2_dlhqo"]
+[ext_resource type="Script" uid="uid://devhak2b4rpg" path="res://Scenes/events/event_resources/shifting_cultivators_event.gd" id="3_6xj1l"]
+
+[resource]
+script = ExtResource("3_6xj1l")
+event_picture = ExtResource("1_qywen")
+event_title = "Shifting Cultivators"
+event_text = "Formerly nomads, the Palawano move on when land is exhausted, letting the forest heal. A family prepares to leave their plot behind."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_dlhqo")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

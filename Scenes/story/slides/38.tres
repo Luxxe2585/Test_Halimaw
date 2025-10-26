@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://b8d2wg2haoibe"]
+
+[ext_resource type="Texture2D" uid="uid://bs252hp81h4sj" path="res://assets/Storyboard/72.png" id="1_uys18"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_e1lw5"]
+
+[resource]
+script = ExtResource("2_e1lw5")
+image = ExtResource("1_uys18")
+text = "Kudaman recognized these creatures. Manananggal.
+
+Kudaman patted Tuwan Putli on the head and chuckled. \"Nothing to worry about my love. There is nothing to fear. I won't let them harm a hair on your beautiful head.\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

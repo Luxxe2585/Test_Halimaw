@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="QuizEvent" load_steps=3 format=3 uid="uid://dlq5veb4vf225"]
+
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="1_ht0ou"]
+[ext_resource type="Script" uid="uid://dctndltar7xm3" path="res://Scenes/events/quiz_event.gd" id="2_p0h8c"]
+
+[resource]
+script = ExtResource("2_p0h8c")
+correct_answer = "Luck in fishing"
+wrong_answer1 = "Healing"
+wrong_answer2 = "Warding off evil"
+event_picture = ExtResource("1_ht0ou")
+event_title = "Test of Wisdom"
+event_text = "What is Kataw hair used for?"
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://dctndltar7xm3"

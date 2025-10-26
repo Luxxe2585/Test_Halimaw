@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://boyxfwwag28kf"]
+
+[ext_resource type="Texture2D" uid="uid://c47rtrvn30mke" path="res://assets/Storyboard/84.png" id="1_dimql"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_flir4"]
+
+[resource]
+script = ExtResource("2_flir4")
+image = ExtResource("1_dimql")
+text = "Kudaman leaned over and kissed his wife on her brow. \"Don't worry my love. I'll stop him.\"
+He gave her a cheeky grin and added, \"I might even grab myself another wife on the way. I heard his wife is quite the catch.\"
+
+\"You lecher!\" Tuwan Putli giggled."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

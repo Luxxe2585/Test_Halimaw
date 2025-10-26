@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="TribesOfTheWetlandsEvent" load_steps=3 format=3 uid="uid://b24ntgil5qww"]
+
+[ext_resource type="Texture2D" uid="uid://50flct3ieier" path="res://assets/Events/Victory (mangrove).png" id="1_tmvx1"]
+[ext_resource type="Script" uid="uid://djahdauxruvu5" path="res://Scenes/events/event_resources/wetlands_boss_event.gd" id="2_qn8b8"]
+
+[resource]
+script = ExtResource("2_qn8b8")
+event_picture = ExtResource("1_tmvx1")
+event_title = "Islands Victory"
+event_text = "The wetlands tribes watched you slay the monster terrorizing them and immediately welcome you with songs."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

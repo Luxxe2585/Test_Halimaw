@@ -1,0 +1,39 @@
+[gd_scene load_steps=11 format=3 uid="uid://d3ji6k215q2x7"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_fwc43"]
+[ext_resource type="Script" uid="uid://bfs5tj14ly8k7" path="res://enemies/berberoka/entangled_action.gd" id="2_ai5xl"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_0ecln"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="3_34xe0"]
+[ext_resource type="Script" uid="uid://wo3o4dma1qan" path="res://enemies/berberoka/attaxck_action.gd" id="3_ki71g"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_wd0k4"]
+[ext_resource type="AudioStream" uid="uid://c5fjoiwuwxvc7" path="res://assets/sfx/rope-tighten-knot-7-199786.mp3" id="5_l8k4x"]
+[ext_resource type="AudioStream" uid="uid://de2ryat1pxq6" path="res://global/art/enemy_attack.ogg" id="8_trxdj"]
+
+[sub_resource type="Resource" id="Resource_506sm"]
+script = ExtResource("4_wd0k4")
+base_text = ""
+icon = ExtResource("3_34xe0")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_46dbs"]
+script = ExtResource("4_wd0k4")
+base_text = "%s"
+icon = ExtResource("3_0ecln")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BarbarokaEnemyAI" type="Node"]
+script = ExtResource("1_fwc43")
+
+[node name="EntangledAction" type="Node" parent="."]
+script = ExtResource("2_ai5xl")
+intent = SubResource("Resource_506sm")
+sound = ExtResource("5_l8k4x")
+type = 1
+chance_weight = 1.0
+
+[node name="AttaxckAction" type="Node" parent="."]
+script = ExtResource("3_ki71g")
+intent = SubResource("Resource_46dbs")
+sound = ExtResource("8_trxdj")
+type = 1
+chance_weight = 3.0

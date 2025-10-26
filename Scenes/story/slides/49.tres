@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cfyap50dws3j7"]
+
+[ext_resource type="Texture2D" uid="uid://fmalr02bgohm" path="res://assets/Storyboard/65.png" id="1_r6uh3"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_jghbq"]
+
+[resource]
+script = ExtResource("2_jghbq")
+image = ExtResource("1_r6uh3")
+text = "\"Linggisan, bring us home!\" The heron replied with a screech.
+
+\"I'll depart once you're home same, my love. Linggisan will protect you while I'm gone.\"
+
+\"Be careful, my heart. I will wait for you,\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

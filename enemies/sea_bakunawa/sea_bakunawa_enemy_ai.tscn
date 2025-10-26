@@ -1,0 +1,67 @@
+[gd_scene load_steps=19 format=3 uid="uid://b0aq018lwsgca"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_ihfgc"]
+[ext_resource type="Script" uid="uid://t1hc4nj6tubs" path="res://enemies/sea_bakunawa/intro_action.gd" id="2_8ennc"]
+[ext_resource type="Texture2D" uid="uid://cjd1mralnj2g0" path="res://assets/icons/Flaming Shield.png" id="3_2s3v3"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_y133r"]
+[ext_resource type="AudioStream" uid="uid://lhlv86d22shv" path="res://assets/sfx/gas-flow-411772.mp3" id="5_y133r"]
+[ext_resource type="Script" uid="uid://blujqjwkxbtpb" path="res://enemies/sea_bakunawa/dive_action.gd" id="6_118wb"]
+[ext_resource type="Texture2D" uid="uid://b8p5ug764rul5" path="res://assets/icons/Question Marks.png" id="7_bsexk"]
+[ext_resource type="AudioStream" uid="uid://0l80b158d0ex" path="res://assets/sfx/water-splash-199583.mp3" id="8_d0aj1"]
+[ext_resource type="Script" uid="uid://chgc0b5eyfexa" path="res://enemies/sea_bakunawa/roar_action.gd" id="9_d0aj1"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="10_cq4qa"]
+[ext_resource type="AudioStream" uid="uid://4xcbgb7ndlvh" path="res://assets/sfx/epic-dragon-roar-364481.mp3" id="11_rnwkj"]
+[ext_resource type="Script" uid="uid://t2sv55rbu6ha" path="res://enemies/sea_bakunawa/bite_action.gd" id="12_rnwkj"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="13_i41l2"]
+[ext_resource type="AudioStream" uid="uid://b3jfljrbnvg30" path="res://assets/sfx/monster-bite-44538.mp3" id="14_fuhoy"]
+
+[sub_resource type="Resource" id="Resource_118wb"]
+script = ExtResource("4_y133r")
+base_text = ""
+icon = ExtResource("3_2s3v3")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_gj3vn"]
+script = ExtResource("4_y133r")
+base_text = ""
+icon = ExtResource("7_bsexk")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_ygn5e"]
+script = ExtResource("4_y133r")
+base_text = ""
+icon = ExtResource("10_cq4qa")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_ebqei"]
+script = ExtResource("4_y133r")
+base_text = "%s"
+icon = ExtResource("13_i41l2")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BakunawaEnemyAI" type="Node"]
+script = ExtResource("1_ihfgc")
+
+[node name="IntroAction" type="Node" parent="."]
+script = ExtResource("2_8ennc")
+intent = SubResource("Resource_118wb")
+sound = ExtResource("5_y133r")
+
+[node name="DiveAction" type="Node" parent="."]
+script = ExtResource("6_118wb")
+intent = SubResource("Resource_gj3vn")
+sound = ExtResource("8_d0aj1")
+
+[node name="RoarAction" type="Node" parent="."]
+script = ExtResource("9_d0aj1")
+intent = SubResource("Resource_ygn5e")
+sound = ExtResource("11_rnwkj")
+type = 1
+chance_weight = 1.0
+
+[node name="BiteAction" type="Node" parent="."]
+script = ExtResource("12_rnwkj")
+intent = SubResource("Resource_ebqei")
+sound = ExtResource("14_fuhoy")
+type = 1
+chance_weight = 1.0

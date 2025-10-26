@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="BuringcantadaEvent" load_steps=4 format=3 uid="uid://cdyxjtoe8xyv"]
+
+[ext_resource type="Texture2D" uid="uid://w6hr7gd5hkgc" path="res://assets/Events/Buringcantada_.png" id="1_d1c76"]
+[ext_resource type="Script" uid="uid://cjto3v2dty25b" path="res://Scenes/events/event_resources/burincantada_event.gd" id="2_cfqs3"]
+[ext_resource type="Resource" uid="uid://cvsu4v75fnl5p" path="res://Scenes/events/event_resources/burincantada_quiz_event.tres" id="2_yse6j"]
+
+[resource]
+script = ExtResource("2_cfqs3")
+event_picture = ExtResource("1_d1c76")
+event_title = "Burincantada"
+event_text = "You hear hushed whispers along the riverbanks of a fearsome giant with a single eye and tusks jutting from its mouth. Locals say it lives in a lone house by the river, luring in the unwary."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_yse6j")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://bg63cduboj26"]
+
+[ext_resource type="Script" uid="uid://b2sknvmcicgn6" path="res://characters/kudaman/cards/kudaman_soul_siphon.gd" id="1_vinvj"]
+[ext_resource type="Texture2D" uid="uid://b68sn2tk0502n" path="res://assets/Card Art Kudaman/Combat Thrill_.png" id="1_vkksr"]
+[ext_resource type="AudioStream" uid="uid://cp3wgsv1wls61" path="res://assets/sfx/soul-steal.mp3" id="3_cm7iq"]
+
+[resource]
+script = ExtResource("1_vinvj")
+id = "siphon_plus"
+name = "Higop Kalag+"
+type = 2
+rarity = 2
+target = 0
+cost = 1
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_vkksr")
+tooltip_text = "[center]When an enemy dies, gain 1 Energy and draw 1 card. Does not stack.[/center]"
+sound = ExtResource("3_cm7iq")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

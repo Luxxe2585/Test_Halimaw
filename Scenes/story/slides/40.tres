@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cmuuwo6018ney"]
+
+[ext_resource type="Texture2D" uid="uid://bec7kitiavt8r" path="res://assets/Storyboard/75.png" id="1_um2hc"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_fe2a4"]
+
+[resource]
+script = ExtResource("2_fe2a4")
+image = ExtResource("1_um2hc")
+text = "The two monsters let loose a flurry of swipes with their claws. 
+
+Tuwan Putli yelled in concern and hid herself deeper into Kudaman's embrace."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

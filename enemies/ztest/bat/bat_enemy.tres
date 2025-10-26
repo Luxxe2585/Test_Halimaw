@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://jjhokoueolpa"]
+
+[ext_resource type="PackedScene" uid="uid://0ad4hk176mfd" path="res://enemies/ztest/bat/bat_enemy_ai.tscn" id="1_ddgpi"]
+[ext_resource type="Texture2D" uid="uid://con6y7mc74c5a" path="res://global/art/tile_0120.png" id="2_2b446"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_kb6wx"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_loiuk"]
+
+[resource]
+script = ExtResource("3_kb6wx")
+ai = ExtResource("1_ddgpi")
+name = "Bat"
+spawn_statuses = Array[ExtResource("4_loiuk")]([])
+min_max_hp = 8
+max_max_hp = 11
+max_health = 8
+art = ExtResource("2_2b446")

@@ -1,0 +1,26 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://b6gqwfxjmxj8u"]
+
+[ext_resource type="Texture2D" uid="uid://fn5sdqeprfv4" path="res://assets/Card Art Kudaman/Taunt.png" id="1_lyojh"]
+[ext_resource type="Script" uid="uid://ju6kixn3oahf" path="res://characters/kudaman/cards/taunt_plus.gd" id="2_4qpqi"]
+[ext_resource type="AudioStream" uid="uid://bto5imwfjsfan" path="res://assets/sfx/laugh.mp3" id="3_jwovc"]
+[ext_resource type="Resource" uid="uid://cpoihvyoapuue" path="res://characters/kudaman/cards/taunt.tres" id="4_ge330"]
+
+[resource]
+script = ExtResource("2_4qpqi")
+id = "taunt"
+name = "Ógyo"
+type = 1
+rarity = 1
+target = 1
+cost = 2
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_lyojh")
+tooltip_text = "[center]Apply [color=\"ff0000\"]2[/color] [color=\"ffa500\"]Exposed[/color] and 2 [color=\"ffa500\"]Weak[/color].
+[color=\"ffa500\"]Exposed[/color] - Receive 50% more damage.
+[color=\"ffa500\"]Weak[/color] - Deal 25% less damage[/center]"
+sound = ExtResource("3_jwovc")
+upgrade = ExtResource("4_ge330")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

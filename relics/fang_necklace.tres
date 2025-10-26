@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://ibrmnrrhq84m"]
+
+[ext_resource type="Texture2D" uid="uid://crvb8atnv8t8f" path="res://assets/relic_icons/Fang necklace_.png" id="1_4riqq"]
+[ext_resource type="Script" uid="uid://duqqa3kdgveoi" path="res://relics/fang_necklace.gd" id="1_21d5o"]
+
+[resource]
+script = ExtResource("1_21d5o")
+relic_name = "Kulintas nga Sígmit"
+id = "fang_necklace"
+type = 0
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_4riqq")
+tooltip = "At the start of your turn, gain 2 Strength and ALL enemies gain 1 Strength."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

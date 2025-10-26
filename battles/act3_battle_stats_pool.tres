@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="BattleStatsPool" load_steps=15 format=3 uid="uid://u8s74j86uu3x"]
+
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="1_skc3u"]
+[ext_resource type="Script" uid="uid://j2tnlp2pq8ol" path="res://custom_resources/battle_stats_pool.gd" id="2_fnrab"]
+[ext_resource type="Resource" uid="uid://d3bqsfxxiyry1" path="res://battles/act3/tier_0_marcupo.tres" id="2_n1u44"]
+[ext_resource type="Resource" uid="uid://b4bc5wdf0ofyh" path="res://battles/act3/tier_0_santelmo3.tres" id="3_dmmht"]
+[ext_resource type="Resource" uid="uid://4wdbrglewwim" path="res://battles/act3/tier_1_bunogoguima.tres" id="4_2r37q"]
+[ext_resource type="Resource" uid="uid://ysdwc7x10kvk" path="res://battles/act3/tier_1_marcupo2.tres" id="5_l2tju"]
+[ext_resource type="Resource" uid="uid://c02d221k0blvh" path="res://battles/act3/tier_1_marcupo3.tres" id="6_c5a1j"]
+[ext_resource type="Resource" uid="uid://drf20lxhjcjjd" path="res://battles/act3/tier_1_santelmo3.tres" id="7_2qhnx"]
+[ext_resource type="Resource" uid="uid://60pkwvjwj5xc" path="res://battles/act3/tier_1_tagalabongmacrupo.tres" id="8_ykcdq"]
+[ext_resource type="Resource" uid="uid://dhkp1ja2n2pvw" path="res://battles/act3/tier_2_busaw4.tres" id="9_l37x7"]
+[ext_resource type="Resource" uid="uid://cj8b34h4ff8lr" path="res://battles/act3/tier_2_managwalo.tres" id="10_omqlb"]
+[ext_resource type="Resource" uid="uid://dgcfu30g7ygrf" path="res://battles/act3/tier_2_ongloc.tres" id="11_w4knf"]
+[ext_resource type="Resource" uid="uid://br0rogud7en18" path="res://battles/act3/tier_3_baua.tres" id="12_8b206"]
+[ext_resource type="Resource" uid="uid://cn5kxvwnnakkt" path="res://battles/act3/tier_3_bohol_bakunawa.tres" id="13_sk3tm"]
+
+[resource]
+script = ExtResource("2_fnrab")
+pool = Array[ExtResource("1_skc3u")]([ExtResource("2_n1u44"), ExtResource("3_dmmht"), ExtResource("4_2r37q"), ExtResource("5_l2tju"), ExtResource("6_c5a1j"), ExtResource("7_2qhnx"), ExtResource("8_ykcdq"), ExtResource("9_l37x7"), ExtResource("10_omqlb"), ExtResource("11_w4knf"), ExtResource("12_8b206"), ExtResource("13_sk3tm")])
+metadata/_custom_type_script = "uid://j2tnlp2pq8ol"

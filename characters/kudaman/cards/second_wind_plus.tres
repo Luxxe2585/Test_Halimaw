@@ -1,0 +1,22 @@
+[gd_resource type="Resource" load_steps=4 format=3 uid="uid://dv4bqnck8tpyo"]
+
+[ext_resource type="Texture2D" uid="uid://53r6qul627mj" path="res://assets/Card Art Kudaman/Second Wind_.png" id="1_xf7ml"]
+[ext_resource type="Script" uid="uid://i57iyk482f11" path="res://characters/kudaman/cards/second_wind_plus.gd" id="2_xf7ml"]
+[ext_resource type="AudioStream" uid="uid://buieox21td6s8" path="res://assets/sfx/wind-magic.mp3" id="3_cxyyx"]
+
+[resource]
+script = ExtResource("2_xf7ml")
+id = "second_wind_plus"
+name = "Balik Kusug+"
+type = 1
+rarity = 2
+target = 0
+cost = 3
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_xf7ml")
+tooltip_text = "[center]Gain 20 [color=\"ffa500\"]Regen[/color]. Exhaust. [/center]"
+sound = ExtResource("3_cxyyx")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

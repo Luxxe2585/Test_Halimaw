@@ -1,0 +1,17 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://coig1ntgr7m8g"]
+
+[ext_resource type="Texture2D" uid="uid://cncl2qqq4i0dg" path="res://assets/relic_icons/Taming.png" id="1_n4mmu"]
+[ext_resource type="Script" uid="uid://bvt3etpywdli1" path="res://relics/taming.gd" id="2_nqgsx"]
+
+[resource]
+script = ExtResource("2_nqgsx")
+block_bonus = 3
+relic_name = "Taming"
+id = "taming"
+type = 2
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_n4mmu")
+tooltip = "At the end of your turn, gain 3 block."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

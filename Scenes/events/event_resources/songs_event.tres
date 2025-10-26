@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="SeaVesselEvent" load_steps=4 format=3 uid="uid://crf0esqcjwo2k"]
+
+[ext_resource type="Texture2D" uid="uid://dcxptchiuyao0" path="res://assets/Events/Songs that remember_.png" id="1_slw1k"]
+[ext_resource type="Resource" uid="uid://14n62fs4vxvt" path="res://Scenes/events/event_resources/songs_quiz_event.tres" id="2_bvccj"]
+[ext_resource type="Script" uid="uid://colid28e8do7y" path="res://Scenes/events/event_resources/songs_event.gd" id="3_npb5v"]
+
+[resource]
+script = ExtResource("3_npb5v")
+event_picture = ExtResource("1_slw1k")
+event_title = "Songs that Remember"
+event_text = "As night falls, you hear voices in rhythm. A chant, carrying stories not through paper, but by memory. Elders gather, weaving tales of ancestors, spirits, and heroics."
+button1_text = ""
+button1_enabled = true
+button2_text = ""
+button2_enabled = false
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_bvccj")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

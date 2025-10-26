@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://d13x6s66ue12"]
+
+[ext_resource type="Texture2D" uid="uid://dxnqb6ful58mt" path="res://assets/Storyboard/23.png" id="1_qk1lr"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_ighse"]
+
+[resource]
+script = ExtResource("2_ighse")
+image = ExtResource("1_qk1lr")
+text = "\"Is that so...\" Saragnayan arrives, apparently not satisfied with the punishment he already delivered."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

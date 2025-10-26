@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://cjidfkaippwyg"]
+
+[ext_resource type="Texture2D" uid="uid://dnhw5w0l53oq6" path="res://assets/Storyboard/38.png" id="1_gcvlv"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_bsyjv"]
+
+[resource]
+script = ExtResource("2_bsyjv")
+image = ExtResource("1_gcvlv")
+text = "Saragnayan flips their positions and sneers at the struggling mortal. \"Because I am something you are not and will never be...\"
+
+\"A GOD.\""
+metadata/_custom_type_script = "uid://crgs0spbursl0"

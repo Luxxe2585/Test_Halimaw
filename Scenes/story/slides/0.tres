@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="StorySlide" load_steps=3 format=3 uid="uid://c21q3ybor3xec"]
+
+[ext_resource type="Texture2D" uid="uid://bkrusrpah1jsv" path="res://assets/Storyboard/47.png" id="1_6k66x"]
+[ext_resource type="Script" uid="uid://crgs0spbursl0" path="res://custom_resources/StorySlide.gd" id="2_1fgm3"]
+
+[resource]
+script = ExtResource("2_1fgm3")
+image = ExtResource("1_6k66x")
+text = "Story Scenes incoming.
+
+Press Esc at any point to skip."
+metadata/_custom_type_script = "uid://crgs0spbursl0"

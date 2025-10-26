@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://dcopipd4020ex"]
+
+[ext_resource type="Texture2D" uid="uid://qne7240nwnun" path="res://assets/Card Art Kudaman/Jab Jab Hook_.png" id="1_nsitl"]
+[ext_resource type="Script" uid="uid://ckeia0j5x206j" path="res://characters/kudaman/cards/jab_jab_hook.gd" id="2_pb1wm"]
+[ext_resource type="AudioStream" uid="uid://b4ob6eraq5nqv" path="res://assets/sfx/big-punch-with-whoosh.mp3" id="3_bsn6r"]
+[ext_resource type="Resource" uid="uid://gyfpp2e85hgt" path="res://characters/kudaman/cards/jab_jab_hook_plus.tres" id="4_vvk4j"]
+
+[resource]
+script = ExtResource("2_pb1wm")
+id = "jab_hook"
+name = "Huyap, Sumbag"
+type = 0
+rarity = 0
+target = 1
+cost = 3
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_nsitl")
+tooltip_text = "[center]Deal [color=\"ff0000\"]%s[/color] damage three times.[/center]"
+sound = ExtResource("3_bsn6r")
+upgrade = ExtResource("4_vvk4j")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

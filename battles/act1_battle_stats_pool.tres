@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BattleStatsPool" load_steps=14 format=3 uid="uid://dyw0amwvigyeq"]
+
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="1_qw1wq"]
+[ext_resource type="Resource" uid="uid://bmvovd3uyo4mt" path="res://battles/act1/tier_2_agta.tres" id="2_da3cu"]
+[ext_resource type="Script" uid="uid://j2tnlp2pq8ol" path="res://custom_resources/battle_stats_pool.gd" id="2_ekd1m"]
+[ext_resource type="Resource" uid="uid://bbann2ygfaa0i" path="res://battles/act1/tier_0_awok.tres" id="3_2vwrt"]
+[ext_resource type="Resource" uid="uid://bfrdojwm201hd" path="res://battles/act1/tier_1_awok2.tres" id="4_d32so"]
+[ext_resource type="Resource" uid="uid://cph0d73jc40w5" path="res://battles/act1/tier_3_aswang.tres" id="5_2vwrt"]
+[ext_resource type="Resource" uid="uid://bu2hmyw004mv" path="res://battles/act1/tier_0_aghoy.tres" id="6_kgss0"]
+[ext_resource type="Resource" uid="uid://dhkt70mdcl47v" path="res://battles/act1/tier_0_aghoy_awok.tres" id="7_4yha3"]
+[ext_resource type="Resource" uid="uid://b46tdxeqi45uc" path="res://battles/act1/tier_2_alan.tres" id="8_4yha3"]
+[ext_resource type="Resource" uid="uid://b15niwumi8lex" path="res://battles/act1/tier_3_amomongo.tres" id="9_2lypy"]
+[ext_resource type="Resource" uid="uid://cghg87ftu1slg" path="res://battles/act1/tier_1_amalanhig3.tres" id="10_6t222"]
+[ext_resource type="Resource" uid="uid://ktktvltnnqob" path="res://battles/act1/tier_1_ansisit.tres" id="11_0jsn3"]
+[ext_resource type="Resource" uid="uid://hokwn2e1omq7" path="res://battles/act1/tier_1_ansisit_ughoy.tres" id="12_id6xg"]
+
+[resource]
+script = ExtResource("2_ekd1m")
+pool = Array[ExtResource("1_qw1wq")]([ExtResource("2_da3cu"), ExtResource("3_2vwrt"), ExtResource("4_d32so"), ExtResource("5_2vwrt"), ExtResource("6_kgss0"), ExtResource("7_4yha3"), ExtResource("8_4yha3"), ExtResource("9_2lypy"), ExtResource("10_6t222"), ExtResource("11_0jsn3"), ExtResource("12_id6xg")])
+metadata/_custom_type_script = "uid://j2tnlp2pq8ol"

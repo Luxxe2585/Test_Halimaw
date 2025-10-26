@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="TheSignalEvent" load_steps=4 format=3 uid="uid://bqvn5gd3horws"]
+
+[ext_resource type="Script" uid="uid://dmusyrues280s" path="res://Scenes/events/event_resources/signal_event.gd" id="1_n2g2g"]
+[ext_resource type="Texture2D" uid="uid://ds0jvb4k7ijwm" path="res://assets/Events/The signal.png" id="1_vij5f"]
+[ext_resource type="Resource" uid="uid://cbn5q0fhouvy8" path="res://Scenes/events/event_resources/signal_quiz_event.tres" id="2_cci6y"]
+
+[resource]
+script = ExtResource("1_n2g2g")
+event_picture = ExtResource("1_vij5f")
+event_title = "The Signal"
+event_text = "Weary from the long journey, you seek a night of rest and relaxation. Nearing a town, you hear the insistent cawing of loud crows in the distance. It's as if they're warning you of something...
+"
+button1_text = "Enter the town and take your chances"
+button1_enabled = true
+button2_text = "Avoid the town"
+button2_enabled = true
+button3_text = ""
+button3_enabled = false
+quiz_event = ExtResource("2_cci6y")
+metadata/_custom_type_script = "uid://c41m5gaawsyxn"

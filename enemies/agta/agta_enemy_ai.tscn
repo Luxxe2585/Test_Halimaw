@@ -1,0 +1,56 @@
+[gd_scene load_steps=15 format=3 uid="uid://b5jbvbc1de3en"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_6ijaj"]
+[ext_resource type="Script" uid="uid://djxnrsjgqc6fr" path="res://enemies/agta/agta_attack_action.gd" id="2_cotwq"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_4cxp1"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_b3o3s"]
+[ext_resource type="AudioStream" uid="uid://de2ryat1pxq6" path="res://global/art/enemy_attack.ogg" id="5_5gf38"]
+[ext_resource type="Script" uid="uid://hja2ny3c1pcw" path="res://enemies/agta/agta_block_action.gd" id="6_r50lf"]
+[ext_resource type="Texture2D" uid="uid://dcub3l8fs0x0k" path="res://assets/icons/Blue Shield.png" id="7_gt33a"]
+[ext_resource type="AudioStream" uid="uid://k8m4o3hlwm7l" path="res://global/art/enemy_block.ogg" id="8_7e2d7"]
+[ext_resource type="Script" uid="uid://dav8iwahs14xt" path="res://enemies/agta/agta_heavy_slam_action.gd" id="9_fm33n"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="10_adjvq"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="11_a5bsk"]
+
+[sub_resource type="Resource" id="Resource_gwaax"]
+script = ExtResource("4_b3o3s")
+base_text = "%s"
+icon = ExtResource("3_4cxp1")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_y0vdr"]
+script = ExtResource("4_b3o3s")
+base_text = ""
+icon = ExtResource("7_gt33a")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_2a62f"]
+script = ExtResource("4_b3o3s")
+base_text = "%s"
+icon = ExtResource("10_adjvq")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="AgtaEnemyAI" type="Node"]
+script = ExtResource("1_6ijaj")
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("2_cotwq")
+damage = 16
+intent = SubResource("Resource_gwaax")
+sound = ExtResource("5_5gf38")
+type = 1
+chance_weight = 1.0
+
+[node name="BlockAction" type="Node" parent="."]
+script = ExtResource("6_r50lf")
+block = 15
+intent = SubResource("Resource_y0vdr")
+sound = ExtResource("8_7e2d7")
+type = 1
+chance_weight = 1.0
+
+[node name="HeavySlamAction" type="Node" parent="."]
+script = ExtResource("9_fm33n")
+damage = 12
+intent = SubResource("Resource_2a62f")
+sound = ExtResource("11_a5bsk")

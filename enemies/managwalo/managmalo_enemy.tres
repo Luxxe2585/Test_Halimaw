@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://ce5rhagnj1q5y"]
+
+[ext_resource type="PackedScene" uid="uid://btdfm73bi1umc" path="res://enemies/managwalo/managmalo_enemy_ai.tscn" id="1_i2lr7"]
+[ext_resource type="Texture2D" uid="uid://bpukhumvcgoms" path="res://assets/Monsters/Mountain monsters/managwalo.png" id="2_i2lr7"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_vuduc"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_bn0be"]
+
+[resource]
+script = ExtResource("3_vuduc")
+ai = ExtResource("1_i2lr7")
+name = "Managwalo"
+spawn_statuses = Array[ExtResource("4_bn0be")]([])
+min_max_hp = 170
+max_max_hp = 180
+max_health = 180
+art = ExtResource("2_i2lr7")

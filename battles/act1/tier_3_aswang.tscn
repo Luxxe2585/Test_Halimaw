@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://u2oqgaxtijj4"]
+
+[ext_resource type="PackedScene" uid="uid://bacy6btwj5k6b" path="res://enemy/enemy.tscn" id="1_wb7pr"]
+[ext_resource type="Resource" uid="uid://c3flgya6l38yn" path="res://enemies/aswang/aswang_enemy.tres" id="2_wb7pr"]
+
+[node name="Tier3Aswang" type="Node2D"]
+
+[node name="Enemy" parent="." instance=ExtResource("1_wb7pr")]
+position = Vector2(191, 69)
+stats = ExtResource("2_wb7pr")

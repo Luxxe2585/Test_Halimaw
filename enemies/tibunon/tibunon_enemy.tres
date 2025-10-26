@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=6 format=3 uid="uid://ciireijc4ely3"]
+
+[ext_resource type="PackedScene" uid="uid://byow7brw5b0s5" path="res://enemies/tibunon/tibunon_enemy_ai.tscn" id="1_of3ts"]
+[ext_resource type="Texture2D" uid="uid://brg1dupk3vxjf" path="res://assets/Monsters/Mangrove monsters/Tiburon.png" id="2_74kpw"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_2t30t"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_xerlx"]
+[ext_resource type="Resource" uid="uid://bjkg81beigyc0" path="res://statuses/damage_reduction.tres" id="5_74kpw"]
+
+[resource]
+script = ExtResource("3_2t30t")
+ai = ExtResource("1_of3ts")
+name = "Tibunon"
+spawn_statuses = Array[ExtResource("4_xerlx")]([ExtResource("5_74kpw")])
+min_max_hp = 30
+max_max_hp = 37
+max_health = 37
+art = ExtResource("2_74kpw")

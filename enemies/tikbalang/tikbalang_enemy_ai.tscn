@@ -1,0 +1,54 @@
+[gd_scene load_steps=15 format=3 uid="uid://bslthmjvfti25"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_suhl2"]
+[ext_resource type="Script" uid="uid://5kx018r6ou6" path="res://enemies/tikbalang/confused-action.gd" id="2_lawl7"]
+[ext_resource type="Texture2D" uid="uid://2mvt2om5y4gd" path="res://assets/icons/Poisoned Flask1.png" id="3_1x72r"]
+[ext_resource type="Script" uid="uid://bxgwoyfnhmn7a" path="res://enemies/tikbalang/buff_action.gd" id="3_ersyf"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_vupju"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_8c6a0"]
+[ext_resource type="Script" uid="uid://b0xbwkwug36h2" path="res://enemies/tikbalang/attack_action.gd" id="4_80sil"]
+[ext_resource type="AudioStream" uid="uid://cs06ynwo2xl4y" path="res://assets/sfx/horse-snort-364469.mp3" id="5_x50tl"]
+[ext_resource type="Texture2D" uid="uid://cbymafx16t6pj" path="res://assets/icons/Fire.png" id="7_ev25p"]
+[ext_resource type="AudioStream" uid="uid://eo3cy48fmhnr" path="res://assets/sfx/horse-neigh-390297.mp3" id="7_vs3r8"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="11_eepd3"]
+
+[sub_resource type="Resource" id="Resource_rn8dm"]
+script = ExtResource("4_8c6a0")
+base_text = ""
+icon = ExtResource("3_1x72r")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_av031"]
+script = ExtResource("4_8c6a0")
+base_text = ""
+icon = ExtResource("7_ev25p")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_o4jme"]
+script = ExtResource("4_8c6a0")
+base_text = "%s"
+icon = ExtResource("3_vupju")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="TikbalangEnemyAI" type="Node"]
+script = ExtResource("1_suhl2")
+
+[node name="ConfusedAction" type="Node" parent="."]
+script = ExtResource("2_lawl7")
+intent = SubResource("Resource_rn8dm")
+sound = ExtResource("5_x50tl")
+
+[node name="BuffAction" type="Node" parent="."]
+script = ExtResource("3_ersyf")
+intent = SubResource("Resource_av031")
+sound = ExtResource("7_vs3r8")
+type = 1
+chance_weight = 1.0
+
+[node name="AttackAction" type="Node" parent="."]
+script = ExtResource("4_80sil")
+damage = 8
+intent = SubResource("Resource_o4jme")
+sound = ExtResource("11_eepd3")
+type = 1
+chance_weight = 1.0

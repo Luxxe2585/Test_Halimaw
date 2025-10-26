@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="ArmorStatus" load_steps=3 format=3 uid="uid://b1d1d4p7km73k"]
+
+[ext_resource type="Script" uid="uid://dd7migdsy4xhg" path="res://statuses/armor.gd" id="1_qoj38"]
+[ext_resource type="Texture2D" uid="uid://oe7v35ii8vrs" path="res://global/art/tile_0102.png" id="1_rfoxk"]
+
+[resource]
+script = ExtResource("1_qoj38")
+id = "armor"
+type = 1
+stack_type = 1
+can_expire = false
+can_be_negative = false
+duration = 0
+stacks = 10
+icon = ExtResource("1_rfoxk")
+tooltip = "At the end of your turn, gain %s Block."
+metadata/_custom_type_script = "uid://by2i7cm344o7g"

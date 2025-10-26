@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="BattleStats" load_steps=3 format=3 uid="uid://cqfm24neqmynh"]
+
+[ext_resource type="PackedScene" uid="uid://cc5dca1mredm7" path="res://battles/act1/tier_1_amalanhig2aghoy.tscn" id="1_3gbww"]
+[ext_resource type="Script" uid="uid://bauc2jrs82bkk" path="res://custom_resources/battle_stats.gd" id="2_pnk00"]
+
+[resource]
+script = ExtResource("2_pnk00")
+battle_tier = 1
+weight = 1.0
+gold_reward_min = 12
+gold_reward_max = 19
+enemies = ExtResource("1_3gbww")
+metadata/_custom_type_script = "uid://bauc2jrs82bkk"

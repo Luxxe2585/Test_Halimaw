@@ -1,0 +1,56 @@
+[gd_scene load_steps=14 format=3 uid="uid://c7irvdy6lydb0"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_ita6n"]
+[ext_resource type="Script" uid="uid://b8bap8j8aag3f" path="res://enemies/baua/eclipse_action.gd" id="2_mlum6"]
+[ext_resource type="Script" uid="uid://cfekg4eenfnb2" path="res://enemies/baua/feather_flurry_action.gd" id="2_pgkj7"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="3_7f4ih"]
+[ext_resource type="Script" uid="uid://bg54gbie5vk5" path="res://enemies/baua/stone_breaker_action.gd" id="3_31ady"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="3_u1np7"]
+[ext_resource type="AudioStream" uid="uid://i72ya601cyxq" path="res://assets/sfx/armor-impact-from-sword.mp3" id="5_o0hvc"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="7_otv1m"]
+[ext_resource type="Texture2D" uid="uid://df5b8rhrhecop" path="res://assets/icons/Fire (Blue).png" id="9_y5fua"]
+[ext_resource type="AudioStream" uid="uid://jltj6li71rbq" path="res://assets/sfx/katana-370403.mp3" id="10_2x0i3"]
+
+[sub_resource type="Resource" id="Resource_u1np7"]
+script = ExtResource("3_7f4ih")
+base_text = "%s x %s"
+icon = ExtResource("3_u1np7")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_2f0kr"]
+script = ExtResource("3_7f4ih")
+base_text = "%s"
+icon = ExtResource("3_u1np7")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_2686b"]
+script = ExtResource("3_7f4ih")
+base_text = ""
+icon = ExtResource("9_y5fua")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="BauaEnemyAI" type="Node"]
+script = ExtResource("1_ita6n")
+
+[node name="FeatherFlurryAction" type="Node" parent="."]
+script = ExtResource("2_pgkj7")
+intent = SubResource("Resource_u1np7")
+sound = ExtResource("5_o0hvc")
+type = 1
+chance_weight = 2.0
+
+[node name="StoneBreakerAction" type="Node" parent="."]
+script = ExtResource("3_31ady")
+scaling = 5
+intent = SubResource("Resource_2f0kr")
+sound = ExtResource("7_otv1m")
+type = 1
+chance_weight = 1.0
+
+[node name="EclipseAction" type="Node" parent="."]
+script = ExtResource("2_mlum6")
+exposed_stacks = 2
+weak_stacks = 2
+strength_stacks = 2
+intent = SubResource("Resource_2686b")
+sound = ExtResource("10_2x0i3")

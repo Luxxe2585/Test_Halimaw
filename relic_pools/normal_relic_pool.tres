@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="RelicPool" load_steps=25 format=3 uid="uid://bsqhcifddrqn3"]
+
+[ext_resource type="Script" uid="uid://bwcnlg8xhlicr" path="res://custom_resources/relic.gd" id="1_bhqif"]
+[ext_resource type="Resource" uid="uid://dj0vlynju08nc" path="res://relics/mysterious_locket.tres" id="2_agdbx"]
+[ext_resource type="Script" uid="uid://d3ifjt5i7x46i" path="res://custom_resources/relic_pool.gd" id="2_eofjg"]
+[ext_resource type="Resource" uid="uid://coig1ntgr7m8g" path="res://relics/taming.tres" id="3_6xt1k"]
+[ext_resource type="Resource" uid="uid://c1dqessjimh3e" path="res://relics/yna_gunong.tres" id="4_pnmcq"]
+[ext_resource type="Resource" uid="uid://r6aixmaucd4b" path="res://relics/bangkaw.tres" id="5_pswxk"]
+[ext_resource type="Resource" uid="uid://b7xh51rkdccfy" path="res://relics/moon_feather.tres" id="6_3fivv"]
+[ext_resource type="Resource" uid="uid://bkmq76jcysxaf" path="res://relics/mameleu_poison.tres" id="7_t0kmt"]
+[ext_resource type="Resource" uid="uid://b2xhyis20y1c4" path="res://relics/yellow_banana.tres" id="8_tff0d"]
+[ext_resource type="Resource" uid="uid://2rwsscisjotc" path="res://relics/turtle_shell.tres" id="9_h3r60"]
+[ext_resource type="Resource" uid="uid://b6t1cpbdc0p46" path="res://relics/silver_shard.tres" id="10_jorwp"]
+[ext_resource type="Resource" uid="uid://7cnfk3d31slu" path="res://relics/severed_lizard_tail.tres" id="11_d6imq"]
+[ext_resource type="Resource" uid="uid://wq4mbdcho2sq" path="res://relics/rusted_tenegre.tres" id="12_wjxae"]
+[ext_resource type="Resource" uid="uid://dpyegyj4j5ig6" path="res://relics/reflective_obsidian_shard.tres" id="13_wxpup"]
+[ext_resource type="Resource" uid="uid://d3ibjsvqr710g" path="res://relics/pearl_necklace.tres" id="14_1nuif"]
+[ext_resource type="Resource" uid="uid://bq8wy80i15ipt" path="res://relics/ominous_effigy.tres" id="15_g0dpd"]
+[ext_resource type="Resource" uid="uid://dgtitfsyn335s" path="res://relics/mango.tres" id="16_lk8oa"]
+[ext_resource type="Resource" uid="uid://ccgibch6isqxi" path="res://relics/linggisan_feather.tres" id="17_y7ukv"]
+[ext_resource type="Resource" uid="uid://umee7enldbbq" path="res://relics/lanzones.tres" id="18_ak6dk"]
+[ext_resource type="Resource" uid="uid://bb3p2wudnrvh3" path="res://relics/kikik_talon_necklace.tres" id="19_5p6or"]
+[ext_resource type="Resource" uid="uid://byu0e8ejqwqh3" path="res://relics/green_coconut.tres" id="20_ymovd"]
+[ext_resource type="Resource" uid="uid://ibrmnrrhq84m" path="res://relics/fang_necklace.tres" id="21_4aewe"]
+[ext_resource type="Resource" uid="uid://c68s7d1vl46nv" path="res://relics/bolo_sword.tres" id="22_tx4cf"]
+[ext_resource type="Resource" uid="uid://d3xax8uoygeei" path="res://relics/betel_necklace.tres" id="23_ws2kt"]
+
+[resource]
+script = ExtResource("2_eofjg")
+relics = Array[ExtResource("1_bhqif")]([ExtResource("2_agdbx"), ExtResource("3_6xt1k"), ExtResource("4_pnmcq"), ExtResource("5_pswxk"), ExtResource("6_3fivv"), ExtResource("7_t0kmt"), ExtResource("8_tff0d"), ExtResource("9_h3r60"), ExtResource("3_6xt1k"), ExtResource("10_jorwp"), ExtResource("11_d6imq"), ExtResource("12_wjxae"), ExtResource("13_wxpup"), ExtResource("14_1nuif"), ExtResource("15_g0dpd"), ExtResource("16_lk8oa"), ExtResource("17_y7ukv"), ExtResource("18_ak6dk"), ExtResource("19_5p6or"), ExtResource("20_ymovd"), ExtResource("21_4aewe"), ExtResource("22_tx4cf"), ExtResource("23_ws2kt"), ExtResource("5_pswxk"), ExtResource("23_ws2kt")])
+metadata/_custom_type_script = "uid://d3ifjt5i7x46i"

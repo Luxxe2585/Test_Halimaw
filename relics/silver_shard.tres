@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3 uid="uid://b6t1cpbdc0p46"]
+
+[ext_resource type="Texture2D" uid="uid://b4n5o587j2guv" path="res://global/art/arrow_small.png" id="1_ni1h8"]
+[ext_resource type="Script" uid="uid://b6lrm00hcypba" path="res://relics/silver_shard.gd" id="2_h5rr7"]
+
+[resource]
+script = ExtResource("2_h5rr7")
+relic_name = "Pilak nga Tipik"
+id = "silver_shard"
+type = 4
+character_type = 0
+starter_relic = false
+boss_relic = false
+icon = ExtResource("1_ni1h8")
+tooltip = "When viewing your Draw Pile, the cards are now shown in order."
+metadata/_custom_type_script = "uid://bwcnlg8xhlicr"

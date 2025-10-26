@@ -1,0 +1,24 @@
+[gd_resource type="Resource" load_steps=5 format=3 uid="uid://bw8o34ppdi1by"]
+
+[ext_resource type="Script" uid="uid://cg008sq12wyls" path="res://characters/kudaman/cards/endure.gd" id="1_hh6a1"]
+[ext_resource type="Texture2D" uid="uid://cgmd6ixtwgl2t" path="res://assets/Card Art Kudaman/Endure_.png" id="1_ux0gk"]
+[ext_resource type="AudioStream" uid="uid://i72ya601cyxq" path="res://assets/sfx/armor-impact-from-sword.mp3" id="3_om5bk"]
+[ext_resource type="Resource" uid="uid://rcsms2oeo2pf" path="res://characters/kudaman/cards/endure_plus.tres" id="4_om5bk"]
+
+[resource]
+script = ExtResource("1_hh6a1")
+id = "endure"
+name = "Antos"
+type = 1
+rarity = 1
+target = 0
+cost = 4
+exhausts = false
+unplayable = false
+ethereal = false
+innate = false
+icon = ExtResource("1_ux0gk")
+tooltip_text = "[center]Gain [color=\"0044ff\"]%s[/color] block and gain 2 extra Energy on the next turn.[/center]"
+sound = ExtResource("3_om5bk")
+upgrade = ExtResource("4_om5bk")
+metadata/_custom_type_script = "uid://dtdtresv3yc0e"

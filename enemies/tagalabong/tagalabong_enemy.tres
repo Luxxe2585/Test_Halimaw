@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="EnemyStats" load_steps=5 format=3 uid="uid://dff5rblvid1wf"]
+
+[ext_resource type="PackedScene" uid="uid://byow7brw5b0s5" path="res://enemies/tibunon/tibunon_enemy_ai.tscn" id="1_dyrg7"]
+[ext_resource type="Texture2D" uid="uid://cpw460klo8osw" path="res://assets/Monsters/Mountain monsters/tagalabong.png" id="2_cjdew"]
+[ext_resource type="Script" uid="uid://duh6bub572k0a" path="res://custom_resources/enemy_stats.gd" id="3_cmqa3"]
+[ext_resource type="Script" uid="uid://by2i7cm344o7g" path="res://custom_resources/status.gd" id="4_18hfj"]
+
+[resource]
+script = ExtResource("3_cmqa3")
+ai = ExtResource("1_dyrg7")
+name = "Tagalabong"
+spawn_statuses = Array[ExtResource("4_18hfj")]([])
+min_max_hp = 84
+max_max_hp = 89
+max_health = 89
+art = ExtResource("2_cjdew")

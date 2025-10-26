@@ -1,0 +1,67 @@
+[gd_scene load_steps=19 format=3 uid="uid://chdmrt5imjfvi"]
+
+[ext_resource type="Script" uid="uid://d16w6f4ixp8nf" path="res://enemy/enemy_action_picker.gd" id="1_vrkck"]
+[ext_resource type="Script" uid="uid://dbifoltdhcbo" path="res://enemies/mameleu/intro_action.gd" id="2_bgkl6"]
+[ext_resource type="Texture2D" uid="uid://bqtf25yvdrj6u" path="res://assets/icons/Poisoned Sword.png" id="3_3thm8"]
+[ext_resource type="Script" uid="uid://b77wvpq1ihwhn" path="res://enemies/mameleu/wave_breaker_actrion.gd" id="3_affuy"]
+[ext_resource type="Texture2D" uid="uid://cbymafx16t6pj" path="res://assets/icons/Fire.png" id="3_ifk4a"]
+[ext_resource type="Script" uid="uid://d3mh1kvq8dhqq" path="res://enemies/mameleu/gore_action.gd" id="3_iye26"]
+[ext_resource type="Script" uid="uid://dst5x7sdgwkdo" path="res://enemies/mameleu/wave_keeper_actrion.gd" id="3_tmmia"]
+[ext_resource type="Script" uid="uid://clhy3p41f44cy" path="res://custom_resources/intent.gd" id="4_b2xc2"]
+[ext_resource type="AudioStream" uid="uid://kuey3sr6y64o" path="res://assets/sfx/anime-shine-sound-effect-346114.mp3" id="5_m858p"]
+[ext_resource type="Texture2D" uid="uid://bb3wlt4j5sarr" path="res://assets/icons/Sword.png" id="7_soj5i"]
+[ext_resource type="AudioStream" uid="uid://dgjiat603sr7u" path="res://assets/sfx/rock-break-hard.mp3" id="8_soj5i"]
+[ext_resource type="Texture2D" uid="uid://smcgkwvn3yhe" path="res://assets/icons/Shield.png" id="10_2llhd"]
+[ext_resource type="AudioStream" uid="uid://k8m4o3hlwm7l" path="res://global/art/enemy_block.ogg" id="11_3w1ug"]
+[ext_resource type="AudioStream" uid="uid://bywytgkqkdxif" path="res://assets/sfx/axe-hit-flesh.mp3" id="14_gi4ui"]
+
+[sub_resource type="Resource" id="Resource_soj5i"]
+script = ExtResource("4_b2xc2")
+base_text = ""
+icon = ExtResource("3_ifk4a")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_4t4o2"]
+script = ExtResource("4_b2xc2")
+base_text = "%s x 2"
+icon = ExtResource("7_soj5i")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_gi4ui"]
+script = ExtResource("4_b2xc2")
+base_text = ""
+icon = ExtResource("10_2llhd")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[sub_resource type="Resource" id="Resource_3w1ug"]
+script = ExtResource("4_b2xc2")
+base_text = "%s"
+icon = ExtResource("3_3thm8")
+metadata/_custom_type_script = "uid://clhy3p41f44cy"
+
+[node name="MameleuEnemyAI" type="Node"]
+script = ExtResource("1_vrkck")
+
+[node name="IntroAction" type="Node" parent="."]
+script = ExtResource("2_bgkl6")
+intent = SubResource("Resource_soj5i")
+sound = ExtResource("5_m858p")
+
+[node name="WaveBreakerActrion" type="Node" parent="."]
+script = ExtResource("3_affuy")
+intent = SubResource("Resource_4t4o2")
+sound = ExtResource("8_soj5i")
+type = 1
+chance_weight = 3.0
+
+[node name="WaveKeeperActrion" type="Node" parent="."]
+script = ExtResource("3_tmmia")
+intent = SubResource("Resource_gi4ui")
+sound = ExtResource("11_3w1ug")
+type = 1
+chance_weight = 1.0
+
+[node name="GoreAction" type="Node" parent="."]
+script = ExtResource("3_iye26")
+intent = SubResource("Resource_3w1ug")
+sound = ExtResource("14_gi4ui")
